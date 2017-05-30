@@ -1,0 +1,14 @@
+Die Testothek enthält eine umfangreiche Sammlung an Testverfahren und Trainingsmanualen und -materialien. Außerdem gibt es eine kleine Bibliothek zu verschiedenen Themen wie Diagnostik, Förderung sowie pädagogischen und psychologischen Grundlagen. Die Testothek umfasst derzeit 194 Tests, 78 Trainingsverfahren und 95 Bücher. Hier findet ihr aktuelle [[Neuzugänge|Neu-in-der-Testothek]]. 
+
+Die Testothek befindet sich in der Solmsstraße im 1. OG in Raum D125. Die Testothek und die Ausleihe werden verwaltet von [Dr. Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde) und [Filip Marinkovic](http://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic).
+
+Hier geht es zur **[Suche im Testotheksbestand](https://idea-labs.shinyapps.io/idea_testothek/)**.
+
+> Bitte die Suchseite immer schließen, sobald Ihr fertig seid, da unser Zeitkontingent für die Nutzung der Seite begrenzt ist!
+
+Wir haben euch eine Reihe von Informationen zu [[Suche]], [[Ausleihe]] und [[Rückgabe]] zusammengestellt. Falls etwas entliehen ist, das Ihr gerne hättet oder etwas nicht im Bestand vorhanden ist, dann meldet Euch bei Annett Wilde. 
+
+Nützliche Links zum Thema Tests und Testverfahren:   
+- [Hogrefe-Testzentrale](https://www.testzentrale.de/)  
+- [Vorstellung von Tests zu Sprache im Biss-Projekt](http://www.biss-sprachbildung.de/biss.html?seite=122)    
+- [Informationen zu Intelligenztests im Karg Fachportal Hochbegabung](http://www.fachportal-hochbegabung.de/intelligenz-tests/)
