@@ -3,29 +3,31 @@ Hier findet Ihr Informationen zur Arbeit mit REDCap. Die Dokumentation befindet 
 
 Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett Wilde](mailto:annett.wilde@dipf.de.) wenden.
 
-##Themen   
+## Themen   
 **Getting Started**  
-* Als neuer Nutzer einloggen  
-* Dual Authentification  
+- Als neuer Nutzer einloggen   
+- Startseite  
+- Dual Authentification  
  
 **Eine Projekt erstellen**  
-* ein neues Projekt starten  
-* Projekt als Umfrage (Survey) einrichten  
-* Fragebögen und Items entwerfen  
-* Fertige Instrumente ausprobieren  
-* Eine Längsschnittstudie einrichten  
-* Teilnehmer per Mail zu einer Befragung einladen  
-* Entwicklungs/ Produktionsmodus  
-* Informationen über Redcap im Ethikantrag  
-* Online Designer und Data Dictionary  
+- Ein neues Projekt starten  
+- Online Designer und Data Dictionary   
+- Redcap im Ethikantrag  
+- Nutzerrechte und Rollen zuweisen   
+- Fragebögen und Items entwerfen  
+- Projekt als Umfrage (Survey) einrichten  
+- Eine Längsschnittstudie einrichten  
+- Teilnehmer per Mail zu einer Befragung einladen  
+- Entwicklungs/ Produktionsmodus  
+- Fertige Instrumente ausprobieren  
 
 **Projekte durchführen**  
-* Daten erheben als Survey  
-* Dateneingabe mit dem Data Entry Form  
-* Daten importieren und exportieren  
-* Reports erstellen  
-* Dashboard anpassen  
-* Nutzerrechte und Rollen zuweisen
+
+- Daten importieren und exportieren  
+- Dateneingabe mit dem Data Entry Form  
+- Reports erstellen  
+- Dashboard anpassen  
+
 
 **Links**  
-* [Hilfe und FAQs in REDCap](https://redcap.idea-frankfurt.eu/redcap/index.php?action=help)
+- [Hilfe und FAQs in REDCap](https://redcap.idea-frankfurt.eu/redcap/index.php?action=help)
