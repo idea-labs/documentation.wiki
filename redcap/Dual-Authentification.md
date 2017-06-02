@@ -6,17 +6,17 @@ Wichtig ist zuerst einmal, das Häkchen oben links zu setzen (_Don't prompt me w
 
 **Dann gibt es zwei Möglichkeiten:** 
 
-**A: Authentifizierung per Email:** Dafür wird Euch ein Code zugeschickt, den Ihr innerhalb von 2 Minuten eingeben müsst.  
+**A: Authentifizierung per Email:** Dafür wird Euch ein Code zugeschickt, den Ihr innerhalb von zwei Minuten eingeben müsst.  
  
-**B: Google Authenticator:** Authentifizierung mit einer App (wir stellen hier FreeOTP vor, es gibt aber auch andere) auf Eurem Handy.
+**B: Google Authenticator:** Authentifizierung mit einer App (wir stellen hier FreeOTP vor, es gibt aber auch andere Anwendungen) auf Eurem Handy.
 
-Wir möchten Euch Möglichkeit B ans Herz legen, denn diese Variante ist wesentlich einfacher und unaufwändiger als die Authentifizierung  per Mail. Es ist nur einmalig etwas Arbeit nötig, um die App einzurichten. Wie das geht, ist im Folgenden beschrieben.
+Wir möchten Euch Möglichkeit B ans Herz legen, denn diese Variante ist wesentlich einfacher und unaufwändiger als die Authentifizierung  per Mail. Es ist nur einmalig etwas Arbeit nötig, um die App einzurichten. Wie das geht, ist im Folgenden beschrieben:
 
 1. Auf eurem Telefon die App [FreeOTP Authenticator](https://freeotp.github.io) herunterladen. Die App ist kostenlos (Größe: 2,61 MB) und verfügbar für iOS und Android.
 
 2. In REDCap rechts oben auf "My Profile" klicken.
 
-3. In Eurem Profil "Set up Google Authenticator for two-step login" auswählen.
+3. In Eurem Profil "Set up Google Authenticator for two-step login" auswählen:
 
 [[images/dual2-640.png]]
 
@@ -30,4 +30,4 @@ Wenn dann das nächste Mal die Aufforderung zur Dual Authentification erscheint,
 
 Im Handy öffnet Ihr die FreeOTP-App und klickt auf das Feld mit REDCap. Die Zahl, die erscheint, gebt Ihr in REDCap ein. Falls Ihr nicht schnell genug seid, könnt Ihr es einfach mit der nächsten Zahl wieder versuchen.
 
-> Zum Schluss: Auch wenn Ihr die Authentifizierung per App eingerichtet habt, könnt Ihr euch jederzeit trotzdem für die Email-Variante entscheiden (wenn Ihr z.B. das Handy nicht dabei habt). 
+> Wichtig: Auch wenn Ihr die Authentifizierung per App eingerichtet habt, könnt Ihr euch jederzeit trotzdem für die Email-Variante entscheiden (wenn Ihr z.B. das Handy nicht dabei habt). 
