@@ -1,6 +1,8 @@
 
 ### Tests
 
+Goth, K. & Schmeck, K. (2009). Das Junior Temperament und Charakter Inventar. Göttingen, Germany: Hogrefe.
+
 Seifert, S., L. Paleczek, S. Schwab & B. Gasteiger-Klicpera (2017): Grazer Wortschatztest (GraWo). Göttingen, Germany: Hogrefe
 
 Baudson, T. G., Wollschläger, G. & Preckel, F. (2016). Test zur Erfassung der Intelligenz im Grundschulalter. Göttingen, Germany: Hogrefe.
@@ -10,8 +12,6 @@ Endlich, D., Berger, N., Küspert, P., Lenhard, W., Marx, P., Weber, J. & Schnei
 Fritz, A., Ehlert, A., Ricken, G. & Balzer, L. (2017) Mathematik- und Rechenkonzepte bei Kindern der ersten Klassenstufe - Diagnose. Göttingen, Germany: Hogrefe.
 
 Szagun, G., Stumper, B. & Schramm, S. A. (2009). Fragebogen zur frühkindlichen Sprachentwicklung im Altersbereich von 1 bis 2 Jahren. Frankfurt, Germany: Pearson
-
-Auer, M., Gruber, G., Mayringer, H. & Wimmer, H. (2005). Salzburger Lese-Screening für die Klassenstufen 5-8. Bern, Switzerland: Huber. 
 
 Ennemoser, M., Krajewski, K. & Sinner, D. (2017). MBK 1+. Test mathematischer Basiskompetenzen ab Schuleintritt. Göttingen, Germany: Hogrefe.
 
@@ -26,4 +26,4 @@ Grimm, H. (2012). Störungen der Sprachentwicklung. Grundlagen - Ursachen - Diag
 Kubesch, S. (2016) (Ed.). Exekutive Funktionen und Selbstregulation. Neurowissenschaftliche Grundlagen und Transfer in die pädagogische Praxis. Göttingen, Germany: Hogrefe.
 
 
-*(Stand: Mai, 2017)*
+*(Stand: Juni, 2017)*
