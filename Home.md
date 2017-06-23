@@ -8,7 +8,7 @@ Hier entsteht die Dokumentations-Website der IdeA-Labore. Wir haben Euch bereits
 
 ## Laborteam
 
-Unsere Kontaktdaten findet Ihr auf der [IDeA webpage](http://www.idea-frankfurt.eu/de/labore):
+Unsere Kontaktdaten findet Ihr auf der [IDeA-Homepage](http://www.idea-frankfurt.eu/de/labore):
 
 - [Björn Rump](http://www.idea-frankfurt.eu/de/mitarbeiter/rump), Gesamtleitung Labore
 - [Janosch Linkersdörfer](http://www.idea-frankfurt.eu/de/mitarbeiter/linkersdoerfer), Leitung Neurowiss. Labore
