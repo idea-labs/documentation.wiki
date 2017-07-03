@@ -6,11 +6,11 @@ Wichtig ist zuerst einmal, das Häkchen oben links zu setzen (_Don't prompt me w
 
 **Dann gibt es zwei Möglichkeiten:** 
 
-**A: Authentifizierung per Email:** Dafür wird Euch ein Code zugeschickt, den Ihr innerhalb von zwei Minuten eingeben müsst.  
+**A) Authentifizierung per E-Mail:** Dafür wird Euch (mit etwas Verzögerung) ein Code per E-Mail zugeschickt, den Ihr innerhalb von zwei Minuten eingeben müsst.  
  
-**B: Google Authenticator:** Authentifizierung mit einer App (wir stellen hier FreeOTP vor, es gibt aber auch andere Anwendungen) auf Eurem Handy.
+**B) Authentifizierung per App:** Hier wird der Code, den Ihr eingeben müsst, direkt in einer App auf Eurem Smartphone angezeigt. Wir empfehlen FreeOTP, da es am einfachsten einzurichten ist, es funktioniert aber auch jede andere App, die mit Google Authenticator kompatibel ist.
 
-Wir möchten Euch Möglichkeit B ans Herz legen, denn diese Variante ist wesentlich einfacher und unaufwändiger als die Authentifizierung  per Mail. Es ist nur einmalig etwas Arbeit nötig, um die App einzurichten. Wie das geht, ist im Folgenden beschrieben:
+Wir möchten Euch Möglichkeit B) wärmstens ans Herz legen, da man bei den E-Mails immer warten bzw. wiederholt auf "Nachrichten abrufen" klicken muss bis man den Code zur Verfügung hat, während man über die App den Code direkt ablesen und eingeben kann. Die App muss einmalig eingerichtet werden, was aber nur wenige einfache Schritte erfordert:
 
 1. Auf eurem Telefon die App [FreeOTP Authenticator](https://freeotp.github.io) herunterladen. Die App ist kostenlos (Größe: 2,61 MB) und verfügbar für iOS und Android.
 
@@ -28,6 +28,6 @@ Wenn dann das nächste Mal die Aufforderung zur Dual Authentification erscheint,
 
 [[images/dual4-640.png]]
 
-Im Handy öffnet Ihr die FreeOTP-App und klickt auf das Feld mit REDCap. Die Zahl, die erscheint, gebt Ihr in REDCap ein. Falls Ihr nicht schnell genug seid, könnt Ihr es einfach mit der nächsten Zahl wieder versuchen.
+Auf dem Smartphone öffnet Ihr die FreeOTP-App und klickt auf das Feld mit REDCap. Die Zahl, die erscheint, gebt Ihr in REDCap ein. Falls Ihr nicht schnell genug seid, könnt Ihr es einfach mit der nächsten Zahl wieder versuchen.
 
-> Wichtig: Auch wenn Ihr die Authentifizierung per App eingerichtet habt, könnt Ihr euch jederzeit trotzdem für die Email-Variante entscheiden (wenn Ihr z.B. das Handy nicht dabei habt). 
+> Wichtig: Auch wenn Ihr die Authentifizierung per App eingerichtet habt, könnt Ihr euch jederzeit trotzdem für die E-Mail-Variante entscheiden (wenn Ihr z.B. das Telefon nicht dabei habt). 
