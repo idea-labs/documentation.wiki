@@ -20,7 +20,7 @@ Wir möchten Euch Möglichkeit B) wärmstens ans Herz legen, da man bei den E-Ma
 
 [[images/dual2-640.png]]
 
-3. Den Anweisungen folgen (Den ersten Punkt könnt Ihr überspringen, da ihr FreeOTP ja schon heruntergeladen habt). 
+3. Den Anweisungen folgen (Den ersten Punkt könnt Ihr überspringen, da Ihr FreeOTP ja schon heruntergeladen habt): 
 
 [[images/dual3-640.png]]
 
@@ -30,4 +30,4 @@ Wenn dann das nächste Mal die Aufforderung zur Dual Authentification erscheint,
 
 Auf dem Smartphone öffnet Ihr die FreeOTP-App und klickt auf das Feld mit REDCap. Die Zahl, die erscheint, gebt Ihr in REDCap ein. Falls Ihr nicht schnell genug seid, könnt Ihr es einfach mit der nächsten Zahl wieder versuchen.
 
-> Wichtig: Auch wenn Ihr die Authentifizierung per App eingerichtet habt, könnt Ihr euch jederzeit trotzdem für die E-Mail-Variante entscheiden (wenn Ihr z.B. das Telefon nicht dabei habt). 
+> Wichtig: Auch wenn Ihr die Authentifizierung per App eingerichtet habt, könnt Ihr Euch jederzeit trotzdem für die E-Mail-Variante entscheiden (wenn Ihr z.B. das Telefon nicht dabei habt). 
