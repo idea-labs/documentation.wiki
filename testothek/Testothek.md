@@ -6,7 +6,7 @@ Hier geht es zur **[Suche im Testotheksbestand](https://idea-labs.shinyapps.io/i
 
 > Bitte die Suchseite immer schließen, sobald Ihr fertig seid, da unser Zeitkontingent für die Nutzung der Seite begrenzt ist!
 
-Wir haben euch eine Reihe von Informationen zu [[Suche]], [[Ausleihe]] und [[Rückgabe]] zusammengestellt. Falls etwas entliehen ist, das Ihr gerne hättet oder etwas nicht im Bestand vorhanden ist, dann meldet Euch bei Annett Wilde. 
+Wir haben euch eine Reihe von Informationen zu [[Suche]], [[Ausleihe]] und [[Rückgabe]] zusammengestellt. Falls etwas entliehen ist, das Ihr gerne hättet, könnt Ihr im REDCap-Eintrag nachschauen, wer es entliehen hat und Euch direkt bei der Person melden. Oder Ihr schreibt eine E-Mail an Annett Wilde. Falls etwas nicht im Bestand vorhanden ist, gibt es meist die Möglichkeit, das anzuschaffen. Auch dann genügt eine kurze E-Mail an Annett Wilde. 
 
 Nützliche Links zum Thema Tests und Testverfahren:   
 - [Hogrefe-Testzentrale](https://www.testzentrale.de/)  
