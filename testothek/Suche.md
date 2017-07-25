@@ -24,7 +24,7 @@ Weiterhin kann die Suche anhand bestimmter Kategorien eingegrenzt werden:
 ### 4. Zusätzliche Informationen zu Tests und Trainings anzeigen ###
 
 Auf der Such-Webseite findet Ihr bereits eine Reihe von Informationen zu den Testverfahren und Trainingsmanualen. Falls Ihr Euch den gesamten Eintrag in der zugrunde liegenden REDCap-Datenbank anschauen wollt, müsst Ihr auf den blau unterlegten Link "See in REDCap" klicken. Der komplette Datensatz in REDCap enthält für die Testverfahren weitere Informationen zu Reliabilität, Validität, Normstichprobe, Details zur Zielgruppe, standardisierten Werten etc. Die erweiterte Beschreibung ist noch nicht zu allen Tests vorhanden, wird aber sukzessive ergänzt. 
-**Außerdem könnt Ihr im Redcap-Eintrag auch sehen, von wem ein Test oder Buch entliehen ist.**
+**Außerdem könnt Ihr im Redcap-Eintrag auch sehen, wer etwas entliehen hat.**
 
 ### 5. Eintrag in REDCap anschauen ###
 
