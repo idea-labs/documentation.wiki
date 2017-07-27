@@ -12,7 +12,9 @@
 * [[Das Data Dictionary|Data-Dictionaries]]  
 * [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
 * [[Nutzerrechte und Rollen|Nutzer-und-Rollen]]
+* [[Surveys]]
 
 
 **Projekte durchführen**
 * [[Daten importieren/exportieren|Daten-importieren-und-exportieren]]
+* [[Dasboard|Record-Status-Dashboard]]
