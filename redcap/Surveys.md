@@ -45,7 +45,7 @@ auswählen. Aktiviert das Instrument, das Ihr als Online-Survey verwenden
 möchtet, über den “Enable”-Button.
 
 
-[[images/Survey_onlinedesigner_enable.png]]
+[[images/survey_onlinedesigner_enable.png]]
 
 Sobald Ihr “Enable” angeklickt habt, gelangt Ihr zu den “Survey
 Settings”. Hier können alle formalen Details des Surveys wie Titel,
