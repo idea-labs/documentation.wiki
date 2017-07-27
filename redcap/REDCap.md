@@ -14,7 +14,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - Redcap im Ethikantrag  
 - Nutzerrechte und Rollen zuweisen   
 - Fragebögen und Items entwerfen  
-- Projekt als Umfrage (Survey) einrichten  
+- [[Nutzung von Surveys|Surveys]]  
 - Eine Längsschnittstudie einrichten  
 - Teilnehmer per Mail zu einer Befragung einladen  
 - Entwicklungs/ Produktionsmodus  
@@ -25,7 +25,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - Daten importieren und exportieren  
 - Dateneingabe mit dem Data Entry Form  
 - Reports erstellen  
-- Dashboard anpassen  
+- [[Record Status Dashboard]] 
 
 
 **Links**  
