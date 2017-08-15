@@ -24,12 +24,13 @@ Weiterhin kann die Suche anhand bestimmter Kategorien eingegrenzt werden:
 ### 4. Zusätzliche Informationen zu Tests und Trainings anzeigen ###
 
 Auf der Such-Webseite findet Ihr bereits eine Reihe von Informationen zu den Testverfahren und Trainingsmanualen. Falls Ihr Euch den gesamten Eintrag in der zugrunde liegenden REDCap-Datenbank anschauen wollt, müsst Ihr auf den blau unterlegten Link "See in REDCap" klicken. Der komplette Datensatz in REDCap enthält für die Testverfahren weitere Informationen zu Reliabilität, Validität, Normstichprobe, Details zur Zielgruppe, standardisierten Werten etc. Die erweiterte Beschreibung ist noch nicht zu allen Tests vorhanden, wird aber sukzessive ergänzt. 
+**Außerdem könnt Ihr im Redcap-Eintrag auch sehen, wer etwas entliehen hat.**
 
 ### 5. Eintrag in REDCap anschauen ###
 
-Um einen Eintrag in REDCap anzuschauen, müsst Ihr Euch in [[REDCap|REDCap]] einloggen. Dazu müsst Ihr Euch als Testotheksnutzer/in einloggen (auch wenn Ihr schon einen eigenen REDCap-Account habt). Ihr benötigt außerdem die kostenlose App "FreeOTP" zur Authentifizierung auf Eurem Handy. Einloggen auf REDCap könnt ihr euch mit folgenden Daten:  
+Um einen Eintrag in REDCap anzuschauen, müsst Ihr Euch in [[REDCap|REDCap]] einloggen. Dazu müsst Ihr Euch mit einen Gastaccount der Testothek einloggen (auch wenn Ihr schon einen eigenen REDCap-Account habt). Ihr benötigt außerdem die kostenlose App "FreeOTP" zur Authentifizierung auf Eurem Handy. Einloggen auf REDCap könnt ihr euch mit folgenden Daten:  
 
-`Nutzername: testothek`  
+`Name: testothek`  
 `Passwort: Testothek1!`
 
 Nach der Anmeldung erscheint folgendes Feld: 
@@ -54,4 +55,4 @@ Bitte folgendermaßen vorgehen:
 
 5. Die Zahl, die dann erscheint, in REDCap eingeben. Falls Ihr nicht schnell genug seid, es einfach mit der nächsten Zahl wieder versuchen.  
 
-Die Authentifizierungsapp FreeOTP kann jedesmal wieder genutzt werden, wenn Ihr Euch als Testotheksnutzer/in in REDCap anmelden möchtet. Auch für Euren eigenen REDCap-Account könnt Ihr die App zur Authentifizierung nutzen (müsst sie dann aber mit Eurem eigenen REDCap-Account einrichten).
+Die Authentifizierungsapp FreeOTP kann jedesmal wieder genutzt werden, wenn Ihr Euch als mit dem Testotheksaccount in REDCap anmelden möchtet. Auch für Euren eigenen REDCap-Account könnt Ihr die App zur Authentifizierung nutzen (müsst sie dann aber mit Eurem eigenen REDCap-Account einrichten).
