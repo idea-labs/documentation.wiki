@@ -61,7 +61,7 @@ if (file_cmp == 'same'){
   message <- 'no new entries. Aborting...'
   print(message)
   system(str_c('rm ', tmp_file))
-  pushbullet(message)
+  #pushbullet(message)
 
 } else if (file_cmp == 'different'){
 
