@@ -2,6 +2,7 @@
 
 Hier entsteht die Dokumentations-Website der IdeA-Labore. Wir haben Euch bereits Informationen rund um die Nutzung der Testothek zusammengestellt sowie einige erste Informationen zu REDcap. Weitere Informationen und Anleitungen rund um die IDeA-Labore werden nach und nach ergänzt. Falls Ihr spezifische Informationen benötigt, könnt Ihr uns natürlich jederzeit auch direkt ansprechen. 
 
+* Informationen zu den [[Laboren|lab-documentation]]
 * Informationen zur Zentrums-[[Testothek]]
 * Informationen zu [[Redcap]]
 
