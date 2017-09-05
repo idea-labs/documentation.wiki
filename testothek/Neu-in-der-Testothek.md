@@ -1,13 +1,9 @@
 
-### Literatur
-
-Hartmann, U., Hasselhorn, M. & Gold, A. (2017) (Eds.). Entwicklungsverläufe verstehen - Kinder mit Bildungsrisiken wirksam fördern: Forschungsergebnisse des Frankfurter IDeA-Zentrums. Stuttgart, Germany: Kohlhammer.
-
-Grimm, H. (2012). Störungen der Sprachentwicklung. Grundlagen - Ursachen - Diagnose - Intervention - Prävention. Göttingen, Germany: Hogrefe.
-
-
-
 ### Tests
+
+Lenhard, W., Lenhard, A. & Schneider, W. (2017). Ein Leseverständnistest für Erst- bis Siebtklässler - Version II. Göttingen, Germany: Hogrefe.
+
+Richter, T., Naumann, J., Isberner, M.-B., Neeb, Y. & Knoepke, J. (2017). Prozessbezogene Diagnostik von Lesefähigkeiten im Grundschulalter. Göttingen, Germany: Hogrefe.
 
 NA
 NA
@@ -21,7 +17,10 @@ Endlich, D., Berger, N., Küspert, P., Lenhard, W., Marx, P., Weber, J. & Schnei
 
 Fritz, A., Ehlert, A., Ricken, G. & Balzer, L. (2017) Mathematik- und Rechenkonzepte bei Kindern der ersten Klassenstufe - Diagnose. Göttingen, Germany: Hogrefe.
 
-Ennemoser, M., Krajewski, K. & Sinner, D. (2017). MBK 1+. Test mathematischer Basiskompetenzen ab Schuleintritt. Göttingen, Germany: Hogrefe.
+
+### Literatur
+
+Hartmann, U., Hasselhorn, M. & Gold, A. (2017) (Eds.). Entwicklungsverläufe verstehen - Kinder mit Bildungsrisiken wirksam fördern: Forschungsergebnisse des Frankfurter IDeA-Zentrums. Stuttgart, Germany: Kohlhammer.
 
 
-*(Stand: August, 2017)*
+*(Stand: September, 2017)*
