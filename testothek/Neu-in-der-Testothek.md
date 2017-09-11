@@ -1,8 +1,6 @@
 
 ### Tests
 
-blub
-
 Küspert, P. & W. Schneider (1998). Würzburger Leseprobe (WLLP). Göttingen: Hogrefe.
 
 Stock, C., P. Marx & W. Schneider (2017). Basiskompetenzen für Lese-Rechtschreibleistungen (BAKO 1-4). Göttingen: Hogrefe.
@@ -16,6 +14,8 @@ Schuck, K.-D., D. Eggert & U. Raatz (1994). Columbia Mental Maturity Scale (CMM 
 Lenhard, W., Lenhard, A. & Schneider, W. (2017). ELFE 2. Ein Leseverständnistest für Erst- bis Siebtklässler - Version II. Göttingen, Germany: Hogrefe.
 
 Richter, T., Naumann, J., Isberner, M.-B., Neeb, Y. & Knoepke, J. (2017). ProDi-L. Prozessbezogene Diagnostik von Lesefähigkeiten im Grundschulalter. Göttingen, Germany: Hogrefe.
+
+Dipf-internes Testmaterial für RAN
 
 
 ### Manuale
