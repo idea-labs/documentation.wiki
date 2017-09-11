@@ -17,10 +17,8 @@ Richter, T., Naumann, J., Isberner, M.-B., Neeb, Y. & Knoepke, J. (2017). ProDi-
 
 Dipf-internes Testmaterial für RAN
 
+Dipf-internes Testmaterial für RAN
 
-### Manuale
-
-NA
 
 ### Literatur
 
