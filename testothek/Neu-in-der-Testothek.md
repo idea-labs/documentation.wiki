@@ -1,23 +1,26 @@
 
 ### Tests
 
-Küspert, P. & W. Schneider (1998). Würzburger Leseprobe (WLLP). Göttingen: Hogrefe.
+K<U+00FC>spert, P. & W. Schneider (1998). W<U+00FC>rzburger Leseprobe (WLLP). G<U+00F6>ttingen: Hogrefe.
 
-Stock, C., P. Marx & W. Schneider (2017). Basiskompetenzen für Lese-Rechtschreibleistungen (BAKO 1-4). Göttingen: Hogrefe.
+Stock, C., P. Marx & W. Schneider (2017). Basiskompetenzen f<U+00FC>r Lese-Rechtschreibleistungen (BAKO 1-4). G<U+00F6>ttingen: Hogrefe.
 
-Hampel, P., Petermann, F. & Dickow, B. (2001). Stressverarbeitungsfragebogen von Janke und Erdmann angepasst für Kinder und Jugendliche (SVF-KJ). Göttingen, Germany: Hogrefe.
+Hampel, P., Petermann, F. & Dickow, B. (2001). Stressverarbeitungsfragebogen von Janke und Erdmann angepasst f<U+00FC>r Kinder und Jugendliche (SVF-KJ). G<U+00F6>ttingen, Germany: Hogrefe.
 
-Mattejat, F. & H. Remschmidt (2006). Inventar zur Erfassung der Lebensqualität bei Kindern und Jugendlichen. Bern: Huber.
+Mattejat, F. & H. Remschmidt (2006). Inventar zur Erfassung der Lebensqualit<U+00E4>t bei Kindern und Jugendlichen. Bern: Huber.
 
 Schuck, K.-D., D. Eggert & U. Raatz (1994). Columbia Mental Maturity Scale (CMM 1-3). Weinheim & Basel: Beltz.
 
-Lenhard, W., Lenhard, A. & Schneider, W. (2017). ELFE 2. Ein Leseverständnistest für Erst- bis Siebtklässler - Version II. Göttingen, Germany: Hogrefe.
+Lenhard, W., Lenhard, A. & Schneider, W. (2017). ELFE 2. Ein Leseverst<U+00E4>ndnistest f<U+00FC>r Erst- bis Siebtkl<U+00E4>ssler - Version II. G<U+00F6>ttingen, Germany: Hogrefe.
 
-Richter, T., Naumann, J., Isberner, M.-B., Neeb, Y. & Knoepke, J. (2017). ProDi-L. Prozessbezogene Diagnostik von Lesefähigkeiten im Grundschulalter. Göttingen, Germany: Hogrefe.
+Richter, T., Naumann, J., Isberner, M.-B., Neeb, Y. & Knoepke, J. (2017). ProDi-L. Prozessbezogene Diagnostik von Lesef<U+00E4>higkeiten im Grundschulalter. G<U+00F6>ttingen, Germany: Hogrefe.
 
-Dipf-internes Testmaterial für RAN
+Goth, K. & Schmeck, K. (2009). Das Junior Temperament und Charakter Inventar. G<U+00F6>ttingen, Germany: Hogrefe.
 
-Dipf-internes Testmaterial für RAN
+
+### Manuale
+
+Wei<U+00DF>, R. H. (2006). Grundintelligenztest Skala 2 - Revision. G<U+00F6>ttingen, Germany: Hogrefe. 
 
 
 ### Literatur
