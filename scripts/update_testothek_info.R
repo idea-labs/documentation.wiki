@@ -85,7 +85,9 @@ if (file_cmp == 'same'){
 
   # select last 10 entries
   newest_data <- data %>%
-    filter(row_number() > as.numeric(no_total) - 10) %>%
+    filter(!is.na(apa_cit)) %>%
+    top_n(10, record_id) %>%
+    # filter(row_number() > as.numeric(no_total) - 10) %>%
     select(type, apa_cit, eingang) %>%
     mutate(type = fct_recode(type,
                              'Literatur' = 'Literature',
