@@ -5,7 +5,7 @@ Küspert, P. & W. Schneider (1998). Würzburger Leseprobe (WLLP). Göttingen: Ho
 
 Stock, C., P. Marx & W. Schneider (2017). Basiskompetenzen für Lese-Rechtschreibleistungen (BAKO 1-4). Göttingen: Hogrefe.
 
-Hampel, P., F. Petermann & B. Dickow (2001). Stressverarbeitungsfragebogen von Janke und Erdmann angepasst für inder und Jugendliche (SVF-KJ). Göttingen: Hogrefe
+Hampel, P., Petermann, F. & Dickow, B. (2001). Stressverarbeitungsfragebogen von Janke und Erdmann angepasst für Kinder und Jugendliche (SVF-KJ). Göttingen, Germany: Hogrefe.
 
 Mattejat, F. & H. Remschmidt (2006). Inventar zur Erfassung der Lebensqualität bei Kindern und Jugendlichen. Bern: Huber.
 
@@ -15,13 +15,14 @@ Lenhard, W., Lenhard, A. & Schneider, W. (2017). ELFE 2. Ein Leseverständnistes
 
 Richter, T., Naumann, J., Isberner, M.-B., Neeb, Y. & Knoepke, J. (2017). ProDi-L. Prozessbezogene Diagnostik von Lesefähigkeiten im Grundschulalter. Göttingen, Germany: Hogrefe.
 
-NA
 
 ### Manuale
 
 NA
 
 ### Literatur
+
+Test 123
 
 Rost, D. H. (2009). Intelligenz. Fakten und Mythen. Weinheim & Basel: Belz
 
