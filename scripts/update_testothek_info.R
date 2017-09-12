@@ -55,7 +55,7 @@ system(sed_cmd)
 cmp_cmd <- str_c("cmp -s", tmp_file, overview_file, "&& echo 'same' || echo 'different'", sep = ' ')
 file_cmp <- system(cmp_cmd, intern = TRUE)
 
-if (file_cmp == 'same'){
+if (file_cmp == 'dsame'){
 
   # just remove tmp file and do nothing else
   message <- 'no new entries. Aborting...'
@@ -63,7 +63,7 @@ if (file_cmp == 'same'){
   system(str_c('rm ', tmp_file))
   #pushbullet(message)
 
-} else if (file_cmp == 'different'){
+} else if (file_cmp == 'same'){
 
   # execute git pull
   git_executable <- '/usr/local/bin/git'
