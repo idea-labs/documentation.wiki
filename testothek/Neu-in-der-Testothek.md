@@ -1,9 +1,9 @@
 
 ### Tests
 
-Küspert, P. & W. Schneider (1998). Würzburger Leseprobe (WLLP). Göttingen: Hogrefe.
+Küspert, P. & Schneider, W. (1998). Würzburger Leise Leseprobe (WLLP). Göttingen, Germany: Hogrefe.
 
-Stock, C., P. Marx & W. Schneider (2017). Basiskompetenzen für Lese-Rechtschreibleistungen (BAKO 1-4). Göttingen: Hogrefe.
+Stock, C., Marx, P. & Schneider, W. (2017). Basiskompetenzen für Lese-Rechtschreibleistungen (BAKO 1-4). Göttingen, Germany: Hogrefe.
 
 Hampel, P., Petermann, F. & Dickow, B. (2001). Stressverarbeitungsfragebogen von Janke und Erdmann angepasst für Kinder und Jugendliche (SVF-KJ). Göttingen, Germany: Hogrefe.
 
@@ -25,7 +25,7 @@ Weiß, R. H. (2006). Grundintelligenztest Skala 2 - Revision. Göttingen, German
 
 ### Literatur
 
-Rost, D. H. (2009). Intelligenz. Fakten und Mythen. Weinheim & Basel: Belz
+Rost, D. H. (2009). Intelligenz - Fakten und Mythen. Weinheim, Germany: Belz.
 
 
 *(Stand: September, 2017)*
