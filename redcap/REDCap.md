@@ -26,6 +26,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - Dateneingabe mit dem Data Entry Form  
 - Reports erstellen  
 - [[Record Status Dashboard]] 
+- [[Double-Data-Entry]]
 
 
 **Links**  
