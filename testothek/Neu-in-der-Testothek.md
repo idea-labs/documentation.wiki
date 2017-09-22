@@ -1,8 +1,6 @@
 
 ### Tests
 
-APA-Zitation
-
 Küspert, P. & Schneider, W. (1998). Würzburger Leise Leseprobe (WLLP). Göttingen, Germany: Hogrefe.
 
 Stock, C., Marx, P. & Schneider, W. (2017). Basiskompetenzen für Lese-Rechtschreibleistungen (BAKO 1-4). Göttingen, Germany: Hogrefe.
@@ -16,6 +14,8 @@ Schuck, K.-D., Eggert, D. & Raatz, U. (1994). Columbia Mental Maturity Scale (CM
 Lenhard, W., Lenhard, A. & Schneider, W. (2017). ELFE 2. Ein Leseverständnistest für Erst- bis Siebtklässler - Version II. Göttingen, Germany: Hogrefe.
 
 Richter, T., Naumann, J., Isberner, M.-B., Neeb, Y. & Knoepke, J. (2017). ProDi-L. Prozessbezogene Diagnostik von Lesefähigkeiten im Grundschulalter. Göttingen, Germany: Hogrefe.
+
+Goth, K. & Schmeck, K. (2009). Das Junior Temperament und Charakter Inventar. Göttingen, Germany: Hogrefe.
 
 
 ### Manuale
