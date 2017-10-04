@@ -5,6 +5,7 @@ Hier entsteht die Dokumentations-Website der IdeA-Labore. Wir haben Euch bereits
 * Informationen zu den [[Laboren|lab-documentation]]
 * Informationen zur Zentrums-[[Testothek]]
 * Informationen zu [[Redcap]]
+* Informationen zu [[Booked]]
 
 
 ## Laborteam
