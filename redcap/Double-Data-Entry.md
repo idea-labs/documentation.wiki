@@ -19,7 +19,7 @@ Als erstes benötigt Ihr einen Namen für das Bookmark **(Link Label)**, z.B.: "
 
 https://redcap.idea-frankfurt.eu/redcap/plugins/dde_2_projects_from_index.php?  
 
-Bei **"Link Type"** "Simple Link" anklicken. Unter **"User Access"** könnt Ihr festlegen, wer die Überprüfung der doppelten Dateneingabe durchführen soll. Das sollten nur wenige ausgewählte Personen sein. Von den letzten drei Kästchen muss noch **"Append project ID to URL"** angeklickt werden. Zum Schluss auf **"Add Bookmark"** klicken. In der Leiste auf der linken Seite erscheint jetzt unter Project Bookmarks der Link "Check Double Data Entry".  
+Bei **"Link Type"** "Simple Link" anklicken. Unter **"User Access"** könnt Ihr festlegen, wer die Überprüfung der doppelten Dateneingabe durchführen soll. Das sollten nur wenige ausgewählte Personen sein. Von den letzten drei Kästchen muss noch **"Append project ID to URL"** angeklickt werden. Zum Schluss auf **"Add"** klicken. In der Leiste auf der linken Seite erscheint jetzt unter Project Bookmarks der Link "Check Double Data Entry".  
  
 [[images/dde3.png]] 
 
