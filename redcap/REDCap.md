@@ -17,7 +17,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - [[Nutzung von Surveys|Surveys]]  
 - Eine Längsschnittstudie einrichten  
 - Teilnehmer per Mail zu einer Befragung einladen  
-- [[Produktionsmodus|Production-Modus]]  
+- [[Produktionsmodus|Production-Mode]]  
 - Fertige Instrumente ausprobieren  
 
 **Projekte durchführen**  
