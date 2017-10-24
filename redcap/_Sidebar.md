@@ -11,10 +11,12 @@
 * [[Ein neues Projekt starten|Ein-neues-Projekt-starten]]  
 * [[Das Data Dictionary|Data-Dictionaries]]  
 * [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
-* [[Nutzerrechte und Rollen|Nutzer-und-Rollen]]
-* [[Surveys]]
+* [[Nutzerrechte und Rollen|Nutzer-und-Rollen]]  
+* [[Surveys]]  
+* [[Produktionsmodus|Production-Mode]]
 
 
-**Projekte durchführen**
-* [[Daten importieren/exportieren|Daten-importieren-und-exportieren]]
-* [[Dasboard|Record-Status-Dashboard]]
+**Projekte durchführen**  
+* [[Daten importieren/exportieren|Daten-importieren-und-exportieren]]  
+* [[Dasboard|Record-Status-Dashboard]]  
+* [[Double Data Entry|Double-Data-Entry]]
