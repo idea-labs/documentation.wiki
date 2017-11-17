@@ -1,6 +1,4 @@
 
-## Datenimport, Datenexport, Reports
-
 ### Daten exportieren
 REDCap bietet die Möglichkeit, die erhobenen Daten zu exportieren, um
 mit ihnen in Excel oder SPSS weiter zu arbeiten. Ebenso könnt Ihr die
