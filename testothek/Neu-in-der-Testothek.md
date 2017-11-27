@@ -1,6 +1,8 @@
 
 ### Tests
 
+Schneider, W., Schlagmüller, M. & Ennemoser, M. (2017). Lesegeschwindigkeits- und verständnistest für die Klassen 5-12+. Göttingen (Germany): Hogrefe. 
+
 Hobusch, A., Lutz, N. & Wiest, U. (2016). Sprachstandsüberprüfung und Förderdiagnostik. Testverfahren für Grundschulkinder mit Deutsch als Erst- und Zweitsprache. Hamburg (Germany): Persen.
 
 Küspert, P. & Schneider, W. (1998). Würzburger Leise Leseprobe (WLLP). Göttingen, Germany: Hogrefe.
@@ -14,8 +16,6 @@ Mattejat, F. & Remschmidt, H. (2006). Inventar zur Erfassung der Lebensqualität
 Schuck, K.-D., Eggert, D. & Raatz, U. (1994). Columbia Mental Maturity Scale (CMM 1-3). Weinheim, Germany: Beltz.
 
 Lenhard, W., Lenhard, A. & Schneider, W. (2017). ELFE 2. Ein Leseverständnistest für Erst- bis Siebtklässler - Version II. Göttingen, Germany: Hogrefe.
-
-Richter, T., Naumann, J., Isberner, M.-B., Neeb, Y. & Knoepke, J. (2017). ProDi-L. Prozessbezogene Diagnostik von Lesefähigkeiten im Grundschulalter. Göttingen, Germany: Hogrefe.
 
 
 ### Manuale
