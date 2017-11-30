@@ -28,4 +28,4 @@ Weiß, R. H. (2006). Grundintelligenztest Skala 2 - Revision. Göttingen, German
 Rost, D. H. (2009). Intelligenz - Fakten und Mythen. Weinheim, Germany: Belz.
 
 
-*(Stand: November, 2017)*
+*(Stand: Dezember, 2017)*
