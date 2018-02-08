@@ -8,13 +8,13 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - [[Startseite]]  
 - [[Dual Authentification|Dual-Authentification]] 
  
-**Eine Projekt erstellen**  
+**Ein Projekt erstellen**  
 - Ein neues Projekt starten  
 - Online Designer und Data Dictionary   
 - Redcap im Ethikantrag  
 - Nutzerrechte und Rollen zuweisen   
 - Fragebögen und Items entwerfen  
-- [[Nutzung von Surveys|Surveys]]  
+- [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]  
 - Eine Längsschnittstudie einrichten  
 - Teilnehmer per Mail zu einer Befragung einladen  
 - [[Produktionsmodus|Production-Mode]]  
