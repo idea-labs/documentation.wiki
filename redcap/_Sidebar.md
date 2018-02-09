@@ -11,7 +11,7 @@
 * [[Ein neues Projekt starten|Ein-neues-Projekt-starten]]  
 * [[Das Data Dictionary|Data-Dictionaries]]  
 * [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
-* [[Nutzerrechte und Rollen|Nutzer-und-Rollen]]  
+* [[User Rights und Rollen|User-Rights-und-Rollen]]    
 * [[Surveys]]  
 * [[Produktionsmodus|Production-Mode]]
 
