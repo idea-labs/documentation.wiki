@@ -12,7 +12,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - Ein neues Projekt starten  
 - Online Designer und Data Dictionary   
 - Redcap im Ethikantrag  
-- Nutzerrechte und Rollen zuweisen   
+- [[User   
 - Fragebögen und Items entwerfen  
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]  
 - Eine Längsschnittstudie einrichten  
