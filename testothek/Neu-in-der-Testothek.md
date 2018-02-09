@@ -1,14 +1,9 @@
 
-### Literatur
-
-Rost, D. H. (2009). Intelligenz - Fakten und Mythen. Weinheim, Germany: Belz.
-
-
 ### Tests
 
-Krajewski, K. (2018). Test mathematischer Basiskompetenzen im Kindergartenalter (MBK 0). Göttingen: Hogrefe.
+Krajewski, K. (2018). Test mathematischer Basiskompetenzen im Kindergartenalter (MBK 0). Göttingen, Germany: Hogrefe.
 
-Rindermann, H. (2009): Emotionale-Kompetenz-Fragebogen (EKF). Göttingen: Hogrefe.
+Rindermann, H. (2009): Emotionale-Kompetenz-Fragebogen (EKF). Göttingen, Germany: Hogrefe.
 
 Fox, A.V. (2016). Test zur Überprüfung des Grammatikverständnisses. Idstein, Germany: Schulz-Kirchner-Verlag.
 
@@ -25,4 +20,9 @@ Hobusch, A., Lutz, N. & Wiest, U. (2016). Sprachstandsüberprüfung und Förderd
 Stock, C., Marx, P. & Schneider, W. (2017). Basiskompetenzen für Lese-Rechtschreibleistungen (BAKO 1-4). Göttingen, Germany: Hogrefe.
 
 
-*(Stand: Januar, 2018)*
+### Trainings
+
+Küspert, P., Plume, E., Schneider, W. & Laier, R. (2000).  Würzburger Trainingsprogramm zur phonologischen Bewusstheit und Sprachprogramm zur Buchstaben-Laut-Verknüpfung. Dielheim, Germany: Laier und Becker Psychologie & Multimedia GbR.
+
+
+*(Stand: Februar, 2018)*
