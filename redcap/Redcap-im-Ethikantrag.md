@@ -1,4 +1,4 @@
-###Darstellung von REDCap im Ethikantrag einer Studie
+### Darstellung von REDCap im Ethikantrag einer Studie
 
 Ihr könnt von uns einen Textbaustein für den Ethikantrag bekommen, in dem wir u.a. beschreiben:   
 - wie REDCap funktioniert  
