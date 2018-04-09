@@ -17,12 +17,14 @@ Mayr, P. (2012). Hamburger Schreib-Probe 1-10 (6. Auflage). Stuttgart, Germany: 
 
 Oswald, W.D. (2016). Zahlenverbindungstest. 3. Auflage. Göttingen, Germany: Hogrefe.
 
-Schneider, W., Schlagmüller, M. & Ennemoser, M. (2017). Lesegeschwindigkeits- und verständnistest für die Klassen 5-12+. Göttingen (Germany): Hogrefe. 
-
 
 ### Trainings
+
+Lenhard, A., Lenhard, W. & Küspert, P. (2015). 
+Lesespiele mit Elfe und Mathis. Computerbasierte Leseförderung für die erste bis vierte Klasse. Göttingen, Germany: Hogrefe.
+
 
 Küspert, P., Plume, E., Schneider, W. & Laier, R. (2000).  Würzburger Trainingsprogramm zur phonologischen Bewusstheit und Sprachprogramm zur Buchstaben-Laut-Verknüpfung. Dielheim, Germany: Laier und Becker Psychologie & Multimedia GbR.
 
 
-*(Stand: März, 2018)*
+*(Stand: April, 2018)*
