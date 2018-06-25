@@ -11,6 +11,6 @@
 1. Das andere Tor per Fernbedienung öffnen und reingehen.  
 2. Von Innen die Sperre per Hand reindrücken und gleichzeitig das Schloss entriegeln. 
 
-[[images/tor2.JPG]]
+[[images/tor2-320.JPG]]
  
 3. Das Tor kann jetzt per Fernbedienung wieder normal geöffnet werden. 
