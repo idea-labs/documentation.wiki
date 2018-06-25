@@ -1,7 +1,7 @@
 **Wenn das Garagentor mit der Fernbedienung nur noch hochfährt:**  
 1. **Beim Hochfahren** einmal den **roten Stoppknopf** am Bedienelement an der Wand drücken. Dadurch wird das System zurückgesetzt und das Tor kann wieder normal per Fernbedienung hoch und runter gefahren werden. 
 
-[[images/tor1.JPG]]
+[[images/tor1-640.JPG]]
   
 2. **Sollte das Tor schon ganz oben stehen:** Das Tor mit dem Bedienelement an der Wand nach unten fahren (Pfeilknopf nach unten gedrückt halten). Ihr müsst das Tor nicht komplett nach unten fahren, sondern nur so weit, dass Ihr **mit Schritt 1 weitermachen** könnt.   
 
