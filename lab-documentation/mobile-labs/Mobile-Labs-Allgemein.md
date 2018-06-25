@@ -5,7 +5,7 @@
 - Immer an die Länge des Fahrzeugs denken, insbesondere wenn es um Kurven geht. Im Zweifelsfall Ruhe bewahren und langsam fahren.
 - Die Höhe von 3,20m im Auge behalten, bei Unterführungen u.ä.
 - Bei Einfahrt in die Garage darauf achten, dass man weit genug drin steht und das Tor schließen kann.
-- Falls die Fernsteuerung für das Garagentor nicht richtig funktioniert (bisher nur bei großer Hitze) hat das Garagentor auch noch ein Bedienelement innen. 
+- Falls die Fernsteuerung für das Garagentor nicht richtig funktioniert (bisher nur bei großer Hitze) hat das Garagentor auch noch ein Bedienelement innen. [[Was Ihr bei Problemen mit dem Garagentor tun könnt.|Garagentor-Troubleshooting]]  
 - **WICHTIG**: Bitte achtet darauf, euch nicht außerhalb der Öffnungszeiten im DIPF-Gebäude aufzuhalten, es gibt eine Alarmanlage, die eine Intervention von Polizei und Sicherheitsfirma auslöst. Das Gebäude ist geöffnet:
     -   Montag bis Freitag: 6:00 bis 22:00 Uhr
     -   Samstag, Sonntag & Feiertage: 8:00 bis 20:00 Uhr  
