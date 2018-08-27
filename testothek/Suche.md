@@ -28,7 +28,13 @@ Auf der Such-Webseite findet Ihr bereits eine Reihe von Informationen zu den Tes
 
 ### 5. Eintrag in REDCap anschauen ###
 
-Um einen Eintrag in REDCap anzuschauen, müsst Ihr Euch in [[REDCap|REDCap]] einloggen. Dazu müsst Ihr Euch mit einen Gastaccount der Testothek einloggen (auch wenn Ihr schon einen eigenen REDCap-Account habt). Ihr benötigt außerdem die kostenlose App "FreeOTP" zur Authentifizierung auf Eurem Handy. Einloggen auf REDCap könnt ihr euch mit folgenden Daten:  
+Um einen Eintrag in REDCap anzuschauen, müsst Ihr Euch in [[REDCap|REDCap]] einloggen.
+
+**Wenn Ihr bereits einen REDCap-Account habt:**   
+Ihr könnt Euch mit Eurem eigenen Account einloggen, alle IDeA-Mitglieder mit einem REDCap-Account haben Leserechte für das Projekt "Testverzeichnis". Falls Ihr Euren User-Namen und/oder Passwort vergessen habt: Der User-Name besteht immer aus dem ersten Buchstaben des Vornamens und dem kompletten Nachnamen (z.B. pzimbardo); das Passwort könnt Ihr neu setzen. 
+
+**Wenn Ihr keinen REDCap-Account habt:**   
+Ihr könnt Euch mit dem Gastaccount der Testothek einloggen. Ihr benötigt außerdem die kostenlose App "FreeOTP" zur Authentifizierung auf Eurem Handy. Einloggen auf REDCap könnt ihr euch mit folgenden Daten:  
 
 `Name: testothek`  
 `Passwort: Testothek1!`
