@@ -1,6 +1,6 @@
 ***Hinweis zur Rückgabe von Tests***
 
-**Wenn Ihr einen Tests zurückbringt, bitte die Tests nicht in die Schränke räumen, sondern einfach auf dem Tisch liegen lassen.** 
+**Wenn Ihr Tests zurückbringt, bitte die Tests nicht in die Schränke räumen, sondern einfach auf dem Tisch liegen lassen.** 
 
 Wir ändern dann die Angaben in REDCap und räumen die Tests zurück. 
 
