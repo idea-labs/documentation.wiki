@@ -1,6 +1,8 @@
 
 ### Tests
 
+Moll, K. & Landerl, K. (2014). Salzburger Lese- und Rechtschreibtest 2. Bern (Switzerland): Huber.
+
 Wyschonkon, A., Jurisch, K., Bott, H. & Esser, G. (2018). Motorische Entwicklung im Vor- und Grundschulalter (MOVE 4-8). Göttingen, Germany: Hogrefe
 
 Siegmüller, J., Kauschke, C., von Minnen, S. & Bittner, D. (2011). Test zum Satzverstehen von Kindern. Eine profilorientierte Diagnostik der Syntax. München, Germany: Elsevier. 
@@ -15,8 +17,6 @@ Krajewski, K. (2018). Test mathematischer Basiskompetenzen im Kindergartenalter 
 
 Rindermann, H. (2009): Emotionale-Kompetenz-Fragebogen (EKF). Göttingen, Germany: Hogrefe.
 
-Lenhard, A., Segerer, R., Lenhard, W. & S.P. Suggate (2015). Peabody Picture Vocabulary Test (4. Ausgabe). Frankfurt, M.: Pearson.
-
 
 ### Trainings
 
@@ -27,4 +27,4 @@ Lesespiele mit Elfe und Mathis. Computerbasierte Leseförderung für die erste b
 Küspert, P., Plume, E., Schneider, W. & Laier, R. (2000).  Würzburger Trainingsprogramm zur phonologischen Bewusstheit und Sprachprogramm zur Buchstaben-Laut-Verknüpfung. Dielheim, Germany: Laier und Becker Psychologie & Multimedia GbR.
 
 
-*(Stand: Juli, 2018)*
+*(Stand: September, 2018)*
