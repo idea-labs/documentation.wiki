@@ -24,7 +24,7 @@ Wir unterstützen die am Zentrum tätigen Wissenschaftlerinnen und Wissenschaftl
 
 **Tipp:** Das Wiki kann auch über das Suchfeld ganz oben durchsucht werden. Man muss bei den Suchergebnissen dann nur links die Kategorie *Wikis* anklicken.
 
-## Laboratory team
+## Das Laborteam
 
 Unsere Kontaktdaten findet Ihr auf der [IDeA-Homepage](http://www.idea-frankfurt.eu/de/labore):
 
