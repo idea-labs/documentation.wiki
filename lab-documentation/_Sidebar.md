@@ -2,7 +2,8 @@
 
 **Allgemeines**  
 * [[Anfahrtsbeschreibung|Anfahrtsbeschreibung-Solmsstraße]]
-* [[Klingelsystem & Parkplätze|Klingelsystem-für-Besucher]]  
+* [[Klingelsystem & Parkplätze|Klingelsystem-für-Besucher]]
+* [[Betreuungsbereich|Betreuungsbereich]]  
 
 **Labore**  
 * [[Mobile Labore allgemein|Mobile-Labs-Allgemein]]  
