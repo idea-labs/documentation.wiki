@@ -2,7 +2,7 @@
 
 Hier entsteht die Dokumentations-Website der IDeA-Labore. Wir haben Euch bereits Informationen rund um die Nutzung der Testothek zusammengestellt sowie einige erste Informationen zu REDCap, Booked und den Laboren allgemein. Weitere Informationen und Anleitungen rund um die IDeA-Labore werden nach und nach ergänzt. Falls Ihr spezifische Informationen benötigt, könnt Ihr uns natürlich jederzeit auch direkt ansprechen.
 
-**Was wir machen:**  
+##Unser Angebot    
 Wir unterstützen die am Zentrum tätigen Wissenschaftlerinnen und Wissenschaftler bei der Planung und Durchführung von Untersuchungen in den Laboren des IDeA-Zentrums sowie in Kindertagesstätten und Schulen. Unser Angebot umfasst u.a.
 
 * Unterstützung bei der [[Akquise von Untersuchungsteilnehmern|Teilnehmeraquise]], z.B. durch Hilfe bei der Erstellung von Flyern und Broschüren oder der Gestaltung von Belohnungsmaterialien (z.B. Forschertagebuch)  
@@ -11,8 +11,10 @@ Wir unterstützen die am Zentrum tätigen Wissenschaftlerinnen und Wissenschaftl
 * Nutzungsmöglichkeit von [[Laboren|Laborräume]] sowie [[Testbussen|mobile-labs]] für diverse Untersuchungen (z.B. Einzel- und Gruppenuntersuchungen, [[Eyetracking]], [[EEG]], [[MRT-Training]]) in einem kinder- und familienfreundlichen Ambiente  
 * [[Ausleihe|Ausleihe-von-Equipment]] von verschiedensten technischen Hilfsmitteln für Untersuchungen (z.B. Testcomputer, Videokameras, Aufnahmegeräte, Stoppuhren etc.)  
 * Bereitstellung eines Systems zur Buchung von Laborräumen und Verwaltung von Testterminen ([[Booked]])  
-* Bereitstellung und Schulung in der Nutzung eines elektronischen Systems zur Verwaltung von Forschungsdaten ([[REDCap]])
+* Bereitstellung und Schulung in der Nutzung eines elektronischen Systems zur Verwaltung von Forschungsdaten ([[REDCap]])  
 
+##Kontakt   
+Wenn Ihr ein Angebot der IDeA-Labore nutzen wollt (egal ob Ihr REDCap oder die Laborräume nutzen oder nur etwas ausleihen wollt) wendet Euch an [Annett Wilde](mailto:annett.wilde@dipf.de).
 
 ## Quick navigation
 
