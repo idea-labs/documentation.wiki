@@ -27,4 +27,4 @@ Lesespiele mit Elfe und Mathis. Computerbasierte Leseförderung für die erste b
 Küspert, P., Plume, E., Schneider, W. & Laier, R. (2000).  Würzburger Trainingsprogramm zur phonologischen Bewusstheit und Sprachprogramm zur Buchstaben-Laut-Verknüpfung. Dielheim, Germany: Laier und Becker Psychologie & Multimedia GbR.
 
 
-*(Stand: September, 2018)*
+*(Stand: Oktober, 2018)*
