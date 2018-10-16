@@ -27,7 +27,7 @@ um Teilnehmende zu Eurem Projekt einzuladen.
 Wenn Ihr Personen zu Eurem Projekt einladen möchtet, könnt Ihr
 dies über einen E-Mail-Verteiler (siehe Punkt 2.1) und/oder einen
 öffentlichen Link (Public Survey Link, siehe Punkt 2.2) machen. 
-Falls Ihr doch kein Survey verwenden wollt oder es nur mal ausprobieren möchtet, könnt Ihr es jederzeit wieder deaktivieren. Hinweise dazu findet Ihr am Ende dieser Seite. 
+Falls Ihr doch keinen Survey verwenden wollt oder es nur mal ausprobieren möchtet, könnt Ihr es jederzeit wieder deaktivieren. Hinweise dazu findet Ihr am Ende dieser Seite. 
 
 
 # 1. Survey als Teil eines Projektes
