@@ -75,8 +75,7 @@ dazugehörigen Record-ID gespeichert. Beachtet dazu jedoch die Hinweise zur [[An
 
 Sofern Ihr es noch nicht gemacht habt, legt (am besten im Instrument
 “Personal Information”) eine Variable an, unter der die E-Mail-Adresse
-der Versuchsperson gespeichert wird. Aktiviert zusätzlich als Validation
-“E-Mail”.
+der Versuchsperson gespeichert wird. **Wichtig:** Aktiviert auf der rechten Seite unter "Validation" das Feld “E-Mail”. Nur dann ist der nächste Schritt möglich. 
 
 
 [[images/Survey_email_validation.png]]
