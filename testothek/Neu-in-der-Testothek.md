@@ -9,22 +9,23 @@ Schmidt, S., M. Ennemoser & K. Krajewski (2013). Deutscher Mathematiktest für n
 
 Moll, K. & Landerl, K. (2014). Salzburger Lese- und Rechtschreibtest 2. Bern (Switzerland): Huber.
 
-Wyschonkon, A., Jurisch, K., Bott, H. & Esser, G. (2018). Motorische Entwicklung im Vor- und Grundschulalter (MOVE 4-8). Göttingen, Germany: Hogrefe
-
-Siegmüller, J., Kauschke, C., von Minnen, S. & Bittner, D. (2011). Test zum Satzverstehen von Kindern. Eine profilorientierte Diagnostik der Syntax. München, Germany: Elsevier. 
-
-Oswald, W. D. (2016). Zahlen-Verbindungs-Test (ZVT). 3. überarbeitete und neu normierte Auflage. Göttingen: Hogrefe.
-
-Paleczek, L., S. Seifert, T. obendrauf, S. Schwab & B. Gasteiger-Klicpera (2018). Differenzierter LeseTest - Dekodieren (DiLe.D). Göttingen: Hogrefe.
-
 
 ### Trainings
 
 Kaufmann, S. & J. H. Lorenz (2009). Elementar. Erste Grundlagen in Mathematik. Braunschweig: Westermann
 
-Lenhard, A., Lenhard, W. & Küspert, P. (2015). 
-Lesespiele mit Elfe und Mathis. Computerbasierte Leseförderung für die erste bis vierte Klasse. Göttingen, Germany: Hogrefe.
 
+### Literatur
+
+ANderson. J. R. (1996). Kognitive Psychologie (2. Auflage). Heidelberg: Spektrum.
+
+American Psychological Association (2010). Publication Manual of the American Psychological Association (6th Edition). London: American Psychological Association.
+
+Bösel, Rainer M. (2006). Das Gehirn. Ein Lehrbuch der funktionellen Anatomie für die Psychologie. Stuttgart: Kohlhammer.
+
+Carol McDonald Connor & Peggy MacCardle (2015). Adcances in Reading Intervention. Baltimore, London, Sydney: Paul H. Brooks
+
+Rösler, F. (2011). Psychophysiologie der Kognition. Eine Einführung in die Kognitive Neurowissenschaft. Heidelberg: Spektrum
 
 
 *(Stand: November, 2018)*
