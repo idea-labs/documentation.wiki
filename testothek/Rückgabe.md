@@ -1,7 +1,7 @@
 ***Hinweis zur Rückgabe von Tests***
 
-**Wenn Ihr Tests zurückbringt, bitte die Tests nicht in die Schränke räumen, sondern einfach auf dem Tisch liegen lassen.** 
+Rückgaben sollen nur am Bibliothekstresen erfolgen. Die Beschäftigten der Bibliothek bringen die Tests dann zurück in die Testothek. Wir ändern dann die Angaben in REDCap und räumen die Tests zurück. 
 
-Wir ändern dann die Angaben in REDCap und räumen die Tests zurück. 
 
-Aus der Schloßstraße können Tests auch einfach per Hauspost zurückgeschickt werden (an [Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde)). 
+**Bitte die Tests nicht selbstständig zurück in die Schränke räumen, da wir dann die Rückgabe nicht mehr nachvollziehen können.** 
+
