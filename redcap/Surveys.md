@@ -61,6 +61,10 @@ der “List of Instruments” im Online Designer.
 
 [[images/Survey_onlinedesigner_surveysettings.png]]
 
+**Umfrage beenden:** Wenn Ihr eine Umfrage beenden möchtet, könnt Ihr in den Survey Settings ein Enddatum eintragen. Ihr könnt auf diese Weise eine Umfrage nur eine begrenzte Zeit laufen lassen oder eine laufende Umfrage jederzeit beenden. 
+
+ [[images/Survey_Expiration.png]]
+
 **Hinweis:** Wenn Ihr ein Survey als Teil einer Studie verwendet, und es
 werden die Records vor dem Versenden des Surveys angelegt, darf dieses
 nicht das erste Instrument in der Liste sein. Wenn Ihr ein Survey
