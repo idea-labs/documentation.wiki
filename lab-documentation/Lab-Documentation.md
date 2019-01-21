@@ -3,6 +3,6 @@ Hier findet Ihr zukünftig Informationen rund um die IDeA-Labore. Einige Hinweis
 
 **Allgemeines:**  
 * [[Anfahrtsbeschreibung|Anfahrtsbeschreibung]]  
-* [[Parken für Gäste|Parken]]
+* [[Hinweise Tiefgarage PEG|Hinweise-Parken]]
 * [[Betreuungsbereich|Betreuungsbereich]]
 
