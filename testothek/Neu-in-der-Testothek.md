@@ -1,5 +1,13 @@
 
+### Trainings
+
+Kaufmann, S. & J. H. Lorenz (2009). Elementar. Erste Grundlagen in Mathematik. Braunschweig: Westermann
+
+
 ### Tests
+
+Grob, A. & Hagmann-von Arx, P. (2018). Intelligence and Development Scales - 2. Intelligenz- und Entwicklungsskalen für Kinder und Jugendliche. Göttingen, Germany: Hogrefe. 
+
 
 Grund, M., R. Leonhart & C. L. Naumann (2017). Diagnostischer Rechtschreibtest für 5. Klassen (DRT 5). E. aktualisierte und neu normierte Auflage. Göttingen: Hogrefe.
 
@@ -7,25 +15,18 @@ Roick, T., D. Gölitz & M. Hasselhorn (2018). Deutscher Mathematiktest für drit
 
 Schmidt, S., M. Ennemoser & K. Krajewski (2013). Deutscher Mathematiktest für neunte Klassen (DEMAT 9). Göttingen: Hogrefe.
 
-Moll, K. & Landerl, K. (2014). Salzburger Lese- und Rechtschreibtest 2. Bern (Switzerland): Huber.
-
-
-### Trainings
-
-Kaufmann, S. & J. H. Lorenz (2009). Elementar. Erste Grundlagen in Mathematik. Braunschweig: Westermann
-
 
 ### Literatur
 
-ANderson. J. R. (1996). Kognitive Psychologie (2. Auflage). Heidelberg: Spektrum.
-
 American Psychological Association (2010). Publication Manual of the American Psychological Association (6th Edition). London: American Psychological Association.
+
+Anderson. J. R. (1996). Kognitive Psychologie (2. Auflage). Heidelberg: Spektrum.
 
 Bösel, Rainer M. (2006). Das Gehirn. Ein Lehrbuch der funktionellen Anatomie für die Psychologie. Stuttgart: Kohlhammer.
 
-Carol McDonald Connor & Peggy MacCardle (2015). Adcances in Reading Intervention. Baltimore, London, Sydney: Paul H. Brooks
+McDonald Connor, C. & MacCardle, P. (2015). Advances in Reading Intervention. Baltimore: Paul H. Brooks.
 
 Rösler, F. (2011). Psychophysiologie der Kognition. Eine Einführung in die Kognitive Neurowissenschaft. Heidelberg: Spektrum
 
 
-*(Stand: November, 2018)*
+*(Stand: Januar, 2019)*
