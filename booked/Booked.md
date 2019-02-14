@@ -1,6 +1,5 @@
-Booked ist das zentrale Buchungssystem der IDeA-Labore. Darüber könnt
-Ihr die Laborräume in der Solmsstraße und die IDeA-Busse buchen. Bitte tragt alle Buchungen von Laborräumen und Bussen ein. So ist das Laborteam immer über Nutzungen informiert und kann den Betreuungsbereich und die
-Laborräume vorbereiten. Nur so ist ein reibungsloser Testablauf möglich. Außerdem kommt es so auch nicht zu Kollisionen zwischen verschiedenen Projekten.
+Booked ist das zentrale Buchungssystem der IDeA-Labore. Darüber könnt Ihr die Laborräume buchen. Bitte tragt alle Buchungen von Laborräumen ein. So ist das Laborteam immer über Nutzungen informiert und kann den Betreuungsbereich und die
+Laborräume vorbereiten. Nur so ist ein reibungsloser Testablauf möglich. Außerdem kommt es so auch nicht zu Kollisionen zwischen verschiedenen Projekten. Bitte bucht nur die Räume, die mit der Laborkoordination abgesprochen sind.
 
 Wir vergeben pro Projekt einen Booked-Account, Ihr könnt also den Accountnamen
 und das Passwort an alle, die für das Projekt arbeiten, weitergeben.
