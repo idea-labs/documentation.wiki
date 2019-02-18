@@ -9,6 +9,8 @@ Hier findet Ihr zukünftig Informationen rund um die IDeA-Labore. Einige Hinweis
 * [[Hinweise zur Buchung der Parkplätze im PEG|Hinweise-Parken]]  
 * Empfang der Eltern und Kinder am DIPF
 
+Wir haben in Nextcloud eine Reihe von Word-Dokumenten eingestellt, die Ihr gern für Euer Projekt nutzen und auch anpassen könnt. Für eine gute Ansicht und vor allem, wenn Ihr die Dokumente bearbeiten wollt, empfiehlt es sich, sie herunterzuladen:   
+* [Empfang von Eltern, Nutzung der Telefone im Empfangsbereich](https://cloud.dipf.de/s/4JEXR9f8FNpM8z4)
 
 
 
