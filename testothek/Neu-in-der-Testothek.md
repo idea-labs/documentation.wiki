@@ -1,10 +1,8 @@
 
-### Trainings
-
-Kaufmann, S. & J. H. Lorenz (2009). Elementar. Erste Grundlagen in Mathematik. Braunschweig: Westermann
-
-
 ### Tests
+
+Daseking, M. & Petermann, F. (2013). BRIEF-P.
+Verhaltensinventar zur Beurteilung exekutiver Funktionen für das Kindergartenalter. Bern (Switzerland): Huber.  
 
 Grob, A. & Hagmann-von Arx, P. (2018). Intelligence and Development Scales - 2. Intelligenz- und Entwicklungsskalen für Kinder und Jugendliche. Göttingen, Germany: Hogrefe. 
 
@@ -29,4 +27,4 @@ McDonald Connor, C. & MacCardle, P. (2015). Advances in Reading Intervention. Ba
 Rösler, F. (2011). Psychophysiologie der Kognition. Eine Einführung in die Kognitive Neurowissenschaft. Heidelberg: Spektrum
 
 
-*(Stand: Januar, 2019)*
+*(Stand: Februar, 2019)*

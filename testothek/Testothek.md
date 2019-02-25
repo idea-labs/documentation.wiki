@@ -1,7 +1,6 @@
-Die Testothek enthält eine umfangreiche Sammlung an Testverfahren und Trainingsmanualen und -materialien. Außerdem gibt es eine kleine Bibliothek zu verschiedenen Themen wie Diagnostik, Förderung sowie pädagogischen und psychologischen Grundlagen. Die Testothek umfasst derzeit 222 Tests, 81 Trainingsverfahren und 101 Bücher. Hier findet ihr aktuelle [[Neuzugänge|Neu-in-der-Testothek]]. 
+Die Testothek enthält eine umfangreiche Sammlung an Testverfahren und Trainingsmanualen und -materialien. Außerdem gibt es eine kleine Bibliothek zu verschiedenen Themen wie Diagnostik, Förderung sowie pädagogischen und psychologischen Grundlagen. Die Testothek umfasst derzeit 223 Tests, 81 Trainingsverfahren und 101 Bücher. Hier findet ihr aktuelle [[Neuzugänge|Neu-in-der-Testothek]]. 
 
-Die Testothek befindet sich in der Bibliothek im 1. OG. Sie ist abgeschlossen, bitte am Empfang der Bibliothek melden, jemand von der Bibliothek schließt Euch auf. Die Bibliothek ist Montag bis Donnerstag von 9 bis 17 Uhr und Freitags bis 15.30 Uhr geöffnet.   
-Die Testothek wird verwaltet von [Dr. Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde) und [Filip Marinkovic](http://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic).
+Die Testothek befindet sich in der Solmsstraße im 1. OG in Raum D125. Die Testothek und die Ausleihe werden verwaltet von [Dr. Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde) und [Filip Marinkovic](http://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic).
 
 Hier geht es zur **[Suche im Testotheksbestand](https://idea-labs.shinyapps.io/idea_testothek/)**.
 
