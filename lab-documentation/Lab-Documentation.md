@@ -5,7 +5,7 @@ Hier findet Ihr zukünftig Informationen rund um die IDeA-Labore. Einige Hinweis
 * [[Betreuungsbereich|Betreuungsbereich]]  
 
 **Anfahrt, Parken und Zugang zum DIPf:**  
-* [[Anfahrt|Anfahrtsbeschreibung]]  
+* [[Anfahrt|Anfahrtsbeschreibung]] noch nicht fertig   
 * [[Hinweise zur Buchung der Parkplätze im PEG|Hinweise-Parken]]  
 * Empfang der Eltern und Kinder am DIPF
 
