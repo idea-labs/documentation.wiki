@@ -3,12 +3,12 @@
 
 Anderson. J. R. (1996). Kognitive Psychologie (2. Auflage). Heidelberg: Spektrum.
 
-Bösel, Rainer M. (2006). Das Gehirn. Ein Lehrbuch der funktionellen Anatomie für die Psychologie. Stuttgart: Kohlhammer.
-
 Rösler, F. (2011). Psychophysiologie der Kognition. Eine Einführung in die Kognitive Neurowissenschaft. Heidelberg: Spektrum
 
 
 ### Tests
+
+Weiß, R. H. (2019). Grundintelligenztest Skala 2 . Revision (CFT 20-R) mit Wortschatztest und Zahlenfolgentest - Revision (WS/ZF-R). 2. überarbeitete Auflage. Göttingen, Germany: Hogrefe.
 
 Ibrahimovic, N. & Bulheller, S. (2013). Rechtschreibtest - aktuelle Rechtschreibung. Frankfurt am Main: Pearson.
 
@@ -33,4 +33,4 @@ Stock, C. & Schneider, W. (2011). PHONIT. Ein Trainingsprogramm zur Verbesserung
 Karma, K. (2012). AUDILEX. Das Lesetherapie-Programm.
 
 
-*(Stand: April, 2019)*
+*(Stand: Juni, 2019)*
