@@ -1,27 +1,26 @@
 
 ### Trainings
 
+Lenhard, A., Lenhard, W. & Klauer, K. J. (2011). Denkspiele mit Elfe und Mathis. Förderung des logischen Denkvermögens für das Vor- und Grundschulalter. Göttingen, Germany: Hogrefe.
+
 Everts, R. & Ritter, B. (2017). Das Memo-Training.
 Memo, der vergessliche Elefant - Mit Gedächtnistraining spielerisch zum Lernerfolg. Göttingen, Germany: Hogrefe.
 
 
 Penner, Z. (unbekannt). Das Präpokit. Materlialien zur Förderung der Raumpräpositionen im Deutschen. Schweiz: kon-lab 
 
-Ritter, C. & Scheerer-Neumann, G. (2009). PotsBlitz. Das Potsdamer Lesetraining. Köln: ProLog
-
-Stock, C. & Schneider, W. (2011). PHONIT. Ein Trainingsprogramm zur Verbesserung der phonologischen Bewusstheit und Rechtschreibleistung im Grundschulalter. Germany, Göttingen: Hogrefe.
-
 
 ### Tests
 
+Drechsler, R. & Steinhausen, H.-C. (2013). BRIEF
+Verhaltensinventar zur Beurteilung exekutiver Funktionen. Deutschsprachige Adaptation des Behavior Rating Inventory of Executive Function (BRIEF) von G. A. Gioia, P. K. Isquith, S. C. Guy und L. Kenworthy und der Self-Report Version (BRIEF-SR) von S. C. Guy, P. K. Isquith und G. A. Gioia. Göttingen, Germany: Hogrefe. 
+
+
+Lidzba, K., Christiansen, H. & Drechsler, R. (2013). Conners Skalen zu Aufmerksamkeit und Verhalten - 3. Deutschsprachige Adaptation der Conners 3rd Edition (Conners 3) von C. Keith Conners. Göttingen, Germany: Hogrefe. 
+
+Petermann, U. & Petermann, F. (2014). Schülereinschätzliste für Sozial- und Lernverhalten. Göttingen, Germany: Hogrefe. 
+
 Weiß, R. H. (2019). Grundintelligenztest Skala 2 . Revision (CFT 20-R) mit Wortschatztest und Zahlenfolgentest - Revision (WS/ZF-R). 2. überarbeitete Auflage. Göttingen, Germany: Hogrefe.
-
-Ibrahimovic, N. & Bulheller, S. (2013). Rechtschreibtest - aktuelle Rechtschreibung. Frankfurt am Main: Pearson.
-
-
-### Software
-
-Karma, K. (2012). AUDILEX. Das Lesetherapie-Programm.
 
 
 ### Literatur
