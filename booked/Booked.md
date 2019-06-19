@@ -99,8 +99,8 @@ Um einen Raum zu buchen, wählt zuerst unter „Change Calendar“ den
 entsprechenden Raum aus (Ist kein konkreter Raum ausgewählt, erscheint
 eine Fehlermeldung). Es öffnet sich dann ein Auswahlmenü, bei dem Ihr
 auf „Create Reservation“ klicken könnt. Klickt im Kalender auf den
-entsprechenden Tag und tragt Testzeitraum und weitere für Euch relevante
-Daten ein.
+entsprechenden Tag und tragt Testzeitraum den Namen der Versuchsleitung ein. Ihr könnt auch weitere für Euch relevante
+Daten eintragen (Namen der Versuchspersonen, ob ein Parkplatz gebucht wurde etc.). All diese Informationen können nur innerhalb Eures Projektes gesehen werden. 
 
 Sinnvoll ist es, die Räume mit einer Pufferzeit vor und nach der
 eigentlichen Testung zu buchen (mindestens eine halbe Stunde). 
