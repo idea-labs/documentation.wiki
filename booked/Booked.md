@@ -1,4 +1,4 @@
-Booked ist das zentrale Buchungssystem der IDeA-Labore über das Ihr die Laborräume buchen könnt. Für uns ist es wichtig, über alle Nutzungen im Vorfeld informiert zu werden, dann können wir den Betreuungsbereich (und eventuell die
+Booked ist das zentrale Buchungssystem der IDeA-Labore, über das Ihr die Laborräume buchen könnt. Für uns ist es wichtig, über alle Nutzungen im Vorfeld informiert zu werden, dann können wir den Betreuungsbereich (und eventuell die
 Laborräume) für euch vorbereiten. Es hilft uns auch, wenn Versuchspersonen warten aber keine Versuchsleitung da ist. 
 
 ### 1. Wichtige Hinweis zur Nutzung von Booked  
@@ -12,8 +12,12 @@ Informationen zu den Buchungen sehen.  Ihr könnt nur die Räume buchen, die mit
 Folgendes bitten wir auf jeden Fall zu berücksichtigen:   
 - Bitte tragt wirklich **alle Testtermine** in den Laborräumen ein. Auch wenn sich sehr kurzfristig ein Termin ergibt oder ändert, tragt es bitte ein.  
 - Es ist sehr sinnvoll, wenn jede Person, die Termine vereinbart (egal ob Hilfskraft oder Projektleitung), diese auch selbst einträgt. So können auch kurzfristige Änderungen schnell eingetragen werden.   
-- Es sollte auf jeden Fall unter "Experimenter" der Name der Person, die die Testungen dann auch tatsächlich durchführt, eingetragen werden (meist sind das Hilfskräfte, Praktikant*innen etc.). So können wir im Zweifelsfall (falls z.B. Versuchspersonen da sind, aber niemand vom Projekt) schnell die richtige Ansprechperson finden.  
+- Es sollte auf jeden Fall unter "Experimenter" der Name der Person, **die die Testung dann auch tatsächlich durchführt**, eingetragen werden. So können wir im Zweifelsfall (falls z.B. Versuchspersonen da sind, aber niemand vom Projekt) schnell die richtige Ansprechperson finden.   
+- Bitte
+achtet darauf, dass alle Personen, die die Laborräume nutzen, in die Liste der Nutzerinnen und Nutzer der IDeA-Labore (http://j.mp/2tVD0pp)
+eingetragen sind, damit wir Euch im Notfall schnell erreichen können. 
 
+### 2. Dashboard
 
 Booked ist sehr intuitiv und man kann wenig falsch machen, daher geben
 wir Euch hier nur eine Übersicht der wichtigsten Funktionen sowie ein
@@ -25,7 +29,7 @@ Navigiert wird in Booked über die Reiter „Dashboard“, „My Account“ und
 [[images/Booked_dashboard.png]]
 
 
-### 2. Dashboard
+
 
 Unter dem Reiter „Dashboard“ findet Ihr einen Überblick zu allen
 anstehenden Terminen. Das Dashboard ist zudem die Startseite, die nach
@@ -99,10 +103,7 @@ entsprechenden Tag und tragt Testzeitraum und weitere für Euch relevante
 Daten ein.
 
 Sinnvoll ist es, die Räume mit einer Pufferzeit vor und nach der
-eigentlichen Testung zu buchen (mindestens eine halbe Stunde). Bitte
-achtet auch darauf, dass alle Personen, die Laborräume oder Busse
-nutzen, in die Liste der Nutzerinnen und Nutzer der IDeA-Labore (http://j.mp/2tVD0pp)
-eingetragen sind, damit wir Euch im Notfall schnell erreichen können.
+eigentlichen Testung zu buchen (mindestens eine halbe Stunde). 
 
 [[images/Booked_createres.png]]
 
