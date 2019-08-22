@@ -1,15 +1,4 @@
 
-### Trainings
-
-Lenhard, A., Lenhard, W. & Klauer, K. J. (2011). Denkspiele mit Elfe und Mathis. Förderung des logischen Denkvermögens für das Vor- und Grundschulalter. Göttingen, Germany: Hogrefe.
-
-Everts, R. & Ritter, B. (2017). Das Memo-Training.
-Memo, der vergessliche Elefant - Mit Gedächtnistraining spielerisch zum Lernerfolg. Göttingen, Germany: Hogrefe.
-
-
-Penner, Z. (unbekannt). Das Präpokit. Materlialien zur Förderung der Raumpräpositionen im Deutschen. Schweiz: kon-lab 
-
-
 ### Tests
 
 Drechsler, R. & Steinhausen, H.-C. (2013). BRIEF
@@ -20,17 +9,22 @@ Lidzba, K., Christiansen, H. & Drechsler, R. (2013). Conners Skalen zu Aufmerksa
 
 Petermann, U. & Petermann, F. (2014). Schülereinschätzliste für Sozial- und Lernverhalten. Göttingen, Germany: Hogrefe. 
 
-Weiß, R. H. (2019). Grundintelligenztest Skala 2 . Revision (CFT 20-R) mit Wortschatztest und Zahlenfolgentest - Revision (WS/ZF-R). 2. überarbeitete Auflage. Göttingen, Germany: Hogrefe.
+
+### Trainings
+
+Borys, T., Friedemann, H.-G., Guder, K.-U., Herrmann, C., Kühnau, S., Lippmann, F., Lüthje, T., Maier, P. H., Meyer, W., Neißl, U., Pyroth, S., Renner, A., Schmidt, K., Siegel, & S., Schmittlutz, S. (2012). Der Nussknacker - Arbeitsheft Testen und Fördern Klasse 2. Stuttgart: Ernst Klett Verlag
+
+Borys, T., Friedemann, H.-G., Guder, K.-U., Herrmann, C., Kühnau, S., Lippmann, F., Lüthje, T., Maier, P. H., Meyer, W., Neißl, U., Pyroth, S., Renner, A., Schmidt, K., Siegel, & S., Schmittlutz, S. (2012). Der Nussknacker 4 - Arbeitsheft Testen und Fördern Klasse 4. Stuttgart: Ernst Klett Verlag
+
+Fuchs, L., S., Fuchs, D., Karns, K., & Phillips, N. (2009). Peer Assisted Learning Strategies 3rd Grade - Math Methods for Grades 2-6. Nashville: Vanderbilt University
+
+Fuchs, L., S., Fuchs, D., Karns, K., & Phillips, N. (2009). Peer Assisted Learning Strategies 4th Grade - Math Methods for Grades 2-6. Nashville: Vanderbilt University
+
+Fuchs, L., S., Fuchs, D., Karns, K., & Phillips, N. (2009). Peer Assisted Learning Strategies 4th Grade - Math Methods for Grades 2-6. Nashville: Vanderbilt University
+
+Lippmann, F., Maier, P.H., & Neißl, U. (2012). Der NussKnacker 3 - Arbeitsheft Testen und Fördern Klasse 3. Stuttgart: Ernst Klett Verlag
+
+Lenhard, A., Lenhard, W. & Klauer, K. J. (2011). Denkspiele mit Elfe und Mathis. Förderung des logischen Denkvermögens für das Vor- und Grundschulalter. Göttingen, Germany: Hogrefe.
 
 
-### Literatur
-
-Fahrenberg, J. & Myrtek, M. (Eds.). (1996). Ambulatory Assessment. Computer-Assisted Psychological and Psychophysiological Methods in Monitoring and Field Studies. Goettingen, Germany: Hogrefe & Huber. 
-
-
-Fixsen, D.L. & Ogden, T. (2014). Implementation Research, Practice, and Policy. Göttingen, Germany: Hogrefe. 
-
-Preckel, M. & Vock, M. (2013). Hochbegabung. Ein Lehrbuch zu Grundlagen, Diagnostik und Fördermöglichkeiten. Göttingen, Germany: Hogrefe.
-
-
-*(Stand: Juni, 2019)*
+*(Stand: August, 2019)*
