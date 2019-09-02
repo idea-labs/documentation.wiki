@@ -32,9 +32,9 @@ Ihr könnt dann zwischen **"Add with Custom Rights"** oder **"Assign to Role"** 
 
 [[images/userrights1.png]]
 
-Ihr gebt den Namen der Person ein, die Zugang zum Projekt erhalten soll und wählt die entsprechende Person aus. Wenn Ihr "Assign to Role" aufklappt, könnt Ihr die passende Rolle auswählen. Wird die Person, die Ihr zum Projekt hinzufügen wollt, nicht angezeigt, hat sie noch keinen REDCap-Account. Mit einer Mail an den Admin (Annett Wilde oder Janosch Linkersdörfer) könnt Ihr einen REDCap-Account für die Person beantragen. 
+Ihr gebt den Namen der Person ein, die Zugang zum Projekt erhalten soll und wählt die entsprechende Person aus. Wenn Ihr "Assign to Role" aufklappt, könnt Ihr die passende Rolle auswählen. Wird die Person, die Ihr zum Projekt hinzufügen wollt, nicht angezeigt, hat sie noch keinen REDCap-Account. Mit einer Mail an den Admin könnt Ihr einen REDCap-Account für die Person beantragen. 
 
 [[images/userrights2.png]]
 
-Entscheidet Ihr Euch für **"Add with Custom Rights"** erscheint die Box mit den [[Aktivitäten|User-Rights]], in der bestimmte Rechte voreingestellt sind. Ihr müsst dann selbst entscheiden, welche Rechte die Person haben soll. 
+Entscheidet Ihr Euch für **"Add with Custom Rights"** erscheint die Box mit den [[Aktivitäten|User-Rights]], in der bestimmte Rechte voreingestellt sind. Ihr müsst dann selbst entscheiden, welche Rechte die Person haben soll. Wir empfehlen dieses Vorgehen nur, wenn Ihr schon Erfahrung mit REDCap habt und eine spezielle Kombination von Rechten vergeben wollt, die in den voreingestellten Rollen nicht enthalten ist. 
 
