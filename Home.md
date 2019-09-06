@@ -8,8 +8,8 @@ Wir unterstützen die am Zentrum tätigen Wissenschaftlerinnen und Wissenschaftl
 * Unterstützung bei der [[Akquise von Untersuchungsteilnehmern|Teilnehmeraquise]], z.B. durch Hilfe bei der Erstellung von Flyern und Broschüren oder der Gestaltung von Belohnungsmaterialien (z.B. Forschertagebuch)  
 * Beratung bei der Auswahl von standardisierten Leistungstests und Ausleihe dieser Tests aus der Zentrums-[[Testothek]]  
 * Methodische Beratung und technische Unterstützung bei der Planung und Durchführung experimenteller und neurowissenschaftlicher Studien  
-* Nutzungsmöglichkeit von [[Laboren|Laborräume]] sowie [[Testbussen|mobile-labs]] für diverse Untersuchungen (z.B. Einzel- und Gruppenuntersuchungen, [[Eyetracking]], [[EEG]], [[MRT-Training]]) in einem kinder- und familienfreundlichen Ambiente  
-* [[Ausleihe|Ausleihe-von-Equipment]] von verschiedensten technischen Hilfsmitteln für Untersuchungen (z.B. Testcomputer, Videokameras, Aufnahmegeräte, Stoppuhren etc.)  
+* Nutzungsmöglichkeit von [[Laboren|Laborräume]] für Erhebungen (z.B. Einzel- und Gruppenuntersuchungen, [[Eyetracking]], [[EEG]], [[MRT-Training]]) in einem kinder- und familienfreundlichen Ambiente  
+* Ausleihe von verschiedensten technischen Hilfsmitteln für Untersuchungen (z.B. Testcomputer, Videokameras, Aufnahmegeräte, Stoppuhren etc.)  
 * Bereitstellung eines Systems zur Buchung von Laborräumen und Verwaltung von Testterminen ([[Booked]])  
 * Bereitstellung und Schulung in der Nutzung eines elektronischen Systems zur Verwaltung von Forschungsdaten ([[REDCap]])  
 
