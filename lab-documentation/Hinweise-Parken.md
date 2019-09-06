@@ -2,7 +2,7 @@ Bitte klärt bei der Terminabsprache mit den Eltern, ob sie mit dem Auto kommen.
 Momentan (Stand Januar 2019) ist die Tiefgarage Montag-Freitag von 7:00-20:00 Uhr geöffnet. Nach dem Umbau der Max-Horkheimer-Straße wird die Zufahrt 24 Stunden an sieben Tagen der Woche möglich sein.  
 
 ### Ablauf
-  - Mindestens 24 Stunden bevor die Eltern kommen, müsst Ihr sie bei der Parkplatzverwaltung der Goethe-Uni anmelden. Die Emailadresse erhaltet Ihr von einem Mitglied des Laborteams. Bitte setzt die Laborkoordinatorin Annett Wilde in CC (annett.wilde@dipf.de).  
+  - Mindestens 24 Stunden bevor die Eltern kommen, müsst Ihr sie bei der Parkplatzverwaltung der Goethe-Uni anmelden. Die Emailadresse erhaltet Ihr von einem Mitglied des Laborteams.  
   - Schreibt in Eurer Mail, dass Ihr einen (oder mehrere) der für die IDeA-Labore reservierten Parkplätze nutzen wollt.     
   - Nennt in Eurer E-Mail das Auto-Kennzeichen und das Datum, an dem die Eltern kommen. Die Uhrzeit ist nicht notwendig.   
 - Es muss erkennbar sein, dass die E-Mail vom DIPF kommt (entsprechende Emailadresse oder Signatur).   
