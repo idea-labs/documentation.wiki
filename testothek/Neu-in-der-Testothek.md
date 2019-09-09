@@ -7,10 +7,10 @@ Verhaltensinventar zur Beurteilung exekutiver Funktionen. Deutschsprachige Adapt
 
 Lidzba, K., Christiansen, H. & Drechsler, R. (2013). Conners Skalen zu Aufmerksamkeit und Verhalten - 3. Deutschsprachige Adaptation der Conners 3rd Edition (Conners 3) von C. Keith Conners. Göttingen, Germany: Hogrefe. 
 
-Petermann, U. & Petermann, F. (2014). Schülereinschätzliste für Sozial- und Lernverhalten. Göttingen, Germany: Hogrefe. 
-
 
 ### Trainings
+
+Tacke, Gero (2012). Flüssig lesen lernen 2/3. Stuttgart, Germany: Klett. 
 
 Borys, T., Friedemann, H.-G., Guder, K.-U., Herrmann, C., Kühnau, S., Lippmann, F., Lüthje, T., Maier, P. H., Meyer, W., Neißl, U., Pyroth, S., Renner, A., Schmidt, K., Siegel, & S., Schmittlutz, S. (2012). Der Nussknacker - Arbeitsheft Testen und Fördern Klasse 2. Stuttgart: Ernst Klett Verlag
 
@@ -27,4 +27,4 @@ Lippmann, F., Maier, P.H., & Neißl, U. (2012). Der NussKnacker 3 - Arbeitsheft 
 Lenhard, A., Lenhard, W. & Klauer, K. J. (2011). Denkspiele mit Elfe und Mathis. Förderung des logischen Denkvermögens für das Vor- und Grundschulalter. Göttingen, Germany: Hogrefe.
 
 
-*(Stand: August, 2019)*
+*(Stand: September, 2019)*
