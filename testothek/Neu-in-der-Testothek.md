@@ -1,13 +1,4 @@
 
-### Tests
-
-Drechsler, R. & Steinhausen, H.-C. (2013). BRIEF
-Verhaltensinventar zur Beurteilung exekutiver Funktionen. Deutschsprachige Adaptation des Behavior Rating Inventory of Executive Function (BRIEF) von G. A. Gioia, P. K. Isquith, S. C. Guy und L. Kenworthy und der Self-Report Version (BRIEF-SR) von S. C. Guy, P. K. Isquith und G. A. Gioia. Göttingen, Germany: Hogrefe. 
-
-
-Lidzba, K., Christiansen, H. & Drechsler, R. (2013). Conners Skalen zu Aufmerksamkeit und Verhalten - 3. Deutschsprachige Adaptation der Conners 3rd Edition (Conners 3) von C. Keith Conners. Göttingen, Germany: Hogrefe. 
-
-
 ### Trainings
 
 Tacke, Gero (2012). Flüssig lesen lernen 2/3. Stuttgart, Germany: Klett. 
@@ -27,4 +18,11 @@ Lippmann, F., Maier, P.H., & Neißl, U. (2012). Der NussKnacker 3 - Arbeitsheft 
 Lenhard, A., Lenhard, W. & Klauer, K. J. (2011). Denkspiele mit Elfe und Mathis. Förderung des logischen Denkvermögens für das Vor- und Grundschulalter. Göttingen, Germany: Hogrefe.
 
 
-*(Stand: September, 2019)*
+### Tests
+
+Döpfner, M., Plück, J., & Kinnen, C. (2014). Deutsche Schulalter-Formen der Child Behavior Checklist von Thomas M. Achenbach. Göttingen, Germany: Hogrefe.
+
+Endlich, D., Küspert, P., Lenhard, W., MArx, P., & Schneider, W. (2019). Laute, Reime, Sprache - Würzburger Screening zur Früherkennung von Lese-Rechtschreibschwierigkeiten.Göttingen, Germany: Hogrefe.
+
+
+*(Stand: Dezember, 2019)*
