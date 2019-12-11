@@ -8,8 +8,8 @@ Hier geht es zur **[Suche im Testotheksbestand](https://idea-labs.shinyapps.io/i
 > Bitte die Suchseite immer schließen, sobald Ihr fertig seid, da unser Zeitkontingent für die Nutzung der Seite begrenzt ist!
 
 
-Neben Tests zur Ausleihe gibt es auch **Testhefte**, die in anderen Projekten übrig geblieben sind und die gerne verwendet werden können: 
-[Übersicht über Testhefte](https://cloud.dipf.de/s/orD3eR7yrwM17IM)
+Neben Tests zur Ausleihe gibt es auch **Testhefte**, die in anderen Projekten übrig geblieben sind und die gerne verwendet werden können. Hier findet Ihr eine 
+[Übersicht über verfügbare Testhefte](https://cloud.dipf.de/s/orD3eR7yrwM17IM).
    
 Wir haben euch eine Reihe von Informationen zu [[Suche]], [[Ausleihe]] und [[Rückgabe]] zusammengestellt. Falls etwas entliehen ist, das Ihr gerne hättet, könnt Ihr im REDCap-Eintrag nachschauen, wer es entliehen hat und Euch direkt bei der Person melden. Oder Ihr schreibt eine E-Mail an Annett Wilde. Falls etwas nicht im Bestand vorhanden ist, gibt es meist die Möglichkeit, das anzuschaffen. Auch dann genügt eine kurze E-Mail an Annett Wilde. 
 
