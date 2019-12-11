@@ -1,4 +1,4 @@
-Die Testothek enthält eine umfangreiche Sammlung an Testverfahren und Trainingsmanualen und -materialien. Außerdem gibt es eine kleine Bibliothek zu verschiedenen Themen wie Diagnostik, Förderung sowie pädagogischen und psychologischen Grundlagen. Die Testothek umfasst derzeit 231 Tests, 93 Trainingsverfahren und 104 Bücher. Hier findet ihr aktuelle [[Neuzugänge|Neu-in-der-Testothek]]. 
+Die Testothek enthält eine umfangreiche Sammlung an Testverfahren und Trainingsmanualen und -materialien. Außerdem gibt es eine kleine Bibliothek zu verschiedenen Themen wie Diagnostik, Förderung sowie pädagogischen und psychologischen Grundlagen. Die Testothek umfasst derzeit 228 Tests, 93 Trainingsverfahren und 104 Bücher. Hier findet ihr aktuelle [[Neuzugänge|Neu-in-der-Testothek]]. 
 
 Die Testothek befindet sich in der Bibliothek im 1. OG. Sie ist abgeschlossen, bitte am Empfang der Bibliothek melden, jemand von der Bibliothek schließt Euch auf. Die Bibliothek ist Montag bis Donnerstag von 9 bis 17 Uhr und Freitags bis 15:30 Uhr geöffnet.   
 Die Testothek wird verwaltet von [Dr. Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde) und [Filip Marinkovic](http://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic).
@@ -7,6 +7,10 @@ Hier geht es zur **[Suche im Testotheksbestand](https://idea-labs.shinyapps.io/i
 
 > Bitte die Suchseite immer schließen, sobald Ihr fertig seid, da unser Zeitkontingent für die Nutzung der Seite begrenzt ist!
 
+
+Neben Tests zur Ausleihe gibt es auch Testhefte, die in anderen Projekten übrig geblieben sind und gerne verwendet werden können. 
+[Übersicht über Testhefte](https://cloud.dipf.de/s/orD3eR7yrwM17IM)
+   
 Wir haben euch eine Reihe von Informationen zu [[Suche]], [[Ausleihe]] und [[Rückgabe]] zusammengestellt. Falls etwas entliehen ist, das Ihr gerne hättet, könnt Ihr im REDCap-Eintrag nachschauen, wer es entliehen hat und Euch direkt bei der Person melden. Oder Ihr schreibt eine E-Mail an Annett Wilde. Falls etwas nicht im Bestand vorhanden ist, gibt es meist die Möglichkeit, das anzuschaffen. Auch dann genügt eine kurze E-Mail an Annett Wilde. 
 
 Nützliche Links zum Thema Tests und Testverfahren:   
