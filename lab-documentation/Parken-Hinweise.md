@@ -9,7 +9,7 @@ Momentan (Stand Januar 2019) ist die Tiefgarage Montag-Freitag von 7:00-20:00 Uh
 - Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen am besten eine Sammelmail schicken.   
 - Wir haben eine Anfahrtsbeschreibung vorbereitet, die Ihr für Eurer Projekt adaptieren könnt. (Link zu Nextcloud, folgt)
 
-> Wichtig: Die Emailadresse der Parkplatzverwaltung ist **nur für den internen Gebrauch!** Bitte **keinesfalls** die Adresse an die Eltern weitergeben oder die Eltern bei Eurer Mail in CC setzen. 
+> Wichtig: Die Emailadresse der Parkplatzverwaltung ist **nur für den internen Gebrauch!** Bitte **keinesfalls** die Adresse an die Eltern weitergeben oder die Eltern bei Eurer Mail in CC setzen! 
 
 ### Bitte weist Eure Gäste auf folgendes hin (siehe auch Anfahrtsbeschreibung):  
   - Die Tiefgarage kann immer eigenständig verlassen werden; nur die Einfahrt ist beschränkt.  
