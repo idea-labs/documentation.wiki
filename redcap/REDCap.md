@@ -26,8 +26,6 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - Dateneingabe mit dem Data Entry Form  
 - Reports erstellen  
 - [[Record Status Dashboard]] 
-- [[Double Data Entry|Double-Data-Entry]]
-
 
 **Links**  
 - [Hilfe und FAQs auf der REDCap-Seite](https://redcap.idea-frankfurt.eu/redcap/index.php?action=help)
