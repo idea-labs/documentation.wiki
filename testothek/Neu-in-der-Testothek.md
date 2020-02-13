@@ -1,6 +1,8 @@
 
 ### Tests
 
+Lohaus, A., Eschenbeck, H., Kohlmann, C.-H., Klein-Heßling, J. (2018). Fragebogen zur Erhebung von Stress und Stressbewältigung im Kindes- und Jugendalter - Revision. Göttingen, Germany: Hogrefe.
+
 Jack, M. (2007). Fragebogen zur ERfassung von Reessourcen und Selbstmanagementsfähigkeiten. Göttingen, Germany: Hogrefe
 
 Kubinger, K. D., Hagenmüller, B. (2019). Gruppentest zur Erfassung der Intelligenz auf Basis des AID. Göttingen, Germany: Hogrefe
@@ -16,8 +18,6 @@ Wechsler, D. (2009). Wechsler Individual Achievement Test (3rd ed.). Bloomington
 Lang-Stereotest AG. (2018). Lang-Stereotest. Küsnacht, Lang-Stereotest AG
 
 Paul,T., Thiel, A. (2005). Eating  Disorder Inventory-2. Göttingen, Hogrefe.
-
-Endlich, D., Küspert, P., Lenhard, W., MArx, P., & Schneider, W. (2019). Laute, Reime, Sprache - Würzburger Screening zur Früherkennung von Lese-Rechtschreibschwierigkeiten.Göttingen, Germany: Hogrefe.
 
 
 ### Manuale
