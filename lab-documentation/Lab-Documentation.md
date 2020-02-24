@@ -1,5 +1,5 @@
 
-Hier findet Ihr zukünftig Informationen rund um die IDeA-Labore. Einige Hinweise und Anleitungen sind schon jetzt online: 
+Hier findet Ihr alle möglichen Informationen rund um die IDeA-Labore, die Nutzung der Testräume und zum Betreuungsbereich.  
 
 **Allgemeines:**  
 * [[Betreuungsbereich|Betreuungsbereich]]   
