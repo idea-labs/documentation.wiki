@@ -1,11 +1,9 @@
 [[Lab-Documentation]]
 
-**Allgemeines**  
-* [[Anfahrtsbeschreibung|Anfahrtsbeschreibung-Solmsstraße]]
-* [[Klingelsystem & Parkplätze|Klingelsystem-für-Besucher]]
-* [[Betreuungsbereich|Betreuungsbereich]]  
+* [[Laborleischlüssel|Laborleihschlüssel]]  
+* [[Betreuungsbereich]]  
+* [[Hinweise Parken|Parken-Hinweise]] 
 
-**Labore**  
-* [[Mobile Labore allgemein|Mobile-Labs-Allgemein]]  
+
 
 
