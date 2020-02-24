@@ -3,7 +3,8 @@ Hier findet Ihr zukünftig Informationen rund um die IDeA-Labore. Einige Hinweis
 
 **Allgemeines:**  
 * [[Betreuungsbereich|Betreuungsbereich]]   
-*  [[Laborleihschlüssel|Laborleihschlüssel]] 
+*  [[Laborleihschlüssel|Laborleihschlüssel]]   
+*  [[Empfang]]
 
 **Anfahrt, Parken und Zugang zum DIPf:**  
 * [[Anfahrt|Anfahrtsbeschreibung]] noch nicht fertig   
