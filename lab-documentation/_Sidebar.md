@@ -1,6 +1,6 @@
 [[Lab-Documentation]]
 
-* [[Laborleischlüssel|Laborleihschlüssel]]  
+* [[Laborleischlüssel]]  
 * [[Betreuungsbereich]]  
 * [[Hinweise Parken|Parken-Hinweise]] 
 
