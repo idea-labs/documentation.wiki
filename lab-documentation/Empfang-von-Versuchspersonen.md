@@ -1,9 +1,8 @@
 **Empfang von Versuchspersonen**  
 
 ***Bei Terminvereinbarung***  
-* Gebt im Projektflyer oder bei der Terminvereinbarung eine Telefonnummer an, unter der die Eltern bzw. Versuchspersonen zu Testzeiten jemanden erreichen können (Handynummer/ Festnetznummer mit Weiterleitung/ Projekthandy), sodass die Eltern sich melden können, wenn sie z.B. zu spät sind oder den Weg nicht finden.   
-* Eine Telefonnummer der Projektleitung, unter der nur manchmal jemand zu erreichen ist, ist für diese Zwecke nicht hilfreich.  
-* Alle Testungen in [[Booked]] eintragen. Unter „Experimenter“ unbedingt eintragen, wer die Testung durchführt. 
+* Gebt im Projektflyer oder bei der Terminvereinbarung eine Telefonnummer an, unter der die Eltern bzw. Versuchspersonen zu Testzeiten jemanden erreichen können (Handynummer/ Festnetznummer mit Weiterleitung/ Projekthandy), sodass die Eltern sich melden können, wenn sie z.B. zu spät sind oder den Weg nicht finden.    
+* Alle Testungen in [[Booked]] eintragen. Nur so können wir wartenden Versuchspersonen helfen, falls niemand vom  Unter „Experimenter“ unbedingt eintragen, wer die Testung durchführt. 
 
 ***Vor der Testung***  
 * Seid schon vor der vereinbarten Zeit da (ca. 15 Minuten) und haltet Euch nach Möglichkeit im Betreuungsbereich auf.   

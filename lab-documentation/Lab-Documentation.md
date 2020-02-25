@@ -4,7 +4,7 @@ Hier findet Ihr alle möglichen Informationen rund um die IDeA-Labore, die Nutzu
 **Allgemeines:**  
 * [[Betreuungsbereich|Betreuungsbereich]]   
 *  [[Laborleihschlüssel|Laborleihschlüssel]]   
-*  [[Empfang]]
+*  [[Empfang von Versuchspersonen|Empfang-von-Versuchspersonen]]
 
 **Anfahrt, Parken und Zugang zum DIPf:**  
 * [[Anfahrt|Anfahrtsbeschreibung]] noch nicht fertig   
