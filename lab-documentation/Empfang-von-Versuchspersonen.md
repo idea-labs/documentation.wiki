@@ -10,14 +10,14 @@
 * Da der Weg zum DIPF momentan nicht einfach zu finden ist, solltet Ihr Verspätungen bei Eurer Zeitplanung berücksichtigen.   
 * Versuchspersonen können sich am Empfang melden und eigenständig in den 2. Stock kommen.  
 * Nach 17 Uhr sollen Versuchspersonen durch den Seiteneingang eingelassen werden. Hinweise dazu findet Ihr [[hier|Betreuungsbereich]].  
+* Wasser (Sprudelwasser und Leitungswasser) und ein paar Gläser auf den Tisch stellen.  
+* Wenn Ihr nicht sicher seid, dass das Wasser in der Glaskaraffe frisch ist, neues Wasser holen.  
+* Kaffeemaschine anschalten. Achtet darauf, dass in der Kaffeemaschine genügend Wasser ist! 
+* Weitere [[Hinweise|Betreuungsbereich]] zum Betreuungsbereich.
 
 **Begrüßung der Versuchspersonen**  
-* Am Besten Wasser und ein paar Gläser auf den Tisch stellen.  
-* Leitungswasser in Glaskaraffe bereitstellen, wenn Ihr nicht sicher seid, dass es frisch ist, neues Wasser holen.  
-* Kaffeemaschine anschalten und die Eltern fragen, ob sie Kaffee oder Tee möchten.  
-* Wichtig: achtet darauf, dass in der Kaffeemaschine genügend Wasser ist!  
-* Einen Vorrat an Milch, Kaffee, Tee und Sprudelwasser findet ihr in der Küche.  
-* Wenn Ihr eine neue Packung Milch öffnet, bitte unbedingt das Öffnungsdatum darauf schreiben.    
+* Die Eltern bzw. Versuchspersonen auf Getränke hinweisen.  
+
 
 
 **Nach der Testung**  
@@ -27,4 +27,4 @@
 
 **Absage von Testterminen**  
 * Falls Ihr einen Testtermin absagen müsst: bitte möglichst lange im vorraus und nach Möglichkeit telefonisch und nicht per E-Mail.    
-* Falls Ihr sehr kurzfristig absagen müsst und nur eine Emailadresse habt: entweder dafür sorgen, dass trotzdem jemand da ist und die Person nicht umsonst warten muss (Falls Ihr im Testraum seid, Tür offen lassen) oder sagt am Empfang des DIPF (extern: 24708-0, intern 100) Bescheid, sodass die DIPF-Mitarbeiter*in dort es an die Versuchspersonen weitergeben kann.
+* Falls Ihr sehr kurzfristig absagen müsst und nur eine Emailadresse habt: entweder dafür sorgen, dass trotzdem jemand da ist und die Person nicht umsonst warten muss (falls Ihr im Testraum seid, Tür offen lassen) oder sagt am Empfang des DIPF (extern: 24708-0, intern 100) Bescheid, sodass die DIPF-Mitarbeiter*in dort es an die Versuchspersonen weitergeben kann.
