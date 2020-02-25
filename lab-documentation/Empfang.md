@@ -9,8 +9,8 @@
 * Seid schon vor der vereinbarten Zeit da (ca. 15 Minuten) und haltet Euch nach Möglichkeit im Betreuungsbereich auf.   
 * Auch wenn gerade (noch) keine Testung ansteht, haltet euch im Betreuungsbereich auf oder lasst die Tür Eures Testraums offen (falls Versuchspersonen zu früh oder zu spät kommen).   
 * Da der Weg zum DIPF momentan nicht einfach zu finden ist, solltet Ihr Verspätungen bei Eurer Zeitplanung berücksichtigen.   
-* Versuchspersonen können sich am Empfang melden und eigenständig in den 2. Stock kommen.
-* Nach 17 Uhr sollen Versuchspersonen durch den Seiteneingang eingelassen werden.   
+* Versuchspersonen können sich am Empfang melden und eigenständig in den 2. Stock kommen.  
+* Nach 17 Uhr sollen Versuchspersonen durch den Seiteneingang eingelassen werden. Hinweise dazu findet Ihr [[hier|Betreuungsbereich]].  
 
 ***Begrüßung der Versuchspersonen***  
 * Am Besten Wasser und ein paar Gläser auf den Tisch stellen.  
