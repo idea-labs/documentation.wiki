@@ -1,5 +1,3 @@
-# Längsschnittdaten aus REDCap in SPSS nutzen
-
 Wenn Ihr Längsschnittdaten mit mehreren Events aus REDCap in SPSS exportiert, sind die einzelnen Events in Zeilen angelegt:   
 
 [[images/longtowide_long.png]]
