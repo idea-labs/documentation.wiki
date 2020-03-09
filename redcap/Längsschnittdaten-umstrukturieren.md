@@ -19,6 +19,6 @@ Im anschließenden Fenster „Ja, Daten werden nach ID- und Indexvariablen sorti
 
 Nun können Optionen für die Anordnung der Variablen ausgewählt werden. Dies ist optional und nach eigenem Bedarf zu entscheiden. Es reicht wenn Ihr die Default-Option ausgewählt lasst und auf „Weiter“ klickt. 
 
-Im letzten Fenster auf „Daten jetzt umstrukturieren“ und dann auf „Fertigstellen“ klicken. Die Daten sollten jetzt so dargestellt werden:
+Im letzten Fenster auf „Daten jetzt umstrukturieren“ und dann auf „Fertigstellen“ klicken. Die Daten sollten jetzt so dargestellt werden, dass für jede Versuchsperson die Werte der einzelnen Messzeitpunkte in einer Zeile angeordnet sind.  
 
 [[images/umstrukturieren5.png]]
