@@ -5,7 +5,7 @@ Wenn Ihr Längsschnittdaten mit mehreren Events aus REDCap in SPSS exportiert, s
 Um in SPSS rechnen zu können, benötigt Ihr jedoch die Events in Spalten. Um das zu erreichen, könnt Ihr in REDCap die Funktion "Long-Format zu Wide-Format umstrukturieren" nutzen.  
 Zuallererst empfiehlt es sich, ein Backup der Daten zu machen. Falls bei der Umstrukturierung falsche Variablen ausgewählt werden, kann es zu Datenverlust kommen! Um Daten vom Long-Format ins Wide-Format umzustrukturieren, müsst Ihr zuerst auf den Reiter „Daten“ klicken und dann auf „Umstrukturieren“. 
 
-[[images/umstrukturieren2-640.png]]
+[[images/umstrukturieren2.png]]
 
 Daraufhin öffnet sich der Assistent für die Datenumstrukturierung, in dem Ihr dann den Punkt „Umstrukturieren ausgewählter Fälle in Variablen“ wählt und auf „Weiter“ klickt.
 
