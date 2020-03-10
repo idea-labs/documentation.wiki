@@ -1,4 +1,3 @@
-### User Rights und Rollen  
 
 Wenn man ein Projekt erstellt hat und es anderen REDCap-Nutzer/-innen zugänglich machen möchte, muss man diese Personen als User zum Projekt hinzufügen. Für jeden User kann man aus einer Vielzahl von [[Aktivitäten|User-Rights]] wählen, die die Person im Projekt durchführen darf oder nicht (z.B. Daten eingeben, importieren oder exportieren, Records löschen, Reports erstellen). Da es sehr viele Aktivitäten gibt und es gerade für REDCap-Neulinge nicht ganz einfach ist, zu erkennen, was man braucht und was nicht, werden bestimmte Aktivitäten, die für eine Position nützlich sind, in **Rollen** gebündelt.  
 
