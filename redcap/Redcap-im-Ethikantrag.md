@@ -1,6 +1,4 @@
-### Darstellung von REDCap im Ethikantrag einer Studie
-
-Ihr könnt von uns einen Textbaustein für den Ethikantrag bekommen, in dem wir u.a. beschreiben:   
+Wenn Ihr in für Eure Erhebung REDCap nutzen wollt, könnt ihr von uns einen Textbaustein für den Ethikantrag bekommen, in dem wir u.a. beschreiben:   
 - wie REDCap funktioniert  
 - wie die Daten aufbewahrt und gesichert werden  
 - wie der Zugriff auf den Server erfolgt  
