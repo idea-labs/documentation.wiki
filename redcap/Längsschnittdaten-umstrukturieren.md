@@ -1,17 +1,16 @@
-Wenn Ihr Längsschnittdaten mit mehreren Events aus REDCap in SPSS exportiert, sind die einzelnen Events in Zeilen angelegt:   
+Wenn Ihr Längsschnittdaten mit mehreren Events aus REDCap in SPSS exportiert, sind die einzelnen Events einer Versuchsperson in Zeilen angelegt:   
 
 [[images/umstrukturieren1.png]]
 
-Um in SPSS rechnen zu können, benötigt Ihr jedoch die Events in Spalten. Um das zu erreichen, könnt Ihr in REDCap die Funktion "Long-Format zu Wide-Format umstrukturieren" nutzen.  
-Zuallererst empfiehlt es sich, ein Backup der Daten zu machen. Falls bei der Umstrukturierung falsche Variablen ausgewählt werden, kann es zu Datenverlust kommen! Um Daten vom Long-Format ins Wide-Format umzustrukturieren, müsst Ihr zuerst auf den Reiter „Daten“ klicken und dann auf „Umstrukturieren“.  
+Um in SPSS rechnen zu können, benötigt Ihr jedoch die Events in Spalten und nur eine Zeile pro Versuchsperson. Um das zu erreichen, könnt Ihr in REDCap im Menü unter "Daten" die Funktion "Umstrukturieren" nutzen.      
 
 [[images/umstrukturieren2.png]]
 
-Daraufhin öffnet sich der Assistent für die Datenumstrukturierung, in dem Ihr dann den Punkt „Umstrukturieren ausgewählter Fälle in Variablen“ wählt und auf „Weiter“ klickt.
+Es öffnet sich der Assistent für die Datenumstrukturierung, in dem Ihr den Punkt „Umstrukturieren ausgewählter Fälle in Variablen“ wählt und auf „Weiter“ klickt.
 
 [[images/umstrukturieren3.png]]
 
-Daraufhin muss eine ID-Variable und eine Indexvariable ausgewählt werden. Als ID-Variable wählt Ihr die Variable, die die Versuchsperson identifiziert, in REDCap wäre das die Variable "record id“. Die Indexvariable gibt an, wonach sortiert werden soll. Bei Längsschnittstudien muss hier die Variable angegeben werden, die den Zeitpunkt markiert: in REDCAp ist das die Variable „redcap event name“.
+Daraufhin muss eine ID-Variable und eine Indexvariable ausgewählt werden. Als ID-Variable wählt Ihr die Variable, die die Versuchsperson identifiziert, in REDCap wäre das die Variable "record id“. Die Indexvariable gibt an, wonach sortiert werden soll. Bei Längsschnittstudien muss hier die Variable angegeben werden, die den Zeitpunkt markiert. In REDCAp ist das die Variable „redcap event name“.
 
 [[images/umstrukturieren4.png]]
 
