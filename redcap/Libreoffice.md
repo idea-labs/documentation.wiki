@@ -8,18 +8,21 @@ Zuerst müssen Sie die beiden Dateien in das richtige Format bringen. Die Vergle
 Die Primärdatei, also die Datei, in der die Änderungen letztendlich vorgenommen werden, sollte ebenfalls im ODS-Format gespeichert werden. Dies hat den Vorteil, dass die Änderungsvorschläge beim Speichern ebenfalls gesichert werden. Sie können also die Datei zwischenzeitlich schließen, ohne den Vergleich neu initiieren zu müssen. Der Dateiname sollte dabei mit dem Zusatz "_Master" o.ä. im Namen abgespeichert werden.  
 
 Es empfiehlt sich gerade bei großen Datensätzen unter "View"->"Freeze Cells"->"Freeze First Column" und "Freeze First Row" auszuwählen. Dadurch sieht man beim Vergleichen immer die Spaltennamen und die VPN-Codes.  
+
 [[imges/libreoffice_freeze.png]]
 
 ## Vergleichen
 Nachdem Sie die Vorbereitungen durchgeführt haben, wählen Sie in der Primärdatei "Edit"->"Track Changes"->"Compare Document" aus. Als Ziel bestimmen Sie hier die Vergleichsdatei.  
-[[images/libreoffice/menu]].
+
+[[images/libreoffice/menu.png]].
 
 Es ist hilfreich, das nun offene "Manage Changes"-Fenster zu verbreitern, sodass die "Comment"-Spalte sichtbar wird. In dieser sehen Sie die Unterschiede zwischen den beiden Dateien. Alternativ können sie auch mit dem Mauszeiger auf ein Feld gehen, auf das sich ein Änderungsvorschlag bezieht (erkennbar an den roten Rahmenlinien), dadurch sollte dann ein Popup mit der vorgeschlagen Änderung erscheinen (siehe Beispiel).  
 
 Die vorgeschlagenen Änderungen beziehen sich immer darauf, was sich in der Primärdatei gegenüber der Vergleichsdatei geändert hat. Änderungsvorschläge, bei denen die Daten in der Vergleichsdatei richtig und in der Primärdatei falsch sind, müssen also abgelehnt werden. Andersherum müssen Änderungsvorschläge, bei denen die Daten in der Vergleichsdatei richtig und in der Primärdatei falsch sind, akzeptiert werden.
 
 ## Beispiel
-[[images/libreoffice_example]]
+
+[[images/libreoffice_example.png]]
 
 Hier hat sich in der Primärdatei ein Zahlendreher eingeschlichen, der in der Vergleichsdatei korrigiert wurde. Deshalb muss die Änderung abgelehnt werden.
 
