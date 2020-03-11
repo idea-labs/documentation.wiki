@@ -9,12 +9,12 @@ Die Primärdatei, also die Datei, in der die Änderungen letztendlich vorgenomme
 
 Es empfiehlt sich gerade bei großen Datensätzen unter "View"->"Freeze Cells"->"Freeze First Column" und "Freeze First Row" auszuwählen. Dadurch sieht man beim Vergleichen immer die Spaltennamen und die VPN-Codes.  
 
-[[imges/libreoffice_freeze.png]]
+[[images/libreoffice_freeze.png]]
 
 ## Vergleichen
 Nachdem Sie die Vorbereitungen durchgeführt haben, wählen Sie in der Primärdatei "Edit"->"Track Changes"->"Compare Document" aus. Als Ziel bestimmen Sie hier die Vergleichsdatei.  
 
-[[images/libreoffice/menu.png]].
+[[images/libreoffice_menu.png]].
 
 Es ist hilfreich, das nun offene "Manage Changes"-Fenster zu verbreitern, sodass die "Comment"-Spalte sichtbar wird. In dieser sehen Sie die Unterschiede zwischen den beiden Dateien. Alternativ können sie auch mit dem Mauszeiger auf ein Feld gehen, auf das sich ein Änderungsvorschlag bezieht (erkennbar an den roten Rahmenlinien), dadurch sollte dann ein Popup mit der vorgeschlagen Änderung erscheinen (siehe Beispiel).  
 
