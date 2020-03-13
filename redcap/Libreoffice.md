@@ -1,8 +1,14 @@
-# Libreoffice double data entry workflow
+# Vergleich von zwei Datensätzen in Libre Office
 
-Mit diesem Verfahren werden die Daten in der Primärdatei nicht direkt verändert. Die Unterschiede mit der Vergleichsdatei werden als optionale Änderungen angezeigt, die individuell bestätigt bzw. abgelehnt werden müssen. Die Primärdatei wird in dieser Anleitung als die sozusagen ältere Version des Datensatzes behandelt, der mit einer neueren geänderten Version, der Vergleichsdatei, verglichen wird.
+Dies ist eine Methode mit dem Datensätze, die von zwei verschiedenen Personen eingegeben wurden, in Libre Office verglichen werden können. Im ersten Schritt wird ein REDCap-Projekt erstellt und dieses, wenn es fertig ist, kopiert. Dann können in beiden Projekten Daten eingegeben werden. Für eine Versuchsperson muss die Record-ID in beiden Projekten identisch sein. Das kopierte Projekt ist eine Art "Hilfs"-Projekt, das lediglich zum Double Data Entry genutzt wird. 
+
+Es werden zwei Datensätze in Libre Office verglichen. Diese Funktion wurde in Libre Office entwickelt, um ältere mit neueren Dateiversionen zu vergleichen. Die beiden Datensätze werden also als "ältere" bzw. "neuere" Version einer Datei betrachtet, auch wenn sie das natürlich nicht sind. Unterschiede zwischen den beiden Dateien werden als optionale Änderungen angezeigt, die individuell bestätigt bzw. abgelehnt werden müssen.
+
+Mit diesem Verfahren werden die Daten in der Primärdatei nicht direkt verändert.  Die Primärdatei wird in dieser Anleitung als die sozusagen ältere Version des Datensatzes behandelt, der mit einer neueren geänderten Version, der Vergleichsdatei, verglichen wird.
 
 ## Vorbereitung
+Nach Abschluss der Dateneingabe (bzw. wenn Daten verglichen werden sollen) werden die Datensätze aus beiden Projekten in Libre Office exportiert. 
+
 Zuerst müssen Sie die beiden Dateien in das richtige Format bringen. Die Vergleichsdatei **muss** im ODS-Format abgespeichert werden. Hier sollte für die Übersicht beim Speichern ein Namenszusatz hinzugefügt werden, wie beispielsweise "_Vergleich". Wenn Sie die Datei nicht im ODS-Format speichern kann es sein, dass Umlaute nicht richtig verglichen werden.
  
 Die Primärdatei, also die Datei, in der die Änderungen letztendlich vorgenommen werden, sollte ebenfalls im ODS-Format gespeichert werden. Dies hat den Vorteil, dass die Änderungsvorschläge beim Speichern ebenfalls gesichert werden. Sie können also die Datei zwischenzeitlich schließen, ohne den Vergleich neu initiieren zu müssen. Der Dateiname sollte dabei mit dem Zusatz "_Master" o.ä. im Namen abgespeichert werden.  
