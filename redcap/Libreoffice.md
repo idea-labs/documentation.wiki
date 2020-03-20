@@ -1,6 +1,8 @@
 # Vergleich von zwei Datensätzen in Libre Office
 
-Dies ist eine Methode mit dem Datensätze, die von zwei verschiedenen Personen eingegeben wurden, in Libre Office verglichen werden können. Im ersten Schritt wird ein REDCap-Projekt erstellt und dieses, wenn es fertig ist, kopiert. Dann können in beiden Projekten Daten eingegeben werden. Für eine Versuchsperson muss die Record-ID in beiden Projekten identisch sein. Das kopierte Projekt ist eine Art "Hilfs"-Projekt, das lediglich zum Double Data Entry genutzt wird. 
+Double Data Entry bedeutet immer, dass Daten von Fragebögen oder Tests für eine Versuchsperson von zwei verschiedenen Personen eingegeben werden und dann verglichen werden, um so Fehler bei der Dateneingabe aufzuspüren. (dies gehört eigentlich in den allgemeinen DDE-Text)
+
+Bei der "Libre-Office-Methode" werden zwei REDCap-Projekte mit identischen Instrumenten erstellt (Projekt kopieren). Dann können in beiden Projekten Daten eingegeben werden. Für eine Versuchsperson muss die Record-ID in beiden Projekten identisch sein. Die beiden Datensätze werden nach der Eingabe in Libre Office exportiert. Die beiden Libre-Office-Sheets werden dann mithilfe von Funktionen in Libre Office miteinander verglichen.  
 
 Es werden zwei Datensätze in Libre Office verglichen. Diese Funktion wurde in Libre Office entwickelt, um ältere mit neueren Dateiversionen zu vergleichen. Die beiden Datensätze werden also als "ältere" bzw. "neuere" Version einer Datei betrachtet, auch wenn sie das natürlich nicht sind. Unterschiede zwischen den beiden Dateien werden als optionale Änderungen angezeigt, die individuell bestätigt bzw. abgelehnt werden müssen.
 
