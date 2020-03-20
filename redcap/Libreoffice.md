@@ -1,11 +1,9 @@
 # Vergleich von zwei Datensätzen in Libre Office
 
-Double Data Entry bedeutet immer, dass Daten von Fragebögen oder Tests für eine Versuchsperson von zwei verschiedenen Personen eingegeben werden und dann verglichen werden, um so Fehler bei der Dateneingabe aufzuspüren. (dies gehört eigentlich in den allgemeinen DDE-Text)
+Bei der "Libre-Office-Methode" werden zwei REDCap-Projekte mit identischen Instrumenten erstellt (Originalprojekt wird kopiert). Dann können in beiden Projekten Daten eingegeben werden. Für eine Versuchsperson muss die Record-ID in beiden Projekten identisch sein. Die beiden Datensätze werden nach der Eingabe in Libre Office exportiert. Die beiden Libre-Office-Sheets werden dann mithilfe von Funktionen in Libre Office miteinander verglichen.  
 
-Bei der "Libre-Office-Methode" werden zwei REDCap-Projekte mit identischen Instrumenten erstellt (Projekt kopieren). Dann können in beiden Projekten Daten eingegeben werden. Für eine Versuchsperson muss die Record-ID in beiden Projekten identisch sein. Die beiden Datensätze werden nach der Eingabe in Libre Office exportiert. Die beiden Libre-Office-Sheets werden dann mithilfe von Funktionen in Libre Office miteinander verglichen.  
-
-Es werden zwei Datensätze in Libre Office verglichen. Diese Funktion wurde in Libre Office entwickelt, um ältere mit neueren Dateiversionen zu vergleichen. Die beiden Datensätze werden also als "ältere" bzw. "neuere" Version einer Datei betrachtet, auch wenn sie das natürlich nicht sind. Unterschiede zwischen den beiden Dateien werden als optionale Änderungen angezeigt, die individuell bestätigt bzw. abgelehnt werden müssen.
-
+### Vergleich von Datensätzen in Libre Office
+Bei dem Vergleich von Datensätzen in Libre Office geht es eigentlich darum, eine ältere mit einer neueren Dateiversion zu vergleichen und Veränderungen aufzuspüren. Die beiden Datensätze werden also als "ältere" bzw. "neuere" Version EINER Datei betrachtet. Wir nutzen dies im Double Data Entry, um zwei von zwei verschiedenen Personen eingegebene Datensätze zu vergleich, die "richtige" Datei ist unserm Fall der Papierfragebogen oder -test. 
 Mit diesem Verfahren werden die Daten in der Primärdatei nicht direkt verändert.  Die Primärdatei wird in dieser Anleitung als die sozusagen ältere Version des Datensatzes behandelt, der mit einer neueren geänderten Version, der Vergleichsdatei, verglichen wird.
 
 ## Vorbereitung
