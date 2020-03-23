@@ -1,19 +1,18 @@
-# Vergleich von zwei Datensätzen in Libre Office
-
 Bei der "Libre-Office-Methode" werden zwei REDCap-Projekte mit identischen Instrumenten erstellt (Originalprojekt wird kopiert). Dann können in beiden Projekten Daten eingegeben werden. Für eine Versuchsperson muss die Record-ID in beiden Projekten identisch sein. Die beiden Datensätze werden nach der Eingabe in Libre Office exportiert. Die beiden Libre-Office-Sheets werden dann mithilfe von Funktionen in Libre Office miteinander verglichen.  
 
 ### Vergleich von Datensätzen in Libre Office
-Bei dem Vergleich von Datensätzen in Libre Office geht es eigentlich darum, eine ältere mit einer neueren Dateiversion zu vergleichen und Veränderungen aufzuspüren. Die beiden Datensätze werden also als "ältere" bzw. "neuere" Version EINER Datei betrachtet. Wir nutzen dies im Double Data Entry, um zwei von zwei verschiedenen Personen eingegebene Datensätze zu vergleich, die "richtige" Datei ist unserm Fall der Papierfragebogen oder -test. 
-Mit diesem Verfahren werden die Daten in der Primärdatei nicht direkt verändert.  Die Primärdatei wird in dieser Anleitung als die sozusagen ältere Version des Datensatzes behandelt, der mit einer neueren geänderten Version, der Vergleichsdatei, verglichen wird.
+Bei dem Vergleich von Datensätzen in Libre Office geht es ursprünglich darum, eine ältere mit einer neueren Dateiversion zu vergleichen und Veränderungen aufzuspüren. Die beiden Datensätze werden also als "ältere" bzw. "neuere" Version EINER Datei betrachtet.   
+Wir nutzen dies für das Double Data Entry, um zwei Datensätze zu vergleichen, die von zwei verschiedenen Personen eingegeben wurden, die "richtige" Datei ist unserm Fall der Papierfragebogen oder -test.  
+Um die beiden Dateien zu unterscheiden, sprechen wir im folgenden von der "Masterdatei" (Hauptprojkt) in der alle Änderungen vorgenommen werden und der Vergleichsdatei (kopiertes Vergleichsprojekt). Das dient nur der Übersichtlichkeit, tatsächlich sind beide Dateien natürlich gleichwertig.
 
 ## Vorbereitung
 Nach Abschluss der Dateneingabe (bzw. wenn Daten verglichen werden sollen) werden die Datensätze aus beiden Projekten in Libre Office exportiert. 
 
-Zuerst müssen Sie die beiden Dateien in das richtige Format bringen. Die Vergleichsdatei **muss** im ODS-Format abgespeichert werden. Hier sollte für die Übersicht beim Speichern ein Namenszusatz hinzugefügt werden, wie beispielsweise "_Vergleich". Wenn Sie die Datei nicht im ODS-Format speichern kann es sein, dass Umlaute nicht richtig verglichen werden.
+Zuerst bringt Ihr die beiden Dateien in das richtige Format. Die Vergleichsdatei **muss** im ODS-Format abgespeichert werden. Hier sollte zur besseren Übersicht beim Speichern ein Namenszusatz hinzugefügt werden, wie beispielsweise "_Vergleich". Wird die Datei nicht im ODS-Format gespeichert, kann es sein, dass Umlaute nicht richtig verglichen werden.
  
-Die Primärdatei, also die Datei, in der die Änderungen letztendlich vorgenommen werden, sollte ebenfalls im ODS-Format gespeichert werden. Dies hat den Vorteil, dass die Änderungsvorschläge beim Speichern ebenfalls gesichert werden. Sie können also die Datei zwischenzeitlich schließen, ohne den Vergleich neu initiieren zu müssen. Der Dateiname sollte dabei mit dem Zusatz "_Master" o.ä. im Namen abgespeichert werden.  
+Die Masterdatei, also die Datei, in der die Änderungen letztendlich vorgenommen werden, sollte ebenfalls im ODS-Format gespeichert werden. Das hat den Vorteil, dass die Änderungsvorschläge beim Speichern ebenfalls gesichert werden. So könnt Ihr die Datei zwischenzeitlich schließen, ohne den Vergleich neu initiieren zu müssen. Der Dateiname sollte dabei mit dem Zusatz "_Master" im Namen abgespeichert werden.  
 
-Es empfiehlt sich gerade bei großen Datensätzen unter "View"->"Freeze Cells"->"Freeze First Column" und "Freeze First Row" auszuwählen. Dadurch sieht man beim Vergleichen immer die Spaltennamen und die VPN-Codes.  
+Es empfiehlt sich gerade bei großen Datensätzen unter "View"->"Freeze Cells"->"Freeze First Column" und "Freeze First Row" auszuwählen. Dadurch sieht man beim Vergleichen immer die Spaltennamen und die Record-IDs.  
 
 [[images/libreoffice_freeze.png]]
 
