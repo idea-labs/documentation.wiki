@@ -3,7 +3,7 @@ Bei der "Libre-Office-Methode" werden zwei REDCap-Projekte mit identischen Instr
 ### Vergleich von Datensätzen in Libre Office
 Bei dem Vergleich von Datensätzen in Libre Office geht es ursprünglich darum, eine ältere mit einer neueren Dateiversion zu vergleichen und Veränderungen aufzuspüren. Die beiden Datensätze werden also als "ältere" bzw. "neuere" Version EINER Datei betrachtet.   
 Wir nutzen dies für das Double Data Entry, um zwei Datensätze zu vergleichen, die von zwei verschiedenen Personen eingegeben wurden, die "richtige" Datei ist unserm Fall der Papierfragebogen oder -test.  
-Um die beiden Dateien zu unterscheiden, sprechen wir im folgenden von der "Masterdatei" (Hauptprojekt) in der alle Änderungen vorgenommen werden und der "Vergleichsdatei" (kopiertes Vergleichsprojekt). Das dient nur der Übersichtlichkeit, tatsächlich sind beide Dateien natürlich gleichwertig.
+Um die beiden Dateien zu unterscheiden, sprechen wir im folgenden von der "Masterdatei" (Hauptprojekt, Dateneingabe durch Person 1) in der alle Änderungen vorgenommen werden und der "Vergleichsdatei" (kopiertes Vergleichsprojekt, Dateneingabe durch Person 2). Die **richtigen Werte** können sich im Folgenden sowohl im Master- als auch im Vergleichsprojekt befinden.
 
 ## Vorbereitung
 Nach Abschluss der Dateneingabe (bzw. wenn Daten verglichen werden sollen) werden die Datensätze aus beiden Projekten in Libre Office exportiert. 
