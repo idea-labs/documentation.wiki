@@ -3,7 +3,7 @@ Bei der "Libre-Office-Methode" werden zwei REDCap-Projekte mit identischen Instr
 ### Vergleich von Datensätzen in Libre Office
 Bei dem Vergleich von Datensätzen in Libre Office geht es ursprünglich darum, eine ältere mit einer neueren Dateiversion zu vergleichen und Veränderungen aufzuspüren. Die beiden Datensätze werden also als "ältere" bzw. "neuere" Version EINER Datei betrachtet.   
 Wir nutzen dies für das Double Data Entry, um zwei Datensätze zu vergleichen, die von zwei verschiedenen Personen eingegeben wurden, die "richtige" Datei ist unserm Fall der Papierfragebogen oder -test.  
-Um die beiden Dateien zu unterscheiden, sprechen wir im folgenden von der "Masterdatei" (Hauptprojkt) in der alle Änderungen vorgenommen werden und der Vergleichsdatei (kopiertes Vergleichsprojekt). Das dient nur der Übersichtlichkeit, tatsächlich sind beide Dateien natürlich gleichwertig.
+Um die beiden Dateien zu unterscheiden, sprechen wir im folgenden von der "Masterdatei" (Hauptprojekt) in der alle Änderungen vorgenommen werden und der "Vergleichsdatei" (kopiertes Vergleichsprojekt). Das dient nur der Übersichtlichkeit, tatsächlich sind beide Dateien natürlich gleichwertig.
 
 ## Vorbereitung
 Nach Abschluss der Dateneingabe (bzw. wenn Daten verglichen werden sollen) werden die Datensätze aus beiden Projekten in Libre Office exportiert. 
@@ -17,19 +17,21 @@ Es empfiehlt sich gerade bei großen Datensätzen unter "View"->"Freeze Cells"->
 [[images/libreoffice_freeze.png]]
 
 ## Vergleichen
-Nachdem Sie die Vorbereitungen durchgeführt haben, wählen Sie in der Primärdatei "Edit"->"Track Changes"->"Compare Document" aus. Als Ziel bestimmen Sie hier die Vergleichsdatei.  
+Nach den Vorbereitungen wählt Ihr in der Masterdatei "Edit"->"Track Changes"->"Compare Document" aus. Als Ziel bestimmt Ihr hier die Vergleichsdatei.  
 
 [[images/libreoffice_menu.png]].
 
-Es ist hilfreich, das nun offene "Manage Changes"-Fenster zu verbreitern, sodass die "Comment"-Spalte sichtbar wird. In dieser sehen Sie die Unterschiede zwischen den beiden Dateien. Alternativ können sie auch mit dem Mauszeiger auf ein Feld gehen, auf das sich ein Änderungsvorschlag bezieht (erkennbar an den roten Rahmenlinien), dadurch sollte dann ein Popup mit der vorgeschlagen Änderung erscheinen (siehe Beispiel).  
+Es ist hilfreich, das nun offene "Manage Changes"-Fenster zu verbreitern, sodass die "Comment"-Spalte sichtbar wird. In dieser seht ihr die Unterschiede zwischen den beiden Dateien. Alternativ könnt Ihr auch mit dem Mauszeiger auf ein Feld gehen, auf das sich ein Änderungsvorschlag bezieht (erkennbar an den roten Rahmenlinien), dadurch sollte dann ein Popup-Fenster mit der vorgeschlagen Änderung erscheinen (siehe Beispiel).  
 
-Die vorgeschlagenen Änderungen beziehen sich immer darauf, was sich in der Primärdatei gegenüber der Vergleichsdatei geändert hat. Änderungsvorschläge, bei denen die Daten in der Vergleichsdatei richtig und in der Primärdatei falsch sind, müssen also abgelehnt werden. Andersherum müssen Änderungsvorschläge, bei denen die Daten in der Vergleichsdatei richtig und in der Primärdatei falsch sind, akzeptiert werden.
+Die vorgeschlagenen Änderungen beziehen sich immer darauf, was sich in der Masterdatei gegenüber der Vergleichsdatei geändert hat. Das bedeutet:  
+* Ist der richtige Wert in der **Masterdatei**, muss der Änderungsvorschlag **akzeptiert** werden  
+* Ist der richtige Wert in **Vergleichsdatei**, muss der Änderungsvorschlag **abgelehnt** werden  
 
 ## Beispiel
 
 [[images/libreoffice_example.png]]
 
-Hier hat sich in der Primärdatei ein Zahlendreher eingeschlichen, der in der Vergleichsdatei korrigiert wurde. Deshalb muss die Änderung abgelehnt werden.
+Hier hat sich in der Masterdatei ein Zahlendreher eingeschlichen, in der Vergleichsdatei wurde der korrekte Wert eingegeben. Deshalb muss die Änderung abgelehnt werden.
 
 ## Anmerkungen
 Das Fenster mit den Änderungsvorschlägen kann jederzeit über "Edit->Track Changes->Manage Changes" wieder aufgerufen werden.
