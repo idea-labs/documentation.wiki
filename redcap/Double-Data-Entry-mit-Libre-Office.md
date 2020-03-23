@@ -3,7 +3,7 @@ Bei der "Libre-Office-Methode" werden zwei REDCap-Projekte mit identischen Instr
 ### Vergleich von Datensätzen in Libre Office
 Bei dem Vergleich von Datensätzen in Libre Office geht es ursprünglich darum, eine ältere mit einer neueren Dateiversion zu vergleichen und Veränderungen aufzuspüren. Die beiden Datensätze werden also als "ältere" bzw. "neuere" Version EINER Datei betrachtet.   
 Wir nutzen dies für das Double Data Entry, um zwei Datensätze zu vergleichen, die von zwei verschiedenen Personen eingegeben wurden, die "richtige" Datei ist unserm Fall der Papierfragebogen oder -test.  
-Um die beiden Dateien zu unterscheiden, sprechen wir im folgenden von der "Masterdatei" (Hauptprojekt, Dateneingabe durch Person 1) in der alle Änderungen vorgenommen werden und der "Vergleichsdatei" (kopiertes Vergleichsprojekt, Dateneingabe durch Person 2). Die **richtigen Werte** können sich im Folgenden sowohl im Master- als auch im Vergleichsprojekt befinden.
+Um die beiden Dateien zu unterscheiden, sprechen wir im folgenden von der "Masterdatei" (Hauptprojekt, Dateneingabe durch Person 1) in der alle Änderungen vorgenommen werden und der "Vergleichsdatei" (kopiertes Vergleichsprojekt, Dateneingabe durch Person 2). Die **richtigen Werte** können sich im Folgenden sowohl in der Master- als auch in der Vergleichsdatei befinden.
 
 ## Vorbereitung
 Nach Abschluss der Dateneingabe (bzw. wenn Daten verglichen werden sollen) werden die Datensätze aus beiden Projekten in Libre Office exportiert. 
@@ -36,5 +36,5 @@ Hier hat sich in der Masterdatei ein Zahlendreher eingeschlichen, in der Verglei
 ## Anmerkungen
 Das Fenster mit den Änderungsvorschlägen kann jederzeit über "Edit->Track Changes->Manage Changes" wieder aufgerufen werden.
 
-Wenn sich einzelne Zeilen stark unterscheiden werden möglicherweise nicht mehr nur die einzelnen Zellen, sondern die ganze Zeil miteinander verglichen. Somit kann es dazu kommen, das LibreCalc fälschlicherweise komplette Zeilen als falsch anerkennt oder falsche Zeilen miteinander vergleicht. Dies passiert häufig wenn Zellen in einem Dokument leer sind und in dem anderen nicht.   
-In diesem Fall sollten Sie die Zeilen vorerst aus den Dokumenten herausnehmen und sie manuell bearbeiten.
+Wenn sich einzelne Zeilen stark unterscheiden, werden möglicherweise nicht mehr nur die einzelnen Zellen, sondern die ganze Zeile miteinander verglichen. Somit kann es dazu kommen, dass LibreCalc fälschlicherweise komplette Zeilen als falsch anerkennt oder falsche Zeilen miteinander vergleicht. Dies passiert häufig wenn Zellen in einem Dokument leer sind und in dem anderen nicht.   
+In diesem Fall solltet Ihr die Zeilen vorerst aus den Dokumenten herausnehmen und sie manuell bearbeiten.
