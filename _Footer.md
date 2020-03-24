@@ -4,4 +4,4 @@
 [[REDCap]] &#124;
 [[Booked]] &#124;
 
-&copy; 2019  http://www.idea-frankfurt.eu/de/labore
+&copy; 2020  [IDeA-Labore](http://www.idea-frankfurt.eu/de/labore)
