@@ -25,7 +25,8 @@ Es ist hilfreich, das nun offene "Manage Changes"-Fenster zu verbreitern, sodass
 
 Die vorgeschlagenen Änderungen beziehen sich immer darauf, was sich in der Masterdatei gegenüber der Vergleichsdatei geändert hat. Das bedeutet:  
 * Ist der richtige Wert in der **Masterdatei**, muss der Änderungsvorschlag **abgelehnt** werden  
-* Ist der richtige Wert in **Vergleichsdatei**, muss der Änderungsvorschlag **akzeptiert** werden  
+* Ist der richtige Wert in der **Vergleichsdatei**, muss der Änderungsvorschlag **akzeptiert** werden 
+* Stehen weder in der Master- noch in der Vergleichsdatei ein richtiger Wert, sondern ein dritter Wert ist richtig, tragt Ihr diesen per Hand ein und lehnt anschließend die Änderung ab.  
 
 ## Beispiel
 
