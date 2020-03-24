@@ -24,8 +24,8 @@ Nach den Vorbereitungen wählt Ihr in der Masterdatei "Edit"->"Track Changes"->"
 Es ist hilfreich, das nun offene "Manage Changes"-Fenster zu verbreitern, sodass die "Comment"-Spalte sichtbar wird. In dieser seht ihr die Unterschiede zwischen den beiden Dateien. Alternativ könnt Ihr auch mit dem Mauszeiger auf ein Feld gehen, auf das sich ein Änderungsvorschlag bezieht (erkennbar an den roten Rahmenlinien), dadurch sollte dann ein Popup-Fenster mit der vorgeschlagen Änderung erscheinen (siehe Beispiel).  
 
 Die vorgeschlagenen Änderungen beziehen sich immer darauf, was sich in der Masterdatei gegenüber der Vergleichsdatei geändert hat. Das bedeutet:  
-* Ist der richtige Wert in der **Masterdatei**, muss der Änderungsvorschlag **akzeptiert** werden  
-* Ist der richtige Wert in **Vergleichsdatei**, muss der Änderungsvorschlag **abgelehnt** werden  
+* Ist der richtige Wert in der **Masterdatei**, muss der Änderungsvorschlag **abgelehnt** werden  
+* Ist der richtige Wert in **Vergleichsdatei**, muss der Änderungsvorschlag **akzeptiert** werden  
 
 ## Beispiel
 
