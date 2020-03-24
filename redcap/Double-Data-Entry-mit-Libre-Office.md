@@ -30,6 +30,7 @@ Die vorgeschlagenen Änderungen beziehen sich immer darauf, was sich in der Mast
 
 * Ist der richtige Wert in der **Masterdatei**, muss der Änderungsvorschlag **akzeptiert** werden  
 * Ist der richtige Wert in **Vergleichsdatei**, muss der Änderungsvorschlag **abgelehnt** werden  
+* Stehen weder in der Master- noch in der Vergleichsdatei der richtige Wert, tragt Ihr den richtigen Wert per Hand ein und lehnt anschließend die Änderung ab.  
 
 ## Beispiel
 
