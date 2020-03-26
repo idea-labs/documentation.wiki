@@ -24,7 +24,11 @@ Nach den Vorbereitungen klickt Ihr mit weiterhin geöffneter Masterdatei in der 
 
 [[images/libreoffice_menu.png]].
 
-Es ist hilfreich, das nun offene "Manage Changes"-Fenster zu verbreitern, sodass die "Comment"-Spalte sichtbar wird. In dieser seht ihr die Unterschiede zwischen den beiden Dateien. Alternativ könnt Ihr auch mit dem Mauszeiger auf ein Feld gehen, auf das sich ein Änderungsvorschlag bezieht (erkennbar an den roten Rahmenlinien), dadurch sollte dann ein Popup-Fenster mit der vorgeschlagen Änderung erscheinen (siehe Beispiel).  
+Es ist hilfreich, das nun offene "Manage Changes"-Fenster zu verbreitern, sodass die "Comment"-Spalte sichtbar wird. In dieser seht ihr die Unterschiede zwischen den beiden Dateien. Alternativ könnt Ihr auch mit dem Mauszeiger auf ein Feld gehen, auf das sich ein Änderungsvorschlag bezieht (erkennbar an den roten Rahmenlinien), dadurch sollte dann ein Popup-Fenster mit der vorgeschlagen Änderung erscheinen. Hier ein Beispiel:  
+
+[[images/libreoffice_example.png]]
+
+Hier hat sich in der Masterdatei ein Zahlendreher eingeschlichen, in der Vergleichsdatei wurde der korrekte Wert eingegeben. 
 
 Die vorgeschlagenen Änderungen beziehen sich immer darauf, was sich in der Masterdatei gegenüber der Vergleichsdatei geändert hat. Das bedeutet:
 
@@ -32,19 +36,28 @@ Die vorgeschlagenen Änderungen beziehen sich immer darauf, was sich in der Mast
 * Ist der richtige Wert in der **Vergleichsdatei**, muss der Änderungsvorschlag **abgelehnt** werden  
 * Stehen weder in der Master- noch in der Vergleichsdatei der richtige Wert, tragt Ihr den richtigen Wert per Hand ein und lehnt anschließend die Änderung ab.  
 
-## Beispiel
+Das Fenster mit den Änderungsvorschlägen kann jederzeit über `Edit -> Track Changes -> Manage Changes` wieder aufgerufen werden.
 
-[[images/libreoffice_example.png]]
+## Hinweise zu speziellen Fällen
+### Meldung: Row inserted / deleted 
 
-Hier hat sich in der Masterdatei ein Zahlendreher eingeschlichen, in der Vergleichsdatei wurde der korrekte Wert eingegeben. Deshalb muss die Änderung abgelehnt werden.
+Wenn sich einzelne Zeilen stark unterscheiden, werden möglicherweise nicht mehr nur die einzelnen Zellen, sondern die ganze Zeile miteinander verglichen. Dann erscheint die Meldung: row inserted/deleted 
+
+[[images/libreoffice_rows.png]]
+
+Hier unterscheidet sich die dritte Zeile zu 50% zwischen den beiden Dateien. Wenn ein gewisses Maß an Unterschiedlichkeit erreicht ist, entscheidet der LibreOffice-Algorithmus, dass es nicht mehr die selbe Zeile in beiden Dokumenten ist und er deshalb auch keine Vergleiche auf Zell-Ebene mehr durchführen sollte, sondern einfach die gesamte Zeile als unterschiedlich markiert und sie dann mit deleted/inserted flagged. Oft führt dass dann auch dazu, dass Unterschiede in direkt darauf folgenden Zellen nicht mehr richtig gehandled werden.
+
+Leider kann man keinen Vergleich auf Zell-Ebene erzwingen. Damit die Vergleichsfunktion für die betroffene Zeile und die nachfolgenden Zellen wieder funktioniert, kann man folgendermaßen vorgehen:
+
+- Nach dem Start des Vergleich als erstes schauen, ob es "Row deleted/inserted"-Einträge gibt. Ist das der Fall, dann die Record-ID der ersten Zeile, die das betrifft, notieren und die Masterdatei schließen **ohne sie zu speichern** (da sonst die inkorrekten Vergleichsinformationen mitgespeichert würden).
+- Diese Zeile dann sowohl in der Master- als auch Vergleichsdatei löschen und die beiden Dateien speichern.
+- Dann den Vergleich erneut starten und schauen, ob jetzt alle "Row deleted/inserted"-Einträge verschwunden sind. Ist das nicht der Fall, die obigen Schritte wiederholen.
+- Ganz am Ende die aus den Dateien gelöschten Daten der als problematisch notierten Record IDs anhand der Original-Papierdaten direkt in REDCap überprüfen und korrigieren.
+
 
 ## Re-Import der fertig abgeglichenen Masterdatei in REDCap
 
 ...
 
-## Anmerkungen
 
-Das Fenster mit den Änderungsvorschlägen kann jederzeit über `Edit -> Track Changes -> Manage Changes` wieder aufgerufen werden.
 
-Wenn sich einzelne Zeilen stark unterscheiden, werden möglicherweise nicht mehr nur die einzelnen Zellen, sondern die ganze Zeile miteinander verglichen. Somit kann es dazu kommen, dass LibreCalc fälschlicherweise komplette Zeilen als falsch anerkennt oder falsche Zeilen miteinander vergleicht. Dies passiert häufig wenn Zellen in einem Dokument leer sind und in dem anderen nicht.   
-In diesem Fall solltet Ihr die Zeilen vorerst aus den Dokumenten herausnehmen und sie manuell bearbeiten.
