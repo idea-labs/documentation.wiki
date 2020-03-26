@@ -38,8 +38,7 @@ Die vorgeschlagenen Änderungen beziehen sich immer darauf, was sich in der Mast
 
 Das Fenster mit den Änderungsvorschlägen kann jederzeit über `Edit -> Track Changes -> Manage Changes` wieder aufgerufen werden.
 
-## Hinweise zu speziellen Fällen
-### Meldung: Row inserted / deleted 
+## Meldung: Row inserted / deleted 
 
 Wenn sich einzelne Zeilen stark unterscheiden, werden möglicherweise nicht mehr nur die einzelnen Zellen, sondern die ganze Zeile miteinander verglichen. Dann erscheint die Meldung: row inserted/deleted 
 
@@ -52,7 +51,7 @@ Leider kann man keinen Vergleich auf Zell-Ebene erzwingen. Damit die Vergleichsf
 - Nach dem Start des Vergleich als erstes schauen, ob es "Row deleted/inserted"-Einträge gibt. Ist das der Fall, dann die Record-ID der ersten Zeile, die das betrifft, notieren und die Masterdatei schließen **ohne sie zu speichern** (da sonst die inkorrekten Vergleichsinformationen mitgespeichert würden).
 - Diese Zeile dann sowohl in der Master- als auch Vergleichsdatei löschen und die beiden Dateien speichern.
 - Dann den Vergleich erneut starten und schauen, ob jetzt alle "Row deleted/inserted"-Einträge verschwunden sind. Ist das nicht der Fall, die obigen Schritte wiederholen.
-- Ganz am Ende die aus den Dateien gelöschten Daten der als problematisch notierten Record IDs anhand der Original-Papierdaten direkt in REDCap überprüfen und korrigieren.
+- Ganz am Ende die aus den Dateien gelöschten Daten der als problematisch notierten Record-IDs anhand der Original-Papierdaten direkt in REDCap überprüfen und korrigieren.
 
 
 ## Re-Import der fertig abgeglichenen Masterdatei in REDCap
