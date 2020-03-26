@@ -8,7 +8,7 @@ Beim Double Data Entry haben wir natürlich keine ältere und keine neuere Versi
 
 ## Vorbereitung
 
-Nach Abschluss der Dateneingabe (bzw. wenn Daten verglichen werden sollen) werden die Datensätze aus beiden Projekten in REDCap als "CSV/Exel (labels)"-Dateien [exportiert](https://github.com/idea-labs/documentation/wiki/Daten-importieren-und-exportieren). 
+Nach Abschluss der Dateneingabe (bzw. wenn Daten verglichen werden sollen) werden die Datensätze aus beiden Projekten in REDCap als "CSV/Exel (labels)"-Dateien [[exportiert|Daten-importieren-und-exportieren]]. Ihr könnt entweder alle oder nur ausgewählte Instrumente exportieren (etwa weil andere Instrumente Surveys sind oder weil sie noch nicht eingegeben wurden).
 
 Zuerst bringt Ihr die beiden Dateien in das richtige Format. Die Vergleichsdatei **muss** im ODS-Format abgespeichert werden. Hier sollte zur besseren Übersicht beim Speichern ein Namenszusatz hinzugefügt werden, wie beispielsweise "_Vergleich". Wird die Datei nicht im ODS-Format gespeichert, kann es sein, dass Umlaute nicht richtig verglichen werden.
  
@@ -54,9 +54,8 @@ Leider kann man keinen Vergleich auf Zell-Ebene erzwingen. Damit die Vergleichsf
 - Ganz am Ende die aus den Dateien gelöschten Daten der als problematisch notierten Record-IDs anhand der Original-Papierdaten direkt in REDCap überprüfen und korrigieren.
 
 
-## Re-Import der fertig abgeglichenen Masterdatei in REDCap
+## Re-Import der abgeglichenen Masterdatei in REDCap
 
-...
-
+Wenn Ihr alles fertig abgeglichen habt, könnt ihr die Daten wieder in REDCap [[importieren|Daten-importieren-und-exportieren]]. Wichtig ist nur, dass Ihr die Datei vor dem Import wieder als CSV-Datei speichert. 
 
 
