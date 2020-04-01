@@ -16,7 +16,7 @@ Die Masterdatei, also die Datei, in der die Änderungen letztendlich vorgenommen
 
 Es empfiehlt sich gerade bei großen Datensätzen in der Menüleiste `View -> Freeze Cells -> Freeze First Column` und `Freeze First Row` auszuwählen. Dadurch sieht man beim Vergleichen immer die Spaltennamen und die Record-IDs.  
 
-[[images/libreoffice_freeze.png]]
+[[images/libreoffice_freeze-640.png]]
 
 ## Vergleichen
 
