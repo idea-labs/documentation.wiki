@@ -16,11 +16,11 @@ Die Masterdatei, also die Datei, in der die Änderungen letztendlich vorgenommen
 
 Es empfiehlt sich bei großen Datensätzen die Funktion `Freeze` zu nutzen, um beim Vergleichen immer die Spaltenname und Record-IDs zu sehen. In der Menüleiste geht man dafür auf: `View -> Freeze Cells` und dann entweder auf `Freeze First Column` und `Freeze First Row` oder auf `Freeze Rows and Columns` (hier zuvor Zelle B2 anklicken). 
 
-[[images/libreoffice_freeze-480.png]]
+[[images/libreoffice_freeze.png]]
 
 ## Vergleichen
 
-Nach den Vorbereitungen klickt Ihr mit weiterhin geöffneter Masterdatei in der Menüleiste auf `Edit -> Track Changes -> Compare Document` und wählt dann die Vergleichsdatei in dem sich öffnendem Datei-Browser aus.
+Nach den Vorbereitungen klickt Ihr mit weiterhin geöffneter Masterdatei in der Menüleiste auf `Edit (-> Track Changes) -> Compare Document` und wählt dann die Vergleichsdatei in dem sich öffnendem Datei-Browser aus.
 
 [[images/libreoffice_menu.png]].
 
@@ -32,9 +32,18 @@ Hier hat sich in der Masterdatei ein Zahlendreher eingeschlichen, in der Verglei
 
 Die vorgeschlagenen Änderungen beziehen sich immer darauf, was sich in der Masterdatei gegenüber der Vergleichsdatei geändert hat. Das bedeutet:
 
-* Ist der richtige Wert in der **Masterdatei**, muss der Änderungsvorschlag **akzeptiert** werden  
-* Ist der richtige Wert in der **Vergleichsdatei**, muss der Änderungsvorschlag **abgelehnt** werden  
-* Stehen weder in der Master- noch in der Vergleichsdatei der richtige Wert, tragt Ihr den richtigen Wert per Hand ein und lehnt anschließend die Änderung ab.  
+* Ist der richtige Wert in der **Masterdatei**, muss der Änderungsvorschlag **akzeptiert** werden. Im Beispiel wurde in der Vergleichsdatei "Offebach" statt "Offenbach" eingegeben. Der Wert in der Masterdatei ist also richtig und muss akzeptiert werden. 
+
+[[images/libreoffice_fehlervergleich.png]]  
+
+* Ist der richtige Wert in der **Vergleichsdatei**, muss der Änderungsvorschlag **abgelehnt** werden. Im Beispiel wurde in der Masterdatei "Frnkfrt" statt "Frankfurt" eingegeben. Der Wert in der Masterdatei ist also falsch und muss abgelehnt werden. 
+
+[[images/libreoffice_fehlermaster.png]]
+
+
+* Stehen weder in der Master- noch in der Vergleichsdatei der richtige Wert, tragt Ihr den richtigen Wert per Hand ein und lehnt anschließend die Änderung ab. Im Beispiel ist weder "Offenbach" noch "Frankfurt" richtig, sondern der richtige Wert lautet "Mainz".  
+
+[[images/libreoffice_fehlerbeide.png]]
 
 Das Fenster mit den Änderungsvorschlägen kann jederzeit über `Edit -> Track Changes -> Manage Changes` wieder aufgerufen werden.
 
