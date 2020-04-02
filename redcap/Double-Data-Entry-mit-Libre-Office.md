@@ -14,7 +14,7 @@ Zuerst bringt Ihr die beiden Dateien in das richtige Format. Die Vergleichsdatei
  
 Die Masterdatei, also die Datei, in der die Änderungen letztendlich vorgenommen werden, sollte ebenfalls im ODS-Format gespeichert werden. Das hat den Vorteil, dass die Änderungsvorschläge beim Speichern ebenfalls gesichert werden. So könnt Ihr die Datei zwischenzeitlich schließen, ohne den Vergleich neu initiieren zu müssen. Diese Datei sollte dabei mit dem Zusatz "_Master" im Namen abgespeichert werden.  
 
-Es empfiehlt sich bei großen Datensätzen die Funktion `Freeze` zu nutzen, um beim Vergleichen immer die Spaltenname und Record-IDs zu sehen. In der Menüleiste geht man dafür auf: `View -> Freeze Cells` und dann entweder auf `Freeze First Column` und `Freeze First Row` oder auf `Freeze Rows and Columns` (hier zuvor Zelle B2 anklicken). 
+Es empfiehlt sich bei großen Datensätzen die Funktion `Freeze` zu nutzen, um beim Vergleichen immer die Spaltennamen und Record-IDs zu sehen. In der Menüleiste geht man dafür auf: `View -> Freeze Cells` und dann entweder auf `Freeze First Column` und `Freeze First Row` oder auf `Freeze Rows and Columns` (hier zuvor Zelle B2 anklicken). 
 
 [[images/libreoffice_freeze.png]]
 
