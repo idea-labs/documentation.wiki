@@ -20,7 +20,7 @@ Es empfiehlt sich bei großen Datensätzen die Funktion `Freeze` zu nutzen, um b
 
 ## Vergleichen
 
-Nach den Vorbereitungen klickt Ihr mit weiterhin geöffneter Masterdatei in der Menüleiste auf `Edit (-> Track Changes) -> Compare Document` und wählt dann die Vergleichsdatei in dem sich öffnendem Datei-Browser aus.
+Nach den Vorbereitungen klickt Ihr mit weiterhin geöffneter Masterdatei in der Menüleiste auf `Edit -> Track Changes -> Compare Document` und wählt dann die Vergleichsdatei in dem sich öffnendem Datei-Browser aus.
 
 [[images/libreoffice_menu.png]].
 
