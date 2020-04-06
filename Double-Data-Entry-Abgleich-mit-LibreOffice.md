@@ -2,7 +2,7 @@ Bei der "LibreOffice-Methode" werden zwei REDCap-Projekte mit identischen Instru
 
 ## Logik beim Vergleichen von Dateien durch LibreOffice
 
-Die Logik beim Vergleichen von Dateien durch LibreOffice ist, dass man eigentlich eine ältere Version einer Datei mit einer neueren Version derselben Datei vergleichen lässt und dann in der neueren Version der Datei angezeigt bekommt, welche Änderungen in ihr im Vergleich zur älteren Version vorgenommen wurden. Für jede einzelne Änderung kann man dann entscheiden, ob man diese übernehmen oder verwerfen möchte. Die Datei, die man nach dem automatischen Vergleichen hat, ist also im Prinzip genau so wie ein Word-Dokument, an dem jemand Korrekturen im Änderungsmodus vorgenommen hat.
+Die Logik beim Vergleichen von Dateien durch LibreOffice ist, dass man normalerweise eine ältere Version einer Datei mit einer neueren Version derselben Datei vergleichen lässt und dann in der neueren Version der Datei angezeigt bekommt, welche Änderungen in ihr im Vergleich zur älteren Version vorgenommen wurden. Für jede einzelne Änderung kann man dann entscheiden, ob man diese übernehmen oder verwerfen möchte. Die Datei, die man nach dem automatischen Vergleichen hat, ist also im Prinzip genau so wie ein Word-Dokument, an dem jemand Korrekturen im Änderungsmodus vorgenommen hat.
 
 Beim Double Data Entry haben wir natürlich keine ältere und keine neuere Version einer Datensatzes, sondern einfach nur zwei Datensätze, die von zwei verschiedenen Personen eingegeben wurden und die sich immer dann unterscheiden, wenn eine der Personen bei der Dateneingabe einen Fehler gemacht hat. Um die beiden aus REDCap exportierten Dateien zu unterscheiden, sprechen wir im Folgenden von der *Masterdatei* (Hauptprojekt, Dateneingabe durch Person 1) und der *Vergleichsdatei* (kopiertes Vergleichsprojekt, Dateneingabe durch Person 2). Die Masterdatei entspricht hierbei der "neueren Version", d.h. innerhalb dieser Datei arbeitet man und übernimmt eine Änderung, wenn der entsprechende Wert in der Masterdatei korrekt ist, bzw. verwirft eine Änderung, wenn der Wert in der Vergleichsdatei korrekt ist.
 
@@ -10,7 +10,7 @@ Beim Double Data Entry haben wir natürlich keine ältere und keine neuere Versi
 
 Nach Abschluss der Dateneingabe (bzw. wenn Daten verglichen werden sollen) werden die Datensätze aus beiden Projekten in REDCap als "CSV/Exel (labels)"-Dateien [[exportiert|Daten-importieren-und-exportieren]]. Ihr könnt entweder alle oder nur ausgewählte Instrumente exportieren (etwa weil andere Instrumente Surveys sind oder weil sie noch nicht eingegeben wurden).
 
-Zuerst bringt Ihr die beiden Dateien in das richtige Format. Die Vergleichsdatei **muss** im ODS-Format abgespeichert werden. Hier sollte zur besseren Übersicht beim Speichern ein Namenszusatz hinzugefügt werden, wie beispielsweise "_Vergleich". Wird die Datei nicht im ODS-Format gespeichert, kann es sein, dass Umlaute nicht richtig verglichen werden.
+Zuerst bringt Ihr die beiden Dateien mit LibreOffice in das richtige Format. Die Vergleichsdatei **muss** im ODS-Format abgespeichert werden. Hier sollte zur besseren Übersicht beim Speichern ein Namenszusatz hinzugefügt werden, wie beispielsweise "_Vergleich". Wird die Datei nicht im ODS-Format gespeichert, kann es sein, dass Umlaute nicht richtig verglichen werden.
  
 Die Masterdatei, also die Datei, in der die Änderungen letztendlich vorgenommen werden, sollte ebenfalls im ODS-Format gespeichert werden. Das hat den Vorteil, dass die Änderungsvorschläge beim Speichern ebenfalls gesichert werden. So könnt Ihr die Datei zwischenzeitlich schließen, ohne den Vergleich neu initiieren zu müssen. Diese Datei sollte dabei mit dem Zusatz "_Master" im Namen abgespeichert werden.  
 
@@ -55,7 +55,7 @@ Hier unterscheidet sich die dritte Zeile zu 50% zwischen den beiden Dateien. Wen
 
 Leider kann man keinen Vergleich auf Zell-Ebene erzwingen. Damit die Vergleichsfunktion für die betroffene Zeile und die nachfolgenden Zellen wieder funktioniert, kann man folgendermaßen vorgehen:
 
-- Nach dem Start des Vergleich als erstes schauen, ob es "Row deleted/inserted"-Einträge gibt. Ist das der Fall, dann die Record-ID der ersten Zeile, die das betrifft, notieren und die Masterdatei schließen **ohne sie zu speichern** (da sonst die inkorrekten Vergleichsinformationen mitgespeichert würden).
+- Nach dem Start des Vergleich als Erstes schauen, ob es "Row deleted/inserted"-Einträge gibt. Ist das der Fall, dann die Record-ID der ersten Zeile, die das betrifft, notieren und die Masterdatei schließen **ohne sie zu speichern** (da sonst die inkorrekten Vergleichsinformationen mitgespeichert würden).
 - Diese Zeile dann sowohl in der Master- als auch Vergleichsdatei löschen und die beiden Dateien speichern.
 - Dann den Vergleich erneut starten und schauen, ob jetzt alle "Row deleted/inserted"-Einträge verschwunden sind. Ist das nicht der Fall, die obigen Schritte wiederholen.
 - Ganz am Ende die aus den Dateien gelöschten Daten der als problematisch notierten Record-IDs anhand der Original-Papierdaten direkt in REDCap überprüfen und korrigieren.
