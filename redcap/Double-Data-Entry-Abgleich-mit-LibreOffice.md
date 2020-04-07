@@ -22,7 +22,7 @@ Es empfiehlt sich bei großen Datensätzen die Funktion `Freeze` zu nutzen, um b
 
 Nach den Vorbereitungen klickt Ihr mit weiterhin geöffneter Masterdatei in der Menüleiste auf `Edit -> Track Changes -> Compare Document` und wählt dann die Vergleichsdatei in dem sich öffnendem Datei-Browser aus.
 
-[[images/libreoffice_menu.png]].
+[[images/libreoffice_menu-480.png]].
 
 Es ist hilfreich, das nun offene "Manage Changes"-Fenster zu verbreitern, sodass die "Comment"-Spalte sichtbar wird. In dieser seht ihr die Unterschiede zwischen den beiden Dateien. Alternativ könnt Ihr auch mit dem Mauszeiger auf ein Feld gehen, auf das sich ein Änderungsvorschlag bezieht (erkennbar an den roten Rahmenlinien), dadurch sollte dann ein Popup-Fenster mit der vorgeschlagen Änderung erscheinen.  
 
