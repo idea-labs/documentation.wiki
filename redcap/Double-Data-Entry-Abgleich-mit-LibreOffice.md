@@ -63,6 +63,6 @@ Leider kann man keinen Vergleich auf Zell-Ebene erzwingen. Damit die Vergleichsf
 
 ## Re-Import der abgeglichenen Masterdatei in REDCap
 
-Wenn Ihr alles fertig abgeglichen habt, könnt ihr die Daten wieder in REDCap [[importieren|Daten-importieren-und-exportieren]]. Wichtig ist nur, dass Ihr die Datei vor dem Import wieder als CSV-Datei speichert. 
+Wenn Ihr alles fertig abgeglichen habt, könnt ihr die Daten wieder in REDCap [[importieren|Daten-importieren-und-exportieren]]. Wichtig ist, dass Ihr die Datei vor dem Import wieder **als CSV-Datei speichert**. 
 
 
