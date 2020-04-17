@@ -8,7 +8,6 @@ Die DDE-Funktion von REDCap muss in den Projekteinstellungen durch den Admin akt
 
 ### Vorteile  
 * Es können große Mengen an Records auf einmal verglichen werden.
-* Angezeigt werden beim Vergleich nur die Records und Variablen, in denen es Unterschiede gibt. 
 
 ### Nachteile
 * Es können nur zwei Personen Daten eingeben, die zuvor festgelegt werden müssen. 
