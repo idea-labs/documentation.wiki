@@ -5,11 +5,15 @@ Die Zufahrt ist 24 Stunden an sieben Tagen der Woche möglich, die Parkplatznutz
   - Mindestens 24 Stunden bevor die Eltern kommen, müsst Ihr sie bei der Parkplatzverwaltung der Goethe-Uni anmelden. Die Emailadresse erhaltet Ihr von einem Mitglied des Laborteams.  
   - Schreibt in Eurer Mail, dass Ihr einen (oder mehrere) der für die IDeA-Labore reservierten Parkplätze nutzen wollt.     
   - Nennt in Eurer E-Mail das Auto-Kennzeichen und das Datum, an dem die Eltern kommen. Die Uhrzeit ist nicht notwendig.   
-- Es muss erkennbar sein, dass die E-Mail vom DIPF kommt (entsprechende Emailadresse oder Signatur). Eine E-Mail-Adresse der GU sollte auch funktionieren.    
+- Es muss erkennbar sein, dass die E-Mail vom DIPF kommt (entsprechende Emailadresse oder Signatur). 
 - Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen am besten eine Sammelmail schicken.   
 - Wir haben eine [Anfahrtsbeschreibung](https://cloud.dipf.de/s/co6o4x5ATwXwBjt) vorbereitet, die Ihr für Eurer Projekt adaptieren könnt.
 
 > Wichtig: Die Emailadresse der Parkplatzverwaltung ist **nur für den internen Gebrauch!** Bitte **keinesfalls** die Adresse an die Eltern weitergeben oder die Eltern bei Eurer Mail in CC setzen! 
+
+### Für Angestellte der Goethe-Uni: 
+Wer an der Goethe-Uni angestellt ist, kann Gäste selbständig in das  [Parkplatzbuchungssystem](https://parkplatzbuchung.uni-frankfurt.de/sessions/new) für den Campus Westend eintragen (einen Gästeparkplatz reservieren).   
+Zum Einloggen benötigt Ihr Euren persönlichen HRZ-Account bestehend aus Benutzername und Passwort. Nach dem Einloggen habt Ihr die Auswahl zwischen einer Anlieferungsbuchung oder einer Stellplatzbuchung. Die Handhabung wird Schritt für Schritt beschrieben.
 
 ### Bitte weist Eure Gäste auf folgendes hin (siehe auch Anfahrtsbeschreibung):  
   - Die Tiefgarage kann immer eigenständig verlassen werden; nur die Einfahrt ist beschränkt.  
