@@ -21,7 +21,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 
 **Projekte durchführen**  
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]] 
-- [[Surveys-gestalten]]
+- [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]
 - [[Daten importieren und exportieren|Daten importieren-und-exportieren]]   
 - Dateneingabe mit dem Data Entry Form  
 - Reports erstellen  
