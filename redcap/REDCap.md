@@ -14,14 +14,14 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
 - [[User Rights und Rollen|User-Rights-und-Rollen]]   
 - Fragebögen und Items entwerfen  
-- [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]  
 - Eine Längsschnittstudie einrichten  
 - Teilnehmer per Mail zu einer Befragung einladen  
 - [[Produktionsmodus|Production-Mode]]  
 - Fertige Instrumente ausprobieren  
 
 **Projekte durchführen**  
-
+- [[Nutzung von Surveys (Online-Fragebogen)|Surveys]] 
+- [[Surveys-gestalten]]
 - [[Daten importieren und exportieren|Daten importieren-und-exportieren]]   
 - Dateneingabe mit dem Data Entry Form  
 - Reports erstellen  
