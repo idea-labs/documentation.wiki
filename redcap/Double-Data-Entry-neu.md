@@ -7,7 +7,7 @@ Im Folgenden geben wir einen Überblick über die drei Verfahren zum DDE und bes
 
 ## Double Data Entry-Funktion in REDCap   
 ### Vorgehen  
-Die DDE-Funktion von REDCap muss in den Projekteinstellungen durch den Admin aktiviert werden. Danach müssen die beiden dateneingebenden Personen festgelegt werden. Pro Versuchsperson werden zwei Records angelegt. Diese können dann direkt in REDCap verglichen werden, angezeigt werden nur die Variablen mit Unterschieden in den beiden Records. Man kann direkt in den Records Änderungen vornehmen oder Records zusammenführen. Am Ende können pro Versuchsperson deshalb bis zu drei Records existieren. Überzählige Records werden am Ende gelöscht. 
+Die DDE-Funktion von REDCap muss in den Projekteinstellungen durch den Admin aktiviert werden. Danach müssen die beiden dateneingebenden Personen festgelegt werden. Pro Versuchsperson werden zwei Records angelegt und Daten eingegeben. Diese können dann direkt in REDCap verglichen werden, angezeigt werden nur die Variablen mit Unterschieden in den beiden Records. Man kann direkt in den Records Änderungen vornehmen oder Records zusammenführen. Am Ende können pro Versuchsperson deshalb bis zu drei Records existieren. Überzählige Records werden am Ende gelöscht. 
 
 ### Vorteil  
 * Es können große Mengen an Records auf einmal verglichen werden.
