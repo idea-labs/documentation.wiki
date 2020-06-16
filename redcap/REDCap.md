@@ -23,7 +23,8 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]] 
 - [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]
 - [[Daten importieren und exportieren|Daten importieren-und-exportieren]]   
-- Dateneingabe mit dem Data Entry Form  
+-  Dateneingabe mit dem Data Entry Form  
+-  [[Double Data Entry|Double-Data-Entry]]  
 - Reports erstellen  
 - [[Record Status Dashboard]] 
 - [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-umstrukturieren]]
