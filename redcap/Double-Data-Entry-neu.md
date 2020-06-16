@@ -1,22 +1,25 @@
-Double Data Entry (DDE) bedeutet, dass Daten, die manuell eingegeben werden (z.B. aus Fragebögen und Tests) von zwei Personen unabhängig voneinander für ein und dieselbe Versuchsperson eingegeben werden. Danach erfolgt eine Vergleich der eingegeben Daten, um Fehler bei der Eingabe aufzuspüren. Wir empfehlen sehr, eine der Varianten des Double Data Entry zu verwenden, sobald Daten manuell eingegeben werden. Leider gibt es bisher in REDCap nicht DAS optimale Vorgehen zum Datenvergleich. Statt dessen gibt es drei Möglichkeiten, die je nach Voraussetzungen und Daten unterschiedlich sinnvoll sind. Zwei der Methoden erfolgen direkt in REDCap, bei der dritten Methode werden die Daten in LibreOffice heruntergeladen.  
+Double Data Entry (DDE) heißt, dass Daten, die manuell eingegeben werden (z.B. aus Fragebögen und Tests) von zwei Personen unabhängig voneinander für ein und dieselbe Versuchsperson eingegeben werden. Danach erfolgt eine Vergleich der eingegeben Daten, um Fehler bei der Eingabe aufzuspüren. Wir empfehlen sehr, eine der Varianten des Double Data Entry zu verwenden, sobald Daten manuell eingegeben werden. Leider gibt es bisher in REDCap nicht **das** optimale Vorgehen zum Datenvergleich. Statt dessen gibt es drei Möglichkeiten, die je nach Voraussetzungen und Daten unterschiedlich sinnvoll sind:
+1. Double Data Entry-Funktion in REDCap
+2. Data Access-Groups
+3. [[Vergleich in Libre Office|Double-Data-Entry-Abgleich-mit-LibreOffice]]
 
-Im Folgenden geben wir einen Überblick über die drei Verfahren und beschreiben die Vor- und Nachteile. Da alle drei Verfahren von uns noch nicht in großem Umfang genutzt wurden, freuen wir uns über Feedback (zu Funktionalität, Problemen oder auch Abläufen, die Ihr neu entwickelt habt). 
+Im Folgenden geben wir einen Überblick über die drei Verfahren zum DDE und beschreiben die Vor- und Nachteile. Da alle drei Verfahren von uns noch nicht in großem Umfang genutzt wurden, freuen wir uns über Feedback (zu Funktionalität, Problemen oder auch Abläufen, die Ihr neu entwickelt habt). 
 
 ## Double Data Entry-Funktion in REDCap   
 ### Vorgehen  
-Die DDE-Funktion von REDCap muss in den Projekteinstellungen durch den Admin aktiviert werden. Danach wird eine Person als dateneingebende Person 1 und eine als dateneingebende Person 2 festgelegt. Die beiden Records pro Versuchsperson werden in REDCap verglichen, wobei nur die Records und Variablen angezeigt werden, in denen es Unterschiede gibt. Man kann direkt in den Records Änderungen vornehmen oder Records zusammenführen. Am Ende können pro Versuchsperson deshalb bis zu drei Records existieren. Überzählige Records werden am Ende gelöscht. 
+Die DDE-Funktion von REDCap muss in den Projekteinstellungen durch den Admin aktiviert werden. Danach müssen die beiden dateneingebenden Personen festgelegt werden. Pro Versuchsperson werden zwei Records angelegt. Diese können dann direkt in REDCap verglichen werden, angezeigt werden nur die Variablen mit Unterschieden in den beiden Records. Man kann direkt in den Records Änderungen vornehmen oder Records zusammenführen. Am Ende können pro Versuchsperson deshalb bis zu drei Records existieren. Überzählige Records werden am Ende gelöscht. 
 
-### Vorteile  
+### Vorteil  
 * Es können große Mengen an Records auf einmal verglichen werden.
 
 ### Nachteile
 * Es können nur zwei Personen Daten eingeben, die zuvor festgelegt werden müssen. 
-* Im Projekt können keine Surveys verwendet werden, weil die Record-Ids händisch vergeben müssen, was bei einem Public Survey nicht funktioniert.
-* Ein Import von Daten ist ebenfalls nicht möglich.
+* Im gesamten Projekt können keine Surveys verwendet werden.
+* Kein Daten-Import möglich.
 
 ## Data Access Groups 
 ### Vorgehen  
-Bei den Data Access Groups (DAG) werden Gruppen von Personen gebildet, die jeweils nur auf bestimmte Records Zugriff haben. Pro Versuchsperson werden zwei Records angelegt. Die Daten werden dann einmal von Personen der DAG 1 und einmal von Personen der DAG 2 eingegeben, sodass man für jede Record-ID ebenfalls eine doppelte Dateneingabe hat. DAGs werden von der Projektleitung gebildet und Personen zugewiesen, dafür ist kein Admin nötig. Am Ende werden die Records verglichen, wobei nur Unterschiede angezeigt werden. 
+Data Access Groups (DAG) wurden nicht für DDE entwickelt, können aber dafür genutzt werden. Es werden Gruppen von Personen gebildet, die jeweils nur auf bestimmte Records Zugriff haben. Pro Versuchsperson werden zwei Records angelegt, die Daten werden dann von Personen der beiden DAGs eingegeben. DAGs werden von der Projektleitung gebildet, Personen werden dann den Gruppen zugewiesen, dafür ist kein Admin nötig. Am Ende werden die Records verglichen, auch hier werden nur die Variablen angezeigt, in denen es Unterschiede gibt. 
 
 ### Vorteile  
 * Es können mehr als zwei Personen Daten eingeben.
@@ -27,7 +30,7 @@ Bei den Data Access Groups (DAG) werden Gruppen von Personen gebildet, die jewei
 * Records müssen einzeln ausgewählt und verglichen werden.  
 
 
-## [[Vergleich in Libre Office|Double-Data-Entry-Abgleich-mit-LibreOffice]]
+## Vergleich in Libre Office
 ### Vorgehen  
 Es werden zwei Projekte angelegt, die jeweils die Instrumente enthalten, für die ein Vergleich erfolgen soll. Es werden in beiden Projekten Daten eingegeben, danach werden die Daten nach LibreOffice exportiert und dort mittels Funktionen in LibreOffice verglichen. Einer der beiden Datensätze wird korrigiert und am Ende wieder in das Haupt-Projekt importiert. 
 
@@ -38,5 +41,5 @@ Es werden zwei Projekte angelegt, die jeweils die Instrumente enthalten, für di
 
 ### Nachteile
 * Da Funktionen in LibreOffice verwendet werden, die ursprünglich nicht für diese Art des Vergleichs gedacht waren, ist das Vorgehen nicht immer intuitiv.  
-* Eingabefehler werden nicht direkt in REDCap korrigiert. 
+* Eingabefehler können nicht direkt in REDCap korrigiert werden. 
 
