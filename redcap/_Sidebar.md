@@ -6,12 +6,13 @@
  
 **Ein Projekt erstellen**  
 - [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
-- [[User Rights und Rollen|User-Rights-und-Rollen]]    
-- [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]  
-- [[Produktionsmodus|Production-Mode]]  
+- [[User Rights und Rollen|User-Rights-und-Rollen]]        
+- [[Produktionsmodus|Production-Mode]]   
 
 **Projekte durchführen**  
-
-- [[Daten importieren und exportieren|Daten importieren-und-exportieren]]   
-- [[Record Status Dashboard]] 
+- [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]  
+- [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]  
+- [[Daten importieren und exportieren|Daten importieren-und-exportieren]]    
+-  [[Double Data Entry|Double-Data-Entry]]   
+- [[Record Status Dashboard]]   
 - [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-umstrukturieren]]

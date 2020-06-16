@@ -30,4 +30,4 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-umstrukturieren]]
 
 **Links**  
-- [Hilfe und FAQs auf der REDCap-Seite](https://redcap.idea-frankfurt.eu/redcap/index.php?action=help)
+- [Hilfe und FAQs auf der REDCap-Seite](https://redcap.idea-frankfurt.eu/redcap/index.php?action=help) (Login notwendig)
