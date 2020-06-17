@@ -37,3 +37,6 @@ Ihr gebt den Namen der Person ein, die Zugang zum Projekt erhalten soll und wäh
 
 Entscheidet Ihr Euch für **"Add with Custom Rights"** erscheint die Box mit den [[Aktivitäten|User-Rights]], in der bestimmte Rechte voreingestellt sind. Ihr müsst dann selbst entscheiden, welche Rechte die Person haben soll. Wir empfehlen dieses Vorgehen nur, wenn Ihr schon Erfahrung mit REDCap habt und eine spezielle Kombination von Rechten vergeben wollt, die in den voreingestellten Rollen nicht enthalten ist. 
 
+Um Rechte zu ändern oder der Person eine andere Rolle zuzuweisen, erscheint nach einem Rechtsklick auf die Person ein entsprechendes Auswahlfenster. 
+
+[[images/userrights3.png]]
