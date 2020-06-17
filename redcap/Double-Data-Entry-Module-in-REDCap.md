@@ -15,7 +15,7 @@ image
 
 Diese Personen können dann Record mit demselben Namen erstellen und für diesen Record Daten eingeben, ohne dass sie die eingegeben Daten der anderen Person sehen. Record-IDs werden hier nicht automatisch vergeben, sondern müssen von Hand zugewiesen werden. Deshalb sollte die Person, die die Daten zuerst eingibt, auf dem Papierbogen die Record-ID vermerken, damit eine eindeutig Zuordnung möglich ist. Das Record Status Dashboard für die dateneingebenden Personen sieht so aus:
 
-[[images/dde_module1]]
+[[images/dde_module1.png]]
 
 Es kann jeweils nur eine Person als Data Entry Person #1 oder #2 festgelegt werden. Alle anderen Personen im Projekt sind Reviewer. Reviewer können beide Records anschauen und vergleichen. 
 
