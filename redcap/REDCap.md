@@ -1,6 +1,6 @@
 [[/images/redcap.png]]  Hier findet Ihr Informationen zur Arbeit mit dem Datenmanagement- und Datenerhebungstool REDCap. Die Dokumentation befindet sich noch im Aufbau, die Themen werden nach und nach ergänzt. 
 
-Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett Wilde](mailto:annett.wilde@dipf.de.) wenden.
+Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett Wilde](mailto:annett.wilde@dipf.de.) wenden. Ebenso könnt Ihr uns natürlich auch schreiben, zu welchen Themen Ihr gern eine Anleitung oder Hinweise hättet. Wir setzen das gern um. 
 
 ## Themen   
 **Getting Started**  
