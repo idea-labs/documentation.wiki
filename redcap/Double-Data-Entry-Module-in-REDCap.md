@@ -31,3 +31,5 @@ Reviewer können die eingegebenen Daten vergleichen, Änderungen in beiden Recor
 Um zum Vergleich zu gelangen, klickt Ihr links unter Applications auf "Data Comparison Tool" und erhaltet folgendes Auswahlfenster: 
 
 [[images/dde_module4.png]]
+
+Ihr könnt ausgewählte oder alle Records vergleichen. 
