@@ -32,4 +32,10 @@ Um zum Vergleich zu gelangen, klickt Ihr links unter Applications auf "Data Comp
 
 [[images/dde_module4.png]]
 
-Ihr könnt ausgewählte oder alle Records vergleichen. 
+Ihr könnt ausgewählte oder alle Records vergleichen. Angezeigt werden nur die Records und die Variablen, in denen es Unterschiede gibt. 
+
+[[images/dde_module5.png]]
+
+Um Fehler zu korrigieren, ist es am einfachsten, direkt auf "Merge records" zu klicken. Dann kann man entscheiden, ob man den Wert von Record #1 oder #2 behalten oder direkt einen dritten, neuen Wert eingeben möchte. 
+
+[[images/dde_module6.png]]
