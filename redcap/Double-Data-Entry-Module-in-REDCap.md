@@ -28,4 +28,6 @@ Reviewer können keine Records anlegen, aber die beiden Records anschauen und ve
 
 Reviewer können die eingegebenen Daten vergleichen, Änderungen in beiden Records vornehmen und diese zusammenführen und einen dritten, korrigierten Record erstellen. Reviewer sollten keine Records erstellen und Daten eingeben, da diese später nicht verglichen werden können.
 
-image Data Comparison tool 
+Um zum Vergleich zu gelangen, klickt Ihr links auf "Data Comparison Tool". 
+
+[[images/dde_module4.png]]
