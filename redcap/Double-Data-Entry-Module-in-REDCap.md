@@ -1,6 +1,6 @@
 ## Aktivieren des Double Data Entry Moduls
 
-Das DDE-Modul muss von einem Admin in den Projekteinstellungen aktiviert sein. Das kann jederzeit während der Erstellung des Projekts passieren. Ihr könnt das Modul gern auch einmal versuchsweise aktivieren lassen, ausprobieren und Euch dann entscheiden, ob Ihr es nutzen wollt oder nicht. Zwei Punkte sind zu beachten, wenn Ihr das Modul verwenden wollt: 
+Das DDE-Modul muss von einem Admin in den Projekteinstellungen aktiviert werden. Das kann jederzeit während der Erstellung des Projekts passieren. Ihr könnt das Modul gern auch einmal versuchsweise aktivieren lassen, ausprobieren und Euch dann entscheiden, ob Ihr es nutzen wollt oder nicht. Zwei Punkte sind zu beachten, wenn Ihr das Modul verwenden wollt: 
 - Solange das DDE-Modul aktiviert ist, können keine Online-Surveys durchgeführt werden. Der Grund ist, dass beim DDE in dieser Form die Record-Ids händisch vergeben werden, bei einem Survey die IDs aber automatisch zugewiesen werden. 
 - Es können auch keine Daten importiert werden. 
 
