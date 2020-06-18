@@ -16,7 +16,7 @@ Es kann jeweils nur eine Person als Data Entry Person #1 oder #2 festgelegt werd
 
 ## Dateneingabe durch die Data Entry Personen
 
-Die für die Dateneingabe vorgesehenen Personen können Records mit demselben Namen erstellen und für diesen Record Daten eingeben, ohne dass sie die eingegeben Daten der anderen Person für diesen Record sehen. Record-IDs werden nicht automatisch vergeben, sondern müssen von Hand zugewiesen werden. Deshalb sollte vor der Dateneingabe auf dem Papierfragebogen die Record-ID vermerkt, damit eine eindeutig Zuordnung möglich ist. REDCap vergibt dann automatisch einen Zusatz 1 oder 2, je nachdem von welcher Person die Daten eingegeben wurden. Das Record Status Dashboard für die dateneingebenden Personen sieht so aus:
+Die für die Dateneingabe vorgesehenen Personen können Records mit demselben Namen erstellen und für diesen Record Daten eingeben, ohne dass sie die eingegeben Daten der anderen Person für diesen Record sehen. Record-IDs werden nicht automatisch vergeben, sondern müssen von Hand zugewiesen werden. Deshalb sollte vor der Dateneingabe auf dem Papierfragebogen die Record-ID vermerkt wwerden, damit eine eindeutig Zuordnung möglich ist. REDCap vergibt dann automatisch einen Zusatz 1 oder 2, je nachdem von welcher Person die Daten eingegeben wurden. Das Record Status Dashboard für die dateneingebenden Personen sieht so aus:
 
 [[images/dde_module1.png]]
 
@@ -26,6 +26,6 @@ Reviewer können keine Records anlegen, aber die beiden Records anschauen und ve
 
 ## Vergleich der eingegebenen Daten
 
-Reviewer können die eingegebenen Daten vergleichen, Änderungen in beiden Records vornehmen und diese zusammenführen und einen dritten, korrigierten Record erstellen. Reviewer sollten (unter Ihrem Nutzernamen) keine Records erstellen und Daten eingeben, da diese später nicht verglichen werden können.
+Reviewer können die eingegebenen Daten vergleichen, Änderungen in beiden Records vornehmen und diese zusammenführen und einen dritten, korrigierten Record erstellen. Reviewer sollten keine Records erstellen und Daten eingeben, da diese später nicht verglichen werden können.
 
 image Data Comparison tool 
