@@ -1,7 +1,7 @@
 ## Aktivieren des Double Data Entry Moduls
 
 Das DDE-Modul muss von einem Admin in den Projekteinstellungen aktiviert werden. Das kann jederzeit während der Erstellung des Projekts passieren. Ihr könnt das Modul gern auch einmal versuchsweise aktivieren lassen, ausprobieren und Euch dann entscheiden, ob Ihr es nutzen wollt oder nicht. Zwei Punkte sind zu beachten, wenn Ihr das Modul verwenden wollt: 
-- Solange das DDE-Modul aktiviert ist, können keine Online-Surveys durchgeführt werden. Der Grund ist, dass beim DDE in dieser Form die Record-Ids händisch vergeben werden, bei einem Survey die IDs aber automatisch zugewiesen werden. 
+- Solange das DDE-Modul aktiviert ist, können keine Online-Surveys durchgeführt werden. 
 - Es können auch keine Daten importiert werden. 
 
 Ob und inwieweit man das umgehen kann, indem beispielsweise erst mittels Survey erhoben wird und dann erst für die nachfolgende Dateneingabe das DDE-Modul aktiviert wird, haben wir noch nicht ausprobiert. Ebenso scheint es gut vorstellbar, dass man nach abgeschlossener doppelter Dateneingabe und Datenvergleich das Modul deaktiviert und danach Daten importiert werden. Über Erfahrungsberichte dazu freuen wir uns. 
@@ -57,6 +57,6 @@ Ihr könnt für Euer Projekt das Externe Modul "Mass Delete Records" aktivieren 
 
 ### 2. Nur die Merged Records exportieren 
 
-Eine zweite Möglichkeit besteht darin, alle Records im Datensatz zu belassen, für die weitere Verarbeitung aber nur noch die zusammengeführten Records zu verwenden. Für den Export der Daten (etwa in SPSS oder Excel) könnt Ihr einen Report mit folgendem Filter erstellen, damit nur die zusammengeführten Reports exportiert werden: 
+Eine zweite Möglichkeit besteht darin, alle Records im Datensatz zu belassen, für die weitere Verarbeitung aber nur noch die zusammengeführten Records zu verwenden. Für den Export der Daten (etwa in SPSS oder Excel) könnt Ihr einen Report mit folgendem Filter erstellen, damit nur die zusammengeführten Records exportiert werden: 
 
 [[images/dde_module9.png]]
