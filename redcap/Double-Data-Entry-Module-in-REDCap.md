@@ -57,6 +57,6 @@ Ihr könnt für Euer Projekt das Externe Modul "Mass Delete Records" aktivieren 
 
 ### 2. Nur die Merged Records exportieren 
 
-Eine zweite Möglichkeit besteht darin, alle Records im Datensatz zu belassen, für die weitere Verarbeitung aber nur noch die zusammengeführten Records zu verwenden. Exportiert man die Daten (etwa in SPSS oder Excel) kann man einen Report mit folgendem Filter erstellen, damit nur die zusammengeführten Reports exportiert werden: 
+Eine zweite Möglichkeit besteht darin, alle Records im Datensatz zu belassen, für die weitere Verarbeitung aber nur noch die zusammengeführten Records zu verwenden. Für den Export der Daten (etwa in SPSS oder Excel) könnt Ihr einen Report mit folgendem Filter erstellen, damit nur die zusammengeführten Reports exportiert werden: 
 
 [[images/dde_module9.png]]
