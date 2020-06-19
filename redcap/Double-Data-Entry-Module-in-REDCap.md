@@ -52,7 +52,7 @@ Wenn Ihr mit dem Überprüfen der Daten fertig seid, wollt Ihr natürlich nur mi
 
 ### 1. Löschen der Double-Data-Entry-Records
 
-Ihr könnt für Euer Projekt das Externe Modul "Mass Delete Records" aktivieren lassen, damit könnt auf einmal eine große Menge Records löschen. Da das Löschen der Records nicht mehr rückgängig gemacht werden kann, empfiehlt es sich, vorher einmal alle Daten zu exportieren, um ein Backup zu haben, falls etwas versehentlich gelöscht wurde. Denkt aber daran, diese Sicherheitsdatei zu löschen, sobald sie nicht mehr benötigt wird. Ihr könnt den Datensatz z.B. im File Repository hochladen, um ihn direkt im Projekt zu haben. 
+Ihr könnt für Euer Projekt das Externe Modul "Mass Delete Records" aktivieren lassen, damit könnt auf einmal eine große Menge Records löschen. Da das Löschen der Records nicht mehr rückgängig gemacht werden kann, empfiehlt es sich, vorher einmal alle Daten zu exportieren, um ein Backup zu haben, falls etwas versehentlich gelöscht wurde. Denkt aber daran, diese Sicherheitsdatei zu löschen, sobald sie nicht mehr benötigt wird. Ihr könnt den ursprünglichen Datensatz z.B. im File Repository hochladen, um ihn direkt im Projekt zu haben. 
 
 
 ### 2. Nur die Merged Records exportieren 
