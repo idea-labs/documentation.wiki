@@ -50,12 +50,12 @@ Der dritte Record hat keinen Zusatz #1 oder #2, sondern nur die Original-Record-
 
 Wenn Ihr mit dem Überprüfen der Daten fertig seid, wollt Ihr natürlich nur mit den "richtigen" Records weiterarbeiten. Dafür gibt es zwei Möglichkeiten: 
 
-###1. Löschen der Double-Data-Entry-Records
+### 1. Löschen der Double-Data-Entry-Records
 
 Ihr könnt für Euer Projekt das Externe Modul "Mass Delete Records" aktivieren lassen, damit könnt auf einmal eine große Menge Records löschen. Da das Löschen der Records nicht mehr rückgängig gemacht werden kann, empfiehlt es sich, vorher einmal alle Daten zu exportieren, um ein Backup zu haben, falls etwas versehentlich gelöscht wurde. Denkt aber daran, diese Sicherheitsdatei zu löschen, sobald sie nicht mehr benötigt wird. Ihr könnt den Datensatz z.B. im File Repository hochladen, um ihn direkt im Projekt zu haben. 
 
 
-###2. Nur die Merged Records exportieren 
+### 2. Nur die Merged Records exportieren 
 
 Eine zweite Möglichkeit besteht darin, alle Records im Datensatz zu belassen, für die weitere Verarbeitung aber nur noch die zusammengeführten Records zu verwenden. Exportiert man die Daten (etwa in SPSS oder Excel) kann man einen Report mit folgendem Filter erstellen, damit nur die zusammengeführten Reports exportiert werden: 
 
