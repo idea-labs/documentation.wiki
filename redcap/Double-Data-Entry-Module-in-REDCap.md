@@ -36,6 +36,6 @@ Ihr könnt ausgewählte oder alle Records vergleichen. Angezeigt werden nur die 
 
 [[images/dde_module5.png]]
 
-Um Fehler zu korrigieren, ist es am einfachsten, direkt auf "Merge records" zu klicken. Dann kann man entscheiden, ob man den Wert von Record #1 oder #2 behalten oder direkt einen dritten, neuen Wert eingeben möchte. 
+Um Fehler zu korrigieren, könnt Ihr direkt in einen Record gehen und dort Korrekturen vornehmen. Ihr könnt aber auch, unter "Merge", die Records zusammenführen, zu einem dritten Record. Dann könnt Ihr direkt entscheiden, ob Ihr den Wert von Record #1 oder #2 behalten oder einen dritten, neuen Wert eingeben möchtet. 
 
 [[images/dde_module6.png]]
