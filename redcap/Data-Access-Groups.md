@@ -1,1 +1,1 @@
-[[images|dag1.png]]
+[[images/dag1.png]]
