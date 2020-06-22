@@ -1,3 +1,16 @@
 Unter Applications findet man neben User Rights den Link zu Data Access Groups (DAG). Ist man auf der Seite, muss man zuerst die Gruppen einrichten (z.B. Dateneingabe 1 und Dateneingabe 2). Danach kann man die Nutzer*innen des Projekts einer der beiden Gruppen zuweisen. 
 
 [[images/dag1.png]]
+
+Jede Person die einer DAG zugewiesen ist, kann nur die Records sehen, die von ihr und weiteren Nutzer*innen der eigenen DAG erstellt wurden. Im linken Menü sieht man neben Dateneingabe, welcher DAG die Person angehört (hier: Dateneingabe 1).
+
+[[images/dag2.png]]
+
+Nummerierung der Records bei Nutzung der Data-Access-Groups
+
+Normalerweise ist es empfehlenswert, Auto-Numbering für die Vergabe der Record-IDs zu nutzen, d.h., die Record-IDs werden durch REDCap automatisch zugewiesen. Eingestellt wird das unter Project Setup. 
+
+[[images/dag3.png]]
+
+### Automatische Vergabe der Record-ID
+Records werden jeweils mit der Nummer der DAG versehen, die der eigentlichen Record-ID mit einem Bindestrich vorangestellt ist (im Beispiel 8-1 ist 8 die Nummer der DAG und 1 die Nummer des Records). Auch hier ist es also notwendig, auf den Papierfragebögen jeder VPN eine eindeutige Record-Id zuzuweisen. 
