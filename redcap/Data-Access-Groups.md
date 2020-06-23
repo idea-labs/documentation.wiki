@@ -1,3 +1,6 @@
+Beim Double Data Entry mit Data Access Groups (DAGs) werden Nutzer&ast;innen eines Projekts einer von mehreren Gruppen zugewiesen, die zuvor eingerichtet wurden. Angehörige einer Gruppe können dann nur die Records sehen, die in dieser Gruppe erstellt wurden. Nur die Nutzer&ast;innen, die keiner DAgs angehören, können alle Records sehen. DAGs lassen sich für Double Data Entry nutzen, wurden aber nicht genuin dafür eingerichtet. Deshalb ist Dateneingabe und -vergleich nicht so komfortabel wie beim eigentlichen Double Data Entry.  
+
+
 Unter Applications findet man neben User Rights den Link zu Data Access Groups (DAG). Ist man auf der Seite, muss man zuerst die Gruppen einrichten (z.B. Dateneingabe 1 und Dateneingabe 2). Danach kann man die Nutzer*innen des Projekts einer der beiden Gruppen zuweisen. 
 
 [[images/dag1.png]]

@@ -3,7 +3,7 @@ Double Data Entry (DDE) heißt, dass Daten, die manuell eingegeben wurden (z.B. 
 2. Data Access-Groups  
 [[3. Vergleich in Libre Office|Double-Data-Entry-Abgleich-mit-LibreOffice]]
 
-Im Folgenden geben wir einen Überblick über die drei Verfahren zum DDE und beschreiben die Vor- und Nachteile. Da alle drei Verfahren von uns noch nicht in großem Umfang genutzt wurden, freuen wir uns über Feedback (zu Funktionalität, Problemen oder auch Abläufen, die Ihr neu entwickelt habt). 
+Im Folgenden geben wir einen Überblick über die drei Verfahren zum DDE und beschreiben die Vor- und Nachteile. Da alle drei Verfahren von uns noch nicht in großem Umfang genutzt wurden, freuen wir uns über Feedback (zu Funktionalität, Problemen oder auch Abläufen, die Ihr neu entwickelt habt). Welche der drei Methoden man letztlich einsetzt, hängt von den Anforderungen des jeweiligen Projekts, aber auch eigenen Vorlieben ab. 
 
 ## Double Data Entry-Module in REDCap   
 ### Vorgehen  
