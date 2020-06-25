@@ -11,21 +11,14 @@ Jede Person die einer DAG zugewiesen ist, kann nur die Records sehen, die von ih
 
 ## Vergabe der Record-ID
 
-Da für einen Fragebogen zwei Records angelegt werden, ist es auch bei der Verwendung von DAGs für DDE wichtig, auf dem Papierfragebogen VOR jeglicher Dateneingabe die Record-ID zu vermerken. Diese wird dann von beiden Gruppen für die Dateneingabe verwendet und Fragebogen können so eindeutig zugeordnet werden. 
+Da für einen Fragebogen zwei Records angelegt werden, ist es auch bei der Verwendung von DAGs für DDE wichtig, auf dem Papierfragebogen VOR jeglicher Dateneingabe eine eindeutige Record-ID zu vermerken. Diese wird dann von beiden Gruppen für die Dateneingabe verwendet und Fragebogen können so eindeutig zugeordnet werden. 
 
-Normalerweise ist es empfehlenswert, Auto-Numbering für die Vergabe der Record-IDs zu nutzen, d.h. die Record-IDs werden durch REDCap automatisch zugewiesen. Da die Record-IDs bei DAGs allerdings eine Besonderheit aufweisen, wäre hier zu überlegen, die Record-ID bei Dateneingabe per Hand zuzuweisen. Ob die Record-ID automatisch oder händisch vergeben wird, kann unter Project Setup eingestellt werden:
+Um diese Record-ID zuweisen zu können, muss die automatische Benennung der Records ausgeschaltet werden.  Das erfolgt im Project Setup:  
 
 [[images/dag3.png]]
 
-### Automatische Vergabe der Record-ID
-Bei der Nutzung von DAGs werden Records automatisch mit der Nummer der DAG (Group ID Number) versehen. Diese Group ID Number wird automatisch zugewiesen. Im Beispiel ist es 8 und 9.  
+Jede Data Access Group erhält in REDCap eine automatische Identifikationsnummer. Diese wird automatisch zugewiesen und lässt sich nicht ändern. 
 
-[[images/dag4.png]]
+ [[images/dag4.png]]
 
-Die Gruppen-ID lässt sich nicht ändern. Sie wird bei Dateneingabe der eigentlichen Record-ID mit einem Bindestrich vorangestellt ist, sofern automatische Benennung der Records eingestellt ist. In der Record-ID "8-1" im Beipiel ist 8 die Nummer der DAG und 1 die Nummer des Records. Allerdings lässt sich die Nummerierung der DAGs nicht verwenden und man hat so höchstwahrscheinlich eine Nummerierung, die für das Projekt nicht sinnvoll ist (in diesem Fall haben die Gruppen die Nummern 8 und 9). 
-
-Name der DAGs ändern und an Gruppen-ID anpassen
-Record-ID per Hand zuweisen
-
-
-### Record-ID per Hand vergeben
+Um möglichst wenige verschiedene Nummern zu haben, ist es hilfreich, den Namen der DAG zu ändern und hier die Identifikationsnummer aufzunehmen. Diese muss dann bei der Erstellung der Records ebenfalls vergeben werden. 
