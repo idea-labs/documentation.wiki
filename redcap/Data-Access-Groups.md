@@ -11,14 +11,11 @@ Jede Person die einer DAG zugewiesen ist, kann nur die Records sehen, die von ih
 
 ## Vergabe der Record-ID
 
-Da für einen Fragebogen zwei Records angelegt werden, ist es auch bei der Verwendung von DAGs für DDE wichtig, auf dem Papierfragebogen VOR jeglicher Dateneingabe eine eindeutige Record-ID zu vermerken. Diese wird dann von beiden Gruppen für die Dateneingabe verwendet und Fragebogen können so eindeutig zugeordnet werden. 
-
-Um diese Record-ID zuweisen zu können, muss die automatische Benennung der Records ausgeschaltet werden.  Das erfolgt im Project Setup:  
+Da für einen Fragebogen zwei Records angelegt werden, ist es auch bei der Verwendung von DAGs für DDE wichtig, auf dem Papierfragebogen VOR jeglicher Dateneingabe eine eindeutige Record-ID zu vermerken. Diese wird dann von beiden Gruppen für die Dateneingabe verwendet und Fragebogen können so eindeutig zugeordnet werden. Um die Record-ID zuweisen zu können, muss zuvor die automatische Zuweisung der Record-ID ausgeschaltet werden.  Das erfolgt im Project Setup:  
 
 [[images/dag3.png]]
 
-Jede Data Access Group erhält in REDCap eine automatische Identifikationsnummer. Diese wird automatisch zugewiesen und lässt sich nicht ändern. 
+Da eine Record-ID in einem Projekt nicht zweimal vergeben werden darf, sollte die Record-ID noch einen Zusatz erhalten, der auf die jeweilige DAG hinweist. Im Beispiel wurden die automatisch vergebenen Identifikationsnummern der DAGs verwendet (8 und 9). 
 
  [[images/dag4.png]]
 
-Um möglichst wenige verschiedene Nummern zu haben, ist es hilfreich, den Namen der DAG zu ändern und hier die Identifikationsnummer aufzunehmen. Diese muss dann bei der Erstellung der Records ebenfalls vergeben werden. 
