@@ -27,5 +27,10 @@ Um zum Datenvergleich zu gelangen, klickt Ihr im linken Menü unter "Application
  
   [[images/dag5.png]]
   
-  Es können immer nur zwei Records auf einmal verglichen werden. Änderungen können direkt in den Records vorgenommen werden. 
-
+  Es können immer nur zwei Records auf einmal verglichen werden. Änderungen können direkt in den Records vorgenommen werden.   
+  
+  [[images/dag6.png]]
+  
+  (Bild ändern, wenn Kris Daten eingegeben hat)
+  
+  Ihr solltet Euch zuerst entscheiden, die Daten welchen DAG Ihr ändert. Nach Abschluss des Vergleichs können die Records der zweiten DAG dann gelöscht werden (z.B. mithilfe des externen Moduls "Mass Delete Records", mehr dazu [[hier|Double-Data-Entry-Module-in-REDCap]]). 
