@@ -33,4 +33,4 @@ Um zum Datenvergleich zu gelangen, klickt Ihr im linken Menü unter "Application
   
   (Bild ändern, wenn Kris Daten eingegeben hat)
   
-  Ihr solltet Euch zuerst entscheiden, die Daten welchen DAG Ihr ändert. Nach Abschluss des Vergleichs können die Records der zweiten DAG dann gelöscht werden (z.B. mithilfe des externen Moduls "Mass Delete Records", mehr dazu [[hier|Double-Data-Entry-Module-in-REDCap]]). 
+  Ihr solltet Euch zuerst entscheiden, die Daten welcher DAG Ihr ändert. Nach Abschluss des Vergleichs können die Records der zweiten DAG dann gelöscht werden (z.B. mithilfe des externen Moduls "Mass Delete Records", mehr dazu [[hier|Double-Data-Entry-Module-in-REDCap]]). 
