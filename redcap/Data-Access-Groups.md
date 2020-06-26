@@ -18,4 +18,14 @@ Da für einen Fragebogen zwei Records angelegt werden, ist es auch bei der Verwe
 Da eine Record-ID in einem Projekt nicht zweimal vergeben werden darf, sollte die Record-ID noch einen Zusatz erhalten, der auf die jeweilige DAG hinweist. Im Beispiel wurden die automatisch vergebenen Identifikationsnummern der DAGs verwendet (8 und 9). 
 
  [[images/dag4.png]]
+ 
+ Bild von Record Status Dashboard wenn Kris Daten eingegeben hat  
+ 
+ 
+ ## Vergleich der Daten
+Um zum Datenvergleich zu gelangen, klickt Ihr im linken Menü unter "Applications" auf "Data Comparison Tool" und erhaltet folgendes Auswahlfenster:
+ 
+  [[images/dag5.png]]
+  
+  Es können immer nur zwei Records auf einmal verglichen werden. Änderungen können direkt in den Records vorgenommen werden. 
 
