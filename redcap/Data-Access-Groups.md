@@ -19,7 +19,7 @@ Da eine Record-ID in einem Projekt nicht zweimal vergeben werden darf, sollte di
 
  [[images/dag4.png]]
  
- Bild von Record Status Dashboard wenn Kris Daten eingegeben hat  
+ [[images/dag7.png]] 
  
  
  ## Vergleich der Daten
