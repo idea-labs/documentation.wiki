@@ -1,17 +1,17 @@
-Wenn Ihr ein neues Projekt startet, befindet sich das Projekt im Development-Modus. Alle Änderungen an Variablen und Instrumenten werden sofort umgesetzt. Während der Erstellung des Projekts solltet Ihr es immer wieder testen, indem Ihr versuchsweise Daten eingebt und schaut, ob alles wie vorgesehen funktioniert. Bevor Ihr mit der Erhebung echter Daten beginnt (d.h., sobald Ihr Daten erhebt, deren Verlust Euch schmerzen würde), solltet Ihr das Projekt in den Production-Modus überführen. Das Feld dafür findet Ihr unter Project Setup ganz am Ende. 
+Wenn Ihr ein neues Projekt startet, befindet sich das Projekt im Development-Modus. Alle Änderungen an Variablen und Instrumenten werden sofort umgesetzt. Während der Erstellung des Projekts solltet Ihr es immer wieder testen, indem Ihr versuchsweise Daten eingebt und schaut, ob alles wie vorgesehen funktioniert. Bevor Ihr mit der Erhebung echter Daten beginnt (d.h., sobald Ihr Daten erhebt, deren Verlust Euch schmerzen würde), solltet Ihr das Projekt in den Production-Modus überführen. Das Feld dafür findet Ihr unter Project Setup ganz am Ende: 
 
 [[images/production2.png]] 
 
 [[images/production3.png]] 
 
 Der Production-Modus bietet verschiedene Vorteile: 
-- Alle bisher eingegebenen Daten können auf einmal gelöscht werden (Ihr könnt die Daten auch behalten, falls Ihr doch schon echte Daten eingegeben habt). Die automatische Vergabe der Record-IDs startet dann wieder bei Eins.
+- Alle bisher eingegebenen Daten können auf einmal gelöscht werden (Ihr könnt die Daten auch behalten, falls Ihr doch schon echte Daten eingegeben habt). Die automatische Vergabe der Record-IDs startet danach wieder bei Eins.
 - Variablen können nicht mehr einfach verändert oder gelöscht werden, die meisten Änderungen müssen zuvor von einem Admin bestätigt werden. Das schützt vor unbeabsichtigtem Datenverlust (z.B. werden bei einer Umbenennung einer Variable die Daten dieser Variable gelöscht). Auch eine Änderung von Wertelabels könnte zu falschen Daten führen, wenn sie unbeabsichtigt erfolgt. 
 
+Auch im Produktionsmodus können noch Änderungen vorgenommen werden, diese werden jedoch nicht mehr sofort umgesetzt. Damit wird verhindert, dass bereits eingegebene Daten verändert oder gelöscht werden. Selbst wenn Ihr also wißt, dass ihr während der Datenerhebung noch Änderungen am Projekt vornehmen wollt, solltet Ihr unbedingt in den Production-Modus wechseln. Eine Rückkehr vom Production- in den Development-Modus ist nicht möglich. In diesem Fall würde man das Projekt kopieren und im neuen Projekt im Development-Modus weiterarbeiten. 
 
-Auch im Produktionsmodus können noch Änderungen vorgenommen werden, diese werden jedoch nicht mehr sofort umgesetzt. Damit wird verhindert, dass bereits eingegebene Daten verändert oder gelöscht werden. Selbst wenn Ihr also wißt, dass ihr während der Datenerhebung noch Änderungen am Projekt vornehmen wollt, solltet Ihr unbedingt in den Production-Modus wechseln. Eine Rückkehr vom Production- in den Developmentstatus ist nicht möglich. In diesem Fall würde man das Projekt kopieren und im neuen Projekt im Development-Status weiterarbeiten. 
-
-Alle vorgenommenen Änderungen im Produktionsmodus sind vorläufig und müssen bestätigt werden (“Submit Changes for Review”). Ihr könnt vor dem Einreichen Eure Änderungen selbst unter “View detailed summary of all drafted changes” auf möglichen Datenverlust überprüfen.  
+## Änderungen am Projekt im Production-Modus
+Alle vorgenommenen Änderungen im Production-Modus sind vorläufig und müssen bestätigt werden (“Submit Changes for Review”). Ihr könnt vor dem Einreichen Eure Änderungen selbst unter “View detailed summary of all drafted changes” auf möglichen Datenverlust überprüfen.  
 
 [[images/production1.png]]  
 
@@ -30,12 +30,12 @@ Sofern Änderungen keine Auswirkungen auf bereits eingegebene Daten haben könne
 Ansonsten muss erst ein Admin Eure Änderungen bestätigen.  
 
 
-**Hinweise zum Arbeiten im Produktionsmodus:**   
+## Hinweise zum Arbeiten im Production-Modus:  
 - Achtet bei nachträglichen Änderungen insbesondere darauf, ob die
 bearbeiteten Felder bei automatischen Berechnungen ([[Calculated Fields|Calculated-Fields]]) berücksichtigt werden.  
-- Variablennamen können im Produktionsmodus nicht geändert
+- Variablennamen können im Production-Modus nicht geändert
 werden. Hier müsst Ihr das entsprechende Feld löschen und mit
 geänderter Variablenbezeichnung neu anlegen.  
-- Wenn Ihr im Produktionsmodus Surveys an erste Stelle setzen oder
+- Wenn Ihr im Production-Modus Surveys an erste Stelle setzen oder
 das initiale Survey entfernen möchtet, können Fehlermeldungen
 auftreten (siehe [[Surveys]]). 
