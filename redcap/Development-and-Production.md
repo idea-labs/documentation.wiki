@@ -1,4 +1,17 @@
-Bevor echte Daten eingegeben werden, sollte das Projekt in den Produktionsmodus überführt werden. Auch im Produktionsmodus können noch Änderungen vorgenommen werden. Diese müssen dann aber erst vom Admin bestätigt werden, bevor sie wirksam werden. Damit wird verhindert, dass bereits eingegebene Daten verändert oder gelöscht werden. Alle vorgenommenen Änderungen im Produktionsmodus sind vorläufig und müssen bestätigt werden (“Submit Changes for Review”). Ihr könnt vor dem Einreichen Eure Änderungen selbst unter “View detailed summary of all drafted changes” auf möglichen Datenverlust überprüfen.  
+Wenn Ihr ein neues Projekt startet, befindet sich das Projekt im Development-Modus. Alle Änderungen an Variablen und Instrumenten werden sofort umgesetzt. Während der Erstellung des Projekts solltet Ihr es immer wieder testen, indem Ihr versuchsweise Daten eingebt und schaut, ob alles wie vorgesehen funktioniert. Bevor Ihr mit der Erhebung echter Daten beginnt (d.h., sobald Ihr Daten erhebt, deren Verlust Euch schmerzen würde), solltet Ihr das Projekt in den Production-Modus überführen. Das Feld dafür findet Ihr unter Project Setup ganz am Ende. 
+
+[[images/production2.png]] 
+
+[[images/production3.png]] 
+
+Der Production-Modus bietet verschiedene Vorteile: 
+- Alle bisher eingegebenen Daten können auf einmal gelöscht werden (Ihr könnt die Daten auch behalten, falls Ihr doch schon echte Daten eingegeben habt). Die automatische Vergabe der Record-IDs startet dann wieder bei Eins.
+- Variablen können nicht mehr einfach verändert oder gelöscht werden, die meisten Änderungen müssen zuvor von einem Admin bestätigt werden. Das schützt vor unbeabsichtigtem Datenverlust (z.B. werden bei einer Umbenennung einer Variable die Daten dieser Variable gelöscht). Auch eine Änderung von Wertelabels könnte zu falschen Daten führen, wenn sie unbeabsichtigt erfolgt. 
+
+
+Auch im Produktionsmodus können noch Änderungen vorgenommen werden, diese werden jedoch nicht mehr sofort umgesetzt. Damit wird verhindert, dass bereits eingegebene Daten verändert oder gelöscht werden. Selbst wenn Ihr also wißt, dass ihr während der Datenerhebung noch Änderungen am Projekt vornehmen wollt, solltet Ihr unbedingt in den Production-Modus wechseln. Eine Rückkehr vom Production- in den Developmentstatus ist nicht möglich. In diesem Fall würde man das Projekt kopieren und im neuen Projekt im Development-Status weiterarbeiten. 
+
+Alle vorgenommenen Änderungen im Produktionsmodus sind vorläufig und müssen bestätigt werden (“Submit Changes for Review”). Ihr könnt vor dem Einreichen Eure Änderungen selbst unter “View detailed summary of all drafted changes” auf möglichen Datenverlust überprüfen.  
 
 [[images/production1.png]]  
 
