@@ -11,7 +11,7 @@ Der Production-Modus bietet verschiedene Vorteile:
 Auch im Produktionsmodus können noch Änderungen vorgenommen werden, diese werden jedoch nicht mehr sofort umgesetzt. Damit wird verhindert, dass bereits eingegebene Daten verändert oder gelöscht werden. Selbst wenn Ihr also wißt, dass ihr während der Datenerhebung noch Änderungen am Projekt vornehmen wollt, solltet Ihr unbedingt in den Production-Modus wechseln. Eine Rückkehr vom Production- in den Development-Modus ist nicht möglich. In diesem Fall würde man das Projekt kopieren und im neuen Projekt im Development-Modus weiterarbeiten. 
 
 ## Änderungen am Projekt im Production-Modus
-Um an einem Projekt im Production-Modus Änderungen vorzunehmen, müsst Ihr Euch in den Draft Modus begeben.
+Um an einem Projekt im Production-Modus Änderungen vorzunehmen, müsst Ihr Euch in den Draft Modus begeben. Eine Ausnahme sind die **Survey Settings**. Diese können weiterhin direkt in Echtzeit bearbeitet werden. 
 
 [[images/production4.png]]  
 
