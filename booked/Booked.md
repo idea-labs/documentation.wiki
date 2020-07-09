@@ -3,11 +3,7 @@ Laborräume) für euch vorbereiten. Es hilft uns auch, wenn Versuchspersonen war
 
 ### 1. Wichtige Hinweis zur Nutzung von Booked  
 
-Wir vergeben pro Projekt **einen** Booked-Account, Ihr könnt also den Accountnamen
-und das Passwort an alle, die für das Projekt arbeiten, weitergeben.
-Sensible Informationen (wie die Namen der Testpersonen) sind nur
-innerhalb eines Projekts sichtbar. Andere Projekte können nur allgemeine
-Informationen zu den Buchungen sehen.  Ihr könnt nur die Räume buchen, die mit der Laborkoordination abgesprochen sind. Für alle anderen Räume könnt Ihr die Buchungen nur sehen.
+Wir vergeben pro Projekt **einen** Booked-Account, Ihr könnt also den Accountnamen und das Passwort an alle, die für das Projekt arbeiten, weitergeben. Ihr könnt nur die Räume buchen, die mit der Laborkoordination abgesprochen sind. Ihr könnt jedoch die Buchungen anderer Räume durch andere Projekte sehen. Eintragungen im Feld "Participant Name" sind hingegen **nur innerhalb des eigenen Projekts** sichtbar. 
 
 Folgendes bitten wir auf jeden Fall zu berücksichtigen:   
 - Bitte tragt wirklich **alle Testtermine** in den Laborräumen ein. Auch wenn sich sehr kurzfristig ein Termin ergibt oder ändert, tragt es bitte ein.  
@@ -122,10 +118,8 @@ mit den Buchungsdetails.
 
 **Wichtig:** Die Buchungseinträge anderer Labornutzerinnen und -nutzer
 zeigen lediglich Details zur Buchung sowie den Namen der Testleitung.
-Sensible Informationen wie der Name der Testperson werden nur innerhalb
-eines Projekts mit dem gleichen Account angezeigt. Umgekehrt können Name
-und Testdetails Eurer Reservierung nicht von anderen Projekten
-eingesehen werden.
+Der Name der Testperson wird nur innerhalb
+eines Projekts mit dem gleichen Account angezeigt. 
 
 ### 8. Eine Reservierung bearbeiten/stornieren
 
