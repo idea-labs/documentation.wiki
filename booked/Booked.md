@@ -1,5 +1,5 @@
 Booked ist das zentrale Buchungssystem der IDeA-Labore, über das Ihr die Laborräume buchen könnt. Für uns ist es wichtig, über alle Nutzungen im Vorfeld informiert zu werden, dann können wir den Betreuungsbereich (und eventuell die
-Laborräume) für euch vorbereiten. Es hilft uns auch, wenn Versuchspersonen warten aber keine Versuchsleitung da ist. 
+Laborräume) für euch vorbereiten. Es hilft uns auch, wenn Versuchspersonen warten aber keine Versuchsleitung da ist.
 
 ### 1. Wichtige Hinweis zur Nutzung von Booked  
 
@@ -13,8 +13,10 @@ Folgendes bitten wir auf jeden Fall zu berücksichtigen:
 - Bitte tragt wirklich **alle Testtermine** in den Laborräumen ein. Auch wenn sich sehr kurzfristig ein Termin ergibt oder ändert, tragt es bitte ein.  
 - Es ist sehr sinnvoll, wenn jede Person, die Termine vereinbart (egal ob Hilfskraft oder Projektleitung), diese auch selbst einträgt. So können auch kurzfristige Änderungen schnell eingetragen werden.   
 - Es sollte auf jeden Fall unter "Experimenter" der Name der Person, **die die Testung dann auch tatsächlich durchführt**, eingetragen werden. So können wir im Zweifelsfall (falls z.B. Versuchspersonen da sind, aber niemand vom Projekt) schnell die richtige Ansprechperson finden.   
+- Legt bitte für jede Testung einen eigenen Termin an, auch wenn Ihr mehrere Testungen nacheinander habt. 
+- Da in der Regel jedes Projekt einen eigenen Raum nutzt, ist es nicht notwendig Termine zu blocken. Falls es dennoch notwendig sein sollte, denkt daran nicht benötigte Termine so bald wie möglich wieder zu löschen. 
 - Bitte
-achtet darauf, dass alle Personen, die die Laborräume nutzen, in die Liste der Nutzerinnen und Nutzer der IDeA-Labore (http://j.mp/2tVD0pp)
+achtet darauf, dass alle Personen, die die Laborräume nutzen, in die Labornutzungsliste (https://redcap.link/labnutzung)
 eingetragen sind, damit wir Euch im Notfall schnell erreichen können. 
 
 ### 2. Dashboard
