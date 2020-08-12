@@ -2,6 +2,8 @@
 
 Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett Wilde](mailto:annett.wilde@dipf.de.) wenden. Ebenso könnt Ihr uns natürlich auch schreiben, zu welchen Themen Ihr gern eine Anleitung oder Hinweise hättet. Wir setzen das gern um. 
 
+**[[Neu in REDCap|Neuerungen]]**: Was ist neu seit dem letzten Update und welche Neuerungen sind geplant?
+
 ## Themen   
 **Getting Started**  
 - Als neuer Nutzer einloggen   
