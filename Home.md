@@ -31,8 +31,8 @@ Wenn Ihr ein Angebot der IDeA-Labore nutzen wollt (egal ob Ihr REDCap oder die L
 Unsere Kontaktdaten findet Ihr auf der [IDeA-Homepage](http://www.idea-frankfurt.eu/de/labore):
 
 - [Björn Rump](http://www.idea-frankfurt.eu/de/mitarbeiter/rump), Leitung 
-- [Sebastian Korinth](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde), Unterstützung neuro-kognitive Methoden
-- [Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/korinth), Koordination
+- [Sebastian Korinth](http://www.idea-frankfurt.eu/de/mitarbeiter/korinth), Unterstützung neuro-kognitive Methoden
+- [Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde), Koordination
 - [Filip Marinkovic](http://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic), Technische Assistenz
 - [Aamir Sajjad](http://www.idea-frankfurt.eu/de/mitarbeiter/sajjad), Softwareentwicklung
 
