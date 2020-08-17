@@ -8,6 +8,8 @@ Wir listen hier auf, was seit dem letzten Update neu in REDCap ist und was es an
 
 New feature: **Select and modify multiple fields together** on the Online Designer - Users may select multiple fields on the Online Designer by holding the Ctrl, Shift, or Cmd key on their keyboard while clicking on the field in the table, which will reveal the options to Move, Copy, or Delete all the selected fields. To make users aware of this feature, a floating note now appears near the right side of the page in the Online Designer with instructions on how to use this.
 
+[[images/neu1.png]]
+
 Improvement: In REDCap 10.0.2, a new feature was added to the Online Designer’s “**Add/Edit Branching Logic” dialog to help users modify branching logic for many fields** at once if they had the exact same branching logic. Now this has been improved further so that if users do not want to keep seeing this prompt when editing branching logic, a new checkbox in the dialog that says “Do not show this message again” can be checked, which will prevent the prompt from being displayed in that project for that user during the remainder of their REDCap session.
 
 * Link to Online Designer: Adds links to the Online Designer page of projects in the Fields column.
