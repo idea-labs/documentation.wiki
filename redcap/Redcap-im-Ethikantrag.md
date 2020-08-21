@@ -1,4 +1,4 @@
-Wenn Ihr in für Eure Erhebung REDCap nutzen wollt, könnt ihr von uns einen Textbaustein für den Ethikantrag sowie die Erklärung zum Datenschutz bekommen, in dem wir u.a. beschreiben:   
+Wenn Ihr in für Eure Erhebung REDCap nutzen wollt, könnt ihr von uns erstellte Textbausteine für den Ethikantrag sowie die Erklärung zum Datenschutz nutzen. Darin beschreiben wir u.a.:   
 - wie REDCap funktioniert  
 - wie die Daten aufbewahrt und gesichert werden  
 - wie der Zugriff auf den Server erfolgt  
@@ -6,5 +6,5 @@ Wenn Ihr in für Eure Erhebung REDCap nutzen wollt, könnt ihr von uns einen Tex
 
 In einem Organigramm ist die Funktionsweise von REDCap noch einmal grafisch dargestellt. 
 
-Die Dokumente findet Ihr in Nextcloud. Sie sind passwortgeschützt, die Passwörter findet im [IDeA-Intranet](https://www.idea-frankfurt.eu/intranet/labore/labor-startseite) (dazu müsst Ihr im IDeA-Intranet eingeloggt sein). 
+Die Dokumente findet Ihr in [Nextcloud](https://cloud.dipf.de/s/B5r7DJq2nyfHd36). Sie sind passwortgeschützt, die Passwörter findet im [IDeA-Intranet](https://www.idea-frankfurt.eu/intranet/labore/labor-startseite) (dazu müsst Ihr im IDeA-Intranet eingeloggt sein). 
 
