@@ -1,6 +1,8 @@
 
 ### Tests
 
+Krajewski, K., Dix, S. & Schneider, W. (2020). Deutscher Mathematiktest für zweite Klasse. 2. aktualisierte und neu normierte Auflage. Göttingen, Germany: Hogrefe. 
+
 Lohaus, A., Eschenbeck, H., Kohlmann, C.-H., Klein-Heßling, J. (2018). Fragebogen zur Erhebung von Stress und Stressbewältigung im Kindes- und Jugendalter - Revision. Göttingen, Germany: Hogrefe.
 
 Jack, M. (2007). Fragebogen zur ERfassung von Reessourcen und Selbstmanagementsfähigkeiten. Göttingen, Germany: Hogrefe
@@ -15,8 +17,6 @@ Wechsler, D. & Kaplan, E. (2015). Wechsler Intelligence Scale for Children - Fif
 
 Wechsler, D. (2009). Wechsler Individual Achievement Test (3rd ed.). Bloomington, MN: Pearson.
 
-Lang-Stereotest AG. (2018). Lang-Stereotest. Küsnacht, Lang-Stereotest AG
-
 Paul,T., Thiel, A. (2005). Eating  Disorder Inventory-2. Göttingen, Hogrefe.
 
 
@@ -25,4 +25,4 @@ Paul,T., Thiel, A. (2005). Eating  Disorder Inventory-2. Göttingen, Hogrefe.
 Breaux, K. (2018). WIAT-III Dyslexia Index Scores Manual. Bloomington, MN: Pearson
 
 
-*(Stand: Februar, 2020)*
+*(Stand: August, 2020)*
