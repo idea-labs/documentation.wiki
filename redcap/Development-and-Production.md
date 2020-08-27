@@ -8,7 +8,10 @@ Der Production-Modus bietet verschiedene Vorteile:
 - Alle bisher eingegebenen Daten können auf einmal gelöscht werden (Ihr könnt die Daten auch behalten, falls Ihr doch schon echte Daten eingegeben habt). Die automatische Vergabe der Record-IDs startet danach wieder bei Eins.
 - Variablen können nicht mehr einfach verändert oder gelöscht werden, die meisten Änderungen müssen zuvor von einem Admin bestätigt werden. Das schützt vor unbeabsichtigtem Datenverlust (z.B. werden bei einer Umbenennung einer Variable die Daten dieser Variable gelöscht). Auch eine Änderung von Wertelabels könnte zu falschen Daten führen, wenn sie unbeabsichtigt erfolgt. 
 
-Auch im Produktionsmodus können noch Änderungen vorgenommen werden, diese werden jedoch nicht mehr sofort umgesetzt. Damit wird verhindert, dass bereits eingegebene Daten verändert oder gelöscht werden. Selbst wenn Ihr also wißt, dass ihr während der Datenerhebung noch Änderungen am Projekt vornehmen wollt, solltet Ihr unbedingt in den Production-Modus wechseln. Eine Rückkehr vom Production- in den Development-Modus ist nicht möglich. In diesem Fall würde man das Projekt kopieren und im neuen Projekt im Development-Modus weiterarbeiten. 
+Auch im Produktionsmodus können noch Änderungen vorgenommen werden, diese werden jedoch nicht mehr sofort umgesetzt. Damit wird verhindert, dass bereits eingegebene Daten verändert oder gelöscht werden. Selbst wenn Ihr also wißt, dass ihr während der Datenerhebung noch Änderungen am Projekt vornehmen wollt, solltet Ihr unbedingt in den Production-Modus wechseln. 
+
+Es ist auch möglich, vom Production wieder in den Development-Modus zurückzukehren. Das solltet ihr jedoch nur tun, wenn keine Gefahr besteht, dass Ihr Daten verlieren könntet. Wendet Euch dafür an einen [Admin](mailto:redcap@ide-frankfurt.eu).
+.
 
 ## Änderungen am Projekt im Production-Modus
 Um an einem Projekt im Production-Modus Änderungen vorzunehmen, müsst Ihr Euch in den Draft Modus begeben. (Eine Ausnahme sind die **Survey Settings**. Diese können weiterhin direkt in Echtzeit bearbeitet werden.) 
