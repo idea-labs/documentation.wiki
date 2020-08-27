@@ -1,0 +1,76 @@
+Um eine neue Variable anzulegen, geht Ihr in ein Instrument und dort auf "Add Field". Ihr könnt auch eine bereits existierende Variable kopieren. Bei Verwendung des IDeA-Templates sind die häufigsten Variablenarten bereits als Beispiel angelegt. Variablen findet Ihr in REDCap unter dem Begriff "Fields". Als erstes wählt Ihr die Art der Variable aus. Die Reihenfolge im Drop-Down-Menü entspricht dabei in etwa auch der Häufigkeit der Verwendung der Variablen-Typen. Wenn kein spezifisches Format vorgesehen ist, aber auch für Sachen wie E-Mail-Adresse, Datum und alle Arten von Zahlen verwendet Ihr "Text Box". Die zweite, häufig verwendete Variablenart sind verschiedene Formen von Multiple-Choice-Formaten. 
+
+[[images/variables4.png]]
+
+Ihr könnt die verschiedenen Gestaltungsmöglichkeiten am besten selbst ausprobieren. Wir möchten Euch im Folgenden auf eine Reihe von speziellen Punkten hinweisen, die besonders wichtig sind oder bei der Erstellung von Variablen häufiger zu Problemen führen. 
+
+## "Variable Name" und "Field Label"
+Immer ausgefüllt werden muss das Feld "Variable Name". Das Feld "Field Label" sollte ebenfalls immer ausgefüllt werden. Einzige Ausnahme, in der Ihr das Feld "Field Label" nicht ausfüllt wäre, wenn Ihr eine leere Variable zur [[optischen Gestaltung des Fragebogens|Surveys-gestalten]] nutzt. 
+ 
+
+ [[images/variables1.png]]
+
+### Variablen-Name  
+Jede Variable muss einen Namen haben. Der Name muss einzigartig sein, er darf pro Projekt nur einmal vergeben werden. Des Weiteren dürfen Variablennamen nur aus Kleinbuchstaben, Zahlen und Unterstrichen bestehen. Sie dürfen maximal 26 Zeichen lang sein, allerdings ist es sinnvoll, sie so kurz wie möglich zu halten. Sie müssen immer mit einem Buchstaben beginnen.
+
+Wir empfehlen, von Anfang an auf eine sinnvolle Benennung der Variablen zu achten. Wenn eine Variable kopiert wurde, vergibt REDCap automatisch einen Variablennamen. Ihr solltet Euch angewöhnen, diesen direkt zu ändern und an die eigene Systematik der Benennung anzupassen. **Wichtig: Die Veränderung des Variablennamens, wenn bereits Daten eingegeben sind, führt zum Verlust der Daten dieser Variable.**    
+
+Wir raten davon ab, das Feld "Enable auto naming of variables based upon its Field Label" anzuklicken. Dann würde das System automatisch Variablennamen vergeben, die jedoch nicht besonders aussagekräftig sind.
+
+### Field Label  
+Das Field Label entspricht einer Frage im Fragebogen ("Bitte tragen Sie Ihren Namen ein" oder "Wie ängstlich sind Sie?"). Im Gegensatz zu den Variablennamen gibt es hier keine Beschränkungen. In Fragebögen, die danach von Versuchspersonen bearbeitet werden sollen, ist eine klare und eindeutige Beschriftung der Variablen wichtig. Aber auch wenn die Daten später von Hilfskräften eingetragen oder aus einer Datei hochgeladen werden, ist ein aussagekräftiges und einzigartiges Field Label wichtig. Zum einen, damit in der Datenansicht die Variablen gut erkennbar sind (hier werden nur die Labels angezeigt) und zum anderen erhalten die Variablen im Codebuch durch die Field Labels eine aussagekräftige Beschreibung. Als Beispiel haben wir denselben Fragebogen einmal ohne und einmal mit Field Labels gestaltet sowie zum Fragebogen mit Field Label den entsprechenden Ausschnitt aus dem Codebook. 
+
+[[images/variables3.png]]
+[[images/variables2.png]]
+[[images/variables5.png]]
+
+Die aussagekräftige Benennung der Variablen ist vor allem wichtig für eine spätere Verwendung der Daten. Das Codebook sollte so gestaltet sein, dass sowohl Ihr selbst einige Zeit nach der Erhebung als auch andere Personen, die mit dem Projekt komplett unvertraut sind (z.B.: Data Sharing nach Abschluss des Projekts) effizient mit den Daten arbeiten können. Dafür ist es notwendig, dass man im Codebook nachschlagen und dort zu jeder Variable alle Informationen finden kann (z.B. wenn man nur bestimmte Items auswählen möchte, um daraus eine neue Variable zu berechnen).
+
+#### Tipps zur Gestaltung der Field Label  
+- Eindeutigkeit: Statt fünf Variablen einer Skala jeweils das gleiche Field Label (z.B. "Selbstwirksamkeitserwartungen") zu geben, nennt man diese "Selbstwirksamkeitserwartungen - Frage 1", "Selbstwirksamkeitserwartungen - Frage 2" etc. Noch besser wäre es, das gesamte Item festzuhalten (z.B. "Wie gut können Sie naturwissenschaftliche Sachverhalte vermitteln?"). Wenn dann zusätzlich als Variablenname "SWE1" vergeben wurde, hat man alle notwendigen Informationen. Eine aussagekräftige Benennung von Leistungstestvariablen könnte z.B. sein: "LesetestX - SubtestY - Baum", d.h. zu lesendes Item "Baum" im Subtest Y des Lesetests X.  
+- Maßeinheiten: Es ist sinnvoll, bei Fragen oder Leistungstest-Items, bei denen keine Antwortalternativen vorgesehen sind oder es nicht aus der Frage direkt hervorgeht, die Maßeinheit mit anzugeben. Das ist für zukünftige Auswertungen hilfreich, da man dann nicht erst erschließen muss, in welcher Einheit etwas erfasst wurde (zum Beispiel: "Anteil gesprochenem Deutsch in Prozent" oder "Berufserfahrung in Jahren"). Alternativ kann eine Maßeinheit auch als "Field Note" ergänzt werden:
+
+[[images/variables6.png]]
+
+
+## Required 
+Wird das Feld "Required" angekreuzt, kann ein Fragebogen nur gespeichert werden, wenn die entsprechende Variable ausgefüllt wurde. 
+
+[[images/survey_required1.png]]
+
+Für die Ausfüllenden steht unter der Frage im Fragebogen in Rot "must provide value". In [[Surveys kann dieser Text ausgeblendet|Surveys-gestalten]] und (wenn gewünscht) durch einen deutschen Text ersetzt werden. Grundsätzlich solltet Ihr mit dieser Funktion zurückhaltend umgehen und sie nur einsetzen, wenn eine Auswertung des Fragebogens ohne diese Angabe nicht möglich ist. 
+
+## Piping
+Piping bietet vielfältige Möglichkeiten, um Fragebögen, Surveys oder Survey-Einladungen zu individualisieren, indem Ihr eine Art Platzhalter einfügt, der später mit den entsprechenden Daten gefüllt wird. Das erfolgt automatisch und passt sich Änderungen an. Piping muss nicht extra eingerichtet werden. Es genügt, die entsprechenden Variablen- oder Eventnamen in eckigen Klammern einzufügen. Im folgenden ein Beispiel: 
+
+Fragebogen im Online-Designer:
+
+[[images/piping1.png]]
+
+Fertiger Fragebogen: 
+
+[[images/piping2.png]]
+
+Sobald man einen Namen einträgt, wird dieser in der Frage nach dem Alter automatisch eingefügt. 
+
+Ihr könnt Piping auch an anderer Stelle, z.B. in Survey-Einladungen, verwenden; es geht überall da, wo Ihr individuellen Text einfügen könnt. Auch das Piping von anderen Feldern, z.B. Eventnamen in Längsschnittstudien, ist möglich. 
+
+## Action Tags
+## Calculated Fields => Link zu Extra Seite
+## Multiple Choice 
+Die Werte bei Multiple-Choice Feldern könnt Ihr selbst zuweisen, Ihr könnt aber nur die Werte-Labels eintragen, dann weist REDCap jedem Label automatisch eine Zahl zu. Wir würden die automatische Zuweisung empfehlen, es sei denn Ihr habt bestimmte Vorstellungen von den Werten. Prinzipiell seid Ihr sehr frei bei der Zuweisung der Werte. Die zugeordneten Werte bei Multiple-Choice-Feldern müssen weder einer strikten Reihenfolge entsprechen, noch müssen ganze Zahlen eingetragen
+werden. Folgende Variationen beim Umgang mit Werten ist möglich:
+
+-   Nicht durchgängige Werte (1, 3, 5,....)
+-   Negative Werte (-3, -2, -1, 0, 1, 2, 3)
+-   Dezimalwerte (1, 1,5, 2,15, ...)
+-   Nicht der Reihenfolge entsprechende Werte (1, 3, 2, 4,)
+
+Insbesondere letzteres ist hilfreich, wenn Ihr später noch neue Antwortalternativen hinzufügen wollt. 
+
+## Matrix 
+## Ausprobieren mit Fake Daten
+
+
+
+
