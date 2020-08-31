@@ -59,6 +59,7 @@ Ihr könnt Piping auch an anderer Stelle, z.B. in Survey-Einladungen, verwenden;
 
 ## Action Tags
 Action Tags ermöglichen diverse Funktionen für eine bestimmte Variable. Sie bestehen jeweils aus "@" und einem Befehl und müssen in Großbuchstaben geschrieben sein. 
+
 [[images/actiontag.png]]
 
 Wenn Ihr das rote Feld zu Action Tags anklickt, findet Ihr eine Übersicht aller vorhandenen Action Tags. Durch Updates können auch neue Action Tags dazukommen. Im folgenden ein paar Beispiele für nützliche Action Tags: 
