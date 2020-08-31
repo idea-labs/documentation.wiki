@@ -61,13 +61,13 @@ Ihr könnt Piping auch an anderer Stelle, z.B. in Survey-Einladungen, verwenden;
 Action Tags ermöglichen diverse Funktionen für eine bestimmte Variable. Sie bestehen jeweils aus "@" und einem Befehl und müssen in Großbuchstaben geschrieben sein. 
 [[images/actiontag.png]]
 
-Wenn Ihr das rote Feld zu Action Tags anklickt, findet Ihr eine Auswahl aller vorhandenen Action Tags. Durch Updates können auch neue Action Tags dazukommen. Im folgenden ein paar Beispiele für nützliche Action Tags: 
-- @HIDDEN-SURVEY: Diese Variable wird im Online-Survey nicht angezeigt, sondern nur in der Eingabemaske in REDCap. Dies kann man z.B. nutzen, um nachträgliche Anmerkungen zu Versuchspersonen oder Testsituationen zu ergänzen. 
-- @HIDECHOICE: Damit kann man bei Multipl-Choice-Antworten Antwortmöglichkeiten ausblenden, wenn diese nicht mehr zur Verfügung stehen, man bereits erhobene Daten aber nicht verlieren möchte. 
-- @MAXCHECKED: Begrenzt die Anzahl der Antworten, die ausgewählt werden können (zum Beispiel: Kreuze deine drei Lieblings-Eissorten an, @MAXCHECKED=3). 
-- @MAXCHOISE: Begrenzt, wie oft eine Antwortalternative gewählt werden darf. Diese Funktion ist z.B. nützlich, wenn Ihr REDCap zur Terminvergabe nutzt. Wenn Ihr @MAXCHOISE="1" (1 = Montag, 15 Uhr) eingebt, ist dieser Termin nicht mehr wählbar, sobald er von jemandem ausgewählt wurde. 
-- @PLACEHOLDER: Zeigt einen Text im Textfeld, der auf den erwarteten Wert oder das Format hinweist (z.B. ein bestimmtes Datumsformat, @PLACEHOLDER="TT.MM.JJJJ"). Diese Funktion kann statt der Fieldnote eingesetzt werden, mit der ein Text unter dem Textfeld angezeigt wird. 
-- @RANDOMORDER: Zeigt die Antwortalternativen bei Multiple-Choise-Antworten in zufälliger Anordnung. 
+Wenn Ihr das rote Feld zu Action Tags anklickt, findet Ihr eine Übersicht aller vorhandenen Action Tags. Durch Updates können auch neue Action Tags dazukommen. Im folgenden ein paar Beispiele für nützliche Action Tags: 
+- **@HIDDEN-SURVEY:** Diese Variable wird im Online-Survey nicht angezeigt, sondern nur in der Eingabemaske in REDCap. Dies kann man z.B. nutzen, um nachträgliche Anmerkungen zu Versuchspersonen oder Testsituationen zu ergänzen. 
+- **@HIDECHOICE:** Damit kann man bei Multipl-Choice-Antworten Antwortmöglichkeiten ausblenden, wenn diese nicht mehr zur Verfügung stehen, man bereits erhobene Daten aber nicht verlieren möchte. 
+- **@MAXCHECKED:** Begrenzt die Anzahl der Antworten, die ausgewählt werden können (zum Beispiel: Kreuze deine drei Lieblings-Eissorten an, @MAXCHECKED=3). 
+- **@MAXCHOISE:** Begrenzt, wie oft eine Antwortalternative gewählt werden darf. Diese Funktion ist z.B. nützlich, wenn Ihr REDCap zur Terminvergabe nutzt. Wenn Ihr @MAXCHOISE="1" (1 = Montag, 15 Uhr) eingebt, ist dieser Termin nicht mehr wählbar, sobald er von jemandem ausgewählt wurde. 
+- **@PLACEHOLDER:** Zeigt einen Text im Textfeld, der auf den erwarteten Wert oder das Format hinweist (z.B. ein bestimmtes Datumsformat, @PLACEHOLDER="TT.MM.JJJJ"). Diese Funktion kann statt der Fieldnote eingesetzt werden, mit der ein Text unter dem Textfeld angezeigt wird. 
+- **@RANDOMORDER:** Zeigt die Antwortalternativen bei Multiple-Choise-Antworten in zufälliger Anordnung. 
 
 ## Calculated Fields => Link zu Extra Seite
 ## Multiple Choice 
