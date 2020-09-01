@@ -54,9 +54,9 @@ Im Beispiel wird der VP-Code aus Angaben der Versuchsperson generiert.
     Beispiel: 6323)
 
 ## Wichtige Hinweise zur Nutzung von Calculated Fields: 
-Da bei der Verwendung von Calculed Fields Bugs auftreten können, sollten diese nur für Ansichtszwecke, nicht aber als Basis für statistische Analysen genutzt werden. Generell solltet Ihr darauf achten, in Projekten möglichst wenige ***Calculated Fields mit möglichst einfachen Formeln*** zu verwenden. 
+Da bei der Verwendung von Calculed Fields Bugs auftreten können, sollten diese nur für Ansichtszwecke, nicht aber als Basis für statistische Analysen genutzt werden. Generell solltet Ihr darauf achten, in Projekten möglichst wenige **Calculated Fields mit möglichst einfachen Formeln** zu verwenden. 
 
-Ein zentrales Problem ist, dass Calculated Fields nicht immer neu berechnet werden, wenn sich die zur Berechnung herangezogenen Daten geändert haben. Ein Beispiel: Ihr habt eine Berechnung in Variable X die auf einem Wert in Variable Y basiert. Dann wird das Ergebnis in Variable X ***nicht*** automatisch aktualisiert, sobald sich der Wert in Variable Y ändert. Wenn Ihr dann z.B. Daten exportiert, nachdem der Wert in Variable Y geändert wurde, ist der Wert in Variable X nicht mehr korrekt. Eine andere Fehlerquelle ist, dass Ihr Daten nicht im Formular eingegeben, sondern importiert habt. Auch dann werden Calculated Fields nicht immer automatisch berechnet. 
+Ein zentrales Problem ist, dass Calculated Fields nicht immer neu berechnet werden, wenn sich die zur Berechnung herangezogenen Daten geändert haben. Ein Beispiel: Ihr habt eine Berechnung in Variable X die auf einem Wert in Variable Y basiert. Dann wird das Ergebnis in Variable X **nicht** automatisch aktualisiert, sobald sich der Wert in Variable Y ändert. Wenn Ihr dann z.B. Daten exportiert, nachdem der Wert in Variable Y geändert wurde, ist der Wert in Variable X nicht mehr korrekt. Eine andere Fehlerquelle ist, dass Ihr Daten nicht im Formular eingegeben, sondern importiert habt. Auch dann werden Calculated Fields nicht immer automatisch berechnet. 
 
 Es gibt allerdings die Möglichkeit, mithilfe der Data-Quality-Rules die Werte in Calculated Fields zu überprüfen und gegebenenfalls zu korrigieren. Dafür geht ihr im linken Menü unter Applications auf "Data Quality" und führt dann die Data Quality Rule H "Incorrect values for calculated fields" aus. 
 
@@ -66,6 +66,6 @@ Es gibt allerdings die Möglichkeit, mithilfe der Data-Quality-Rules die Werte i
 
 [[images/calculatedfields8.png]]
 
-Hier könnt Ihr ohne weiteres "Fix cals now" anklicken, da es ja darum ging, Fehler in den Calculations zu entdecken, die aufgrund nachträglich eingegebener oder geänderter Werte entstanden sind. 
+Hier könnt Ihr ohne weiteres "Fix calcs now" anklicken, da es ja darum ging, Fehler in den Calculations zu entdecken, die aufgrund nachträglich eingegebener oder geänderter Werte entstanden sind. 
 
 Da während der Dateneingabe und bei der Ausführung der Data-Quality-Rules unterschiedliche Javascript-Algorithmen verwendet werden, kann es hier zu leichten Abweichungen kommen. Das ist für einfache Berechnungen vermutlich irrelevant. Alle Berechnungen die als Basis für statistische Analysen dienen, sollten jedoch sicherheitshalber in den entsprechenden Statistikprogrammen ausgeführt werden. 
