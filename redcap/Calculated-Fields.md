@@ -1,4 +1,4 @@
-## In Bearbeitung ##
+Mit Calculated Fields könnt Ihr eine Vielzahl von Berechnungen durchführen, die automatisch ausgeführt werden, sobald Daten eingegeben werden. Dafür wählt Ihr beim Anlegen der Variable als Field Type "Calculated Field" aus. Unter "Calculation Equation" könnt Ihr die Gleichung zur Berechnung eintragen. Unter **"How do I format the equation?"** findet Ihr Hilfestellung und eine Übersicht über Funktionen, die zur Erstellung der Gleichungen eingesetzt werden können. Im folgenden findet Ihr einige Beispiele zur Nutzung von Calculated Fields. Beachtet auch die Hinweise am Ende. 
 
 ## Rohwerte addieren
 
