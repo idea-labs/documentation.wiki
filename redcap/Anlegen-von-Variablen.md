@@ -70,7 +70,9 @@ Wenn Ihr das rote Feld zu Action Tags anklickt, findet Ihr eine Übersicht aller
 - **@PLACEHOLDER:** Zeigt einen Text im Textfeld, der auf den erwarteten Wert oder das Format hinweist (z.B. ein bestimmtes Datumsformat, @PLACEHOLDER="TT.MM.JJJJ"). Diese Funktion kann statt der Fieldnote eingesetzt werden, mit der ein Text unter dem Textfeld angezeigt wird. 
 - **@RANDOMORDER:** Zeigt die Antwortalternativen bei Multiple-Choise-Antworten in zufälliger Anordnung. 
 
-## Calculated Fields => Link zu Extra Seite
+## Calculated Fields 
+Es gibt eine Reihe von Möglichkeiten, in REDCap Variablen anzulegen, die automatisch Berechnungen durchführen, sie heißen Calculated Fields. Beispiele und Hinweise zur Gestaltung findet Ihr [hier|Calculated-Fields]. 
+
 ## Multiple Choice 
 Die Werte bei Multiple-Choice Feldern könnt Ihr selbst zuweisen, Ihr könnt aber nur die Werte-Labels eintragen, dann weist REDCap jedem Label automatisch eine Zahl zu. Wir würden die automatische Zuweisung empfehlen, es sei denn Ihr habt bestimmte Vorstellungen von den Werten. Prinzipiell seid Ihr sehr frei bei der Zuweisung der Werte. Die zugeordneten Werte bei Multiple-Choice-Feldern müssen weder einer strikten Reihenfolge entsprechen, noch müssen ganze Zahlen eingetragen
 werden. Folgende Variationen beim Umgang mit Werten ist möglich:
