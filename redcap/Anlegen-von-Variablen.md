@@ -71,7 +71,7 @@ Wenn Ihr das rote Feld zu Action Tags anklickt, findet Ihr eine Übersicht aller
 - **@RANDOMORDER:** Zeigt die Antwortalternativen bei Multiple-Choise-Antworten in zufälliger Anordnung. 
 
 ## Calculated Fields 
-Es gibt eine Reihe von Möglichkeiten, in REDCap Variablen anzulegen, die automatisch Berechnungen durchführen, sie heißen Calculated Fields. Beispiele und Hinweise zur Gestaltung findet Ihr [hier|Calculated-Fields]. 
+Es gibt eine Reihe von Möglichkeiten, in REDCap Variablen anzulegen, die automatisch Berechnungen durchführen, sie heißen Calculated Fields. Beispiele und Hinweise zur Gestaltung findet Ihr [[hier|Calculated-Fields]]. 
 
 ## Multiple Choice 
 Die Werte bei Multiple-Choice Feldern könnt Ihr selbst zuweisen, Ihr könnt aber nur die Werte-Labels eintragen, dann weist REDCap jedem Label automatisch eine Zahl zu. Wir würden die automatische Zuweisung empfehlen, es sei denn Ihr habt bestimmte Vorstellungen von den Werten. Prinzipiell seid Ihr sehr frei bei der Zuweisung der Werte. Die zugeordneten Werte bei Multiple-Choice-Feldern müssen weder einer strikten Reihenfolge entsprechen, noch müssen ganze Zahlen eingetragen
