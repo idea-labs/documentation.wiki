@@ -53,7 +53,7 @@ Im Beispiel wird der VP-Code aus Angaben der Versuchsperson generiert.
 -   Vierte bis siebte Zahl: Alter der Versuchsperson in Tagen (zum
     Beispiel: 6323)
 
-## Wichtige Hinweise zur Nutzung von Calculated Fields: 
+## Wichtige Hinweise zur Nutzung von Calculated Fields 
 Da bei der Verwendung von Calculed Fields Bugs auftreten können, sollten diese nur für Ansichtszwecke, nicht aber als Basis für statistische Analysen genutzt werden. Generell solltet Ihr darauf achten, in Projekten möglichst **wenige Calculated Fields mit möglichst einfachen Formeln** zu verwenden. 
 
 Ein zentrales Problem ist, dass Calculated Fields nicht immer neu berechnet werden, wenn sich die zur Berechnung herangezogenen Daten geändert haben. Ein Beispiel: Ihr habt eine Berechnung in Variable X die auf einem Wert in Variable Y basiert. Dann wird das Ergebnis in Variable X **nicht** automatisch aktualisiert, sobald sich der Wert in Variable Y ändert. Wenn Ihr dann z.B. Daten exportiert, nachdem der Wert in Variable Y geändert wurde, ist der Wert in Variable X nicht mehr korrekt. Eine andere Fehlerquelle ist, dass Ihr Daten nicht im Formular eingegeben, sondern importiert habt. Auch dann werden Calculated Fields nicht immer automatisch berechnet. 
