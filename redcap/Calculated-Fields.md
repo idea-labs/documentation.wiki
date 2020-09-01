@@ -9,7 +9,7 @@ Rechnungen miteinbeziehen. Ein einfaches Beispiel:
 [[images/calculatedfields1.png]]
 
 In diesem Beispiel werden die Werte der Multiple-Choice-Aufgaben
-addiert. Dabei entsprechen die Lables "1-4" den Rohwerten "1-4". Die
+addiert. Dabei entsprechen die Labels "1-4" den Rohwerten "1-4". Die
 Gleichung des Calculated Fields sieht folgendermaßen aus:
 
 
@@ -25,15 +25,15 @@ fehlerhafte Items am Ende addiert werden müssen.
 
 [[images/calculatedfields3.png]]
 
-Im Beispiel werden nicht die gegegeben Rohwerte addiert, sondern die
+Im Beispiel werden nicht die gegebenen Rohwerte addiert, sondern die
 Anzahl der Markierungen. Jeder markierte Wert wird dabei mit “1”
-gezählt, alle unmarkierten Wert emit “0”. Das Calculated Field für diese
-Berechnung sieht folgerndermaßen aus:
+gezählt, alle unmarkierten Werte mit “0”. Das Calculated Field für diese
+Berechnung sieht folgendermaßen aus:
 
 
 [[images/calculatedfields4.png]]
 
-## Versuchpersonen-Codes mit Calculated Fields erstellen
+## Versuchspersonen-Codes mit Calculated Fields erstellen
 
 Richtig angewendet ist es möglich, über Multiple-Choice-Felder und
 Calculated Fields Versuchspersonen-Codes zu generieren.
@@ -47,12 +47,25 @@ Im Beispiel wird der VP-Code aus Angaben der Versuchsperson generiert.
 
 -   Zweite Zahl: Klasse (zum Beispiel: 1=1a, 2=1b, 3=1c,…)
 
--   Dritte Zahl: Schule (zum Beipiel: 1=Albert-Einstein-Schule,
+-   Dritte Zahl: Schule (zum Beispiel: 1=Albert-Einstein-Schule,
     2=Erich-Kästner-Schuler,…)
 
 -   Vierte bis siebte Zahl: Alter der Versuchsperson in Tagen (zum
     Beispiel: 6323)
 
-Achtung: Calculated Fields
-Calculated fields in REDCap are buggy and should in general only be used for display purposes. Complex formulas in calculated fields cannot be relied upon to correctly calculate values. The reason for this is that calculated fields are not always updated when the data changes. For example, if you have a calculated field on a form X that depends on a value in form Y, the result of the calculation in form X will not be automatically updated if the value of the field in form Y changes. So if you were to export data after changing values in form Y, the calculated field value in form X may not be valid any longer.
-REDCap has a data quality tool for re-calculating all calculated fields, but this also is not perfect. Normally, the formulas in calculated fields are computed using Javascript as data entry in your browser occurs. Unfortunately, the data quality tool does not use the same algorithm, and there are subtle differences in how the values are calculated. This is another reason why it's a bad idea to rely on REDCap's calculated fields for scientific analysis. If you must use them, make sure you are verifying them.
+## Wichtige Hinweise zur Nutzung von Calculated Fields: 
+Da bei der Verwendung von Calculed Fields Bugs auftreten können, sollten diese nur für Ansichtszwecke, nicht aber als Basis für statistische Analysen genutzt werden. Generell solltet Ihr darauf achten, in Projekten möglichst wenige ***Calculated Fields mit möglichst einfachen Formeln*** zu verwenden. 
+
+Ein zentrales Problem ist, dass Calculated Fields nicht immer neu berechnet werden, wenn sich die zur Berechnung herangezogenen Daten geändert haben. Ein Beispiel: Ihr habt eine Berechnung in Variable X die auf einem Wert in Variable Y basiert. Dann wird das Ergebnis in Variable X ***nicht*** automatisch aktualisiert, sobald sich der Wert in Variable Y ändert. Wenn Ihr dann z.B. Daten exportiert, nachdem der Wert in Variable Y geändert wurde, ist der Wert in Variable X nicht mehr korrekt. Eine andere Fehlerquelle ist, dass Ihr Daten nicht im Formular eingegeben, sondern importiert habt. Auch dann werden Calculated Fields nicht immer automatisch berechnet. 
+
+Es gibt allerdings die Möglichkeit, mithilfe der Data-Quality-Rules die Werte in Calculated Fields zu überprüfen und gegebenenfalls zu korrigieren. Dafür geht ihr im linken Menü unter Applications auf "Data Quality" und führt dann die Data Quality Rule H "Incorrect values for calculated fields" aus. 
+
+[[images/calculatedfields6.png]]
+
+[[images/calculatedfields7.png]]
+
+[[images/calculatedfields8.png]]
+
+Hier könnt Ihr ohne weiteres "Fix cals now" anklicken, da es ja darum ging, Fehler in den Calculations zu entdecken, die aufgrund nachträglich eingegebener oder geänderter Werte entstanden sind. 
+
+Da während der Dateneingabe und bei der Ausführung der Data-Quality-Rules unterschiedliche Javascript-Algorithmen verwendet werden, kann es hier zu leichten Abweichungen kommen. Das ist für einfache Berechnungen vermutlich irrelevant. Alle Berechnungen die als Basis für statistische Analysen dienen, sollten jedoch sicherheitshalber in den entsprechenden Statistikprogrammen ausgeführt werden. 
