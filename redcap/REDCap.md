@@ -15,6 +15,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - Online Designer und Data Dictionary   
 - [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
 - [[User Rights und Rollen|User-Rights-und-Rollen]]   
+- [[Calculated Fields|Calculated-Fields]]   
 - Fragebögen und Items entwerfen  
 - Eine Längsschnittstudie einrichten  
 - Teilnehmer per Mail zu einer Befragung einladen  
