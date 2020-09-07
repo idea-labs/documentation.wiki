@@ -5,8 +5,9 @@ Hinweise zu **Dokumenten in Nextcloud**: Ihr könnt die Dokumente gern herunterl
 
 
 **Allgemeines:**  
-* [[Betreuungsbereich|Betreuungsbereich]]   
-*  [[Laborleihschlüssel|Laborleihschlüssel]]   
+*  [[Hinweise zum Raumbuchungssystem Booked|Booked]]
+*  [[Betreuungsbereich]]   
+*  [[Laborleihschlüssel]]   
 *  [[Empfang von Versuchspersonen|Empfang-von-Versuchspersonen]]  
 *  [Corona-Schutzmaßnahmen](https://cloud.dipf.de/s/Qm8b5foeAboxQxE) bei Labortestungen (Nextcloud). Diese Schutzmaßnahmen sind unbedingt einzuhalten. 
 
