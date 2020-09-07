@@ -1,4 +1,4 @@
-[[Lab-Documentation]]
+[[Labore vor Ort|Labore-vor-Ort]]
 
 * [[Betreuungsbereich]]   
 * [[Laborleihschlüssel]]  
