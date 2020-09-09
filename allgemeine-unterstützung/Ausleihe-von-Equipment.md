@@ -1,32 +1,31 @@
-Wir verleihen Equipment zur Durchführung von Studien in und Außerhalb der Laborräume. Im Folgenden findet Ihr eine Auswahl des Materials, das wir zur Verfügung stellen. Falls Ihr für Eure Studie Sachen benötigt, die hier nicht aufgelistet sind, sprecht uns an.
+Wir verleihen Equipment zur Durchführung von Studien in und außerhalb der Laborräume. Im Folgenden findet Ihr eine Auswahl des Materials, das wir zur Verfügung stellen. Falls Ihr für Eure Studie Sachen benötigt, die hier nicht aufgelistet sind, sprecht uns an.
 
 
-**Aufnehmen**  
+### Aufnehmen
 - Videokameras  
 - Digital Voice Recorder  
 - Polaroid-Kameras  
-- Stative (inklusive Tragetaschen)    
+- Stative  
 - Mikrofone  
 
-**Computerzubehör**  
-- Lautsprecherboxen in verschiedenen Größen  
+### Computerzubehör
 - Kopfhörer  
+- Lautsprecher  
 - Tastaturen  
 - Mäuse / Mauspads  
 - Bildschirme  
-- Netzteile  
 - Touchscreens  
 
-**Computer**  
-- Laptops (auch in Klassensatzstärke verfügbar)  
-- Tablets  
+### Computer
+- Windows Laptops (auch in Klassensatzstärke verfügbar)  
+- Android Tablets  
 
-**Transport**  
+### Transport
 - Rucksäcke  
-- Ziehkoffer (groß)  
+- Rollkoffer
 
-**Sonstiges**  
+### Sonstiges
 - Stoppuhren  
 - Timer  
-- Steckdosenleisten  
+- Steckdosenleisten (auch mit langem Kabel)  
 - kleine Auswahl an Belohnungen (Spiele, Stifte etc.)  
