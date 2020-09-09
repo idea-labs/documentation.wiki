@@ -1,5 +1,5 @@
 [[Home]] &#124;
-[[Lab-Documentation]] &#124;
+[[Allgemeine-Unterstützung]] &#124;
 [[Testothek]] &#124;
 [[REDCap]] &#124;
 [[Booked]] &#124;
