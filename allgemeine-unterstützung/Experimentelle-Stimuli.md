@@ -26,6 +26,7 @@
 
 #### Erwachsene (deutsch)
 [dlexDB](http://www.dlexdb.de/)
+
 [Wortschatz Projekt der Uni Leipzig](https://wortschatz.uni-leipzig.de/de)
 
 #### Erwachsene (verschiedene Sprachen)
