@@ -15,7 +15,7 @@ Für Erhebungen oder Rekrutierungen an Schulen haben wir ein [Kooperationsprogra
 ### Übersicht Schulen  
 Auf der IDeA-Website gibt es eine [Übersicht aller Grundschulen](https://www.idea-frankfurt.eu/intranet/leitfaeden/rekrutierung-von-teilnehmern-innen) im Rhein-Main-Gebiet. 
 
-### Unterstützung beim Erstellen oder der Suche nach experimentellen Stimuli
+## Unterstützung beim Erstellen oder der Suche nach experimentellen Stimuli
 
 In Experimenten zur Erforschung von Sprachverarbeitung oder des Lesens wird häufig mit Stimuli gearbeitet, deren Eigenschaften auf mehreren Ebenen quantifizierbar sein müssen. Zum Beispiel kann es notwendig sein, für Aufgaben, bei denen Bilder von Gegenständen benannt werden sollen, auf standardisierte Items zurückzugreifen. Somit läßt sich auf Item-Ebene dafür kontrollieren, welche Gegenstände besonders leicht und schnell benannt werden können. In der [[Linksammlung auf dieser Seite|Experimentelle-Stimuli]] werden nach und nach Links zu bestehenden Stimulus-Datenbanken eingestellt. 
 
