@@ -25,6 +25,8 @@ Wenn Ihr ein Angebot der IDeA-Labore nutzen wollt (egal ob Ihr REDCap oder die L
 | Informationen über die technische, methodische und organisatorische Unterstützung von Forschungsprojekten durch die IDeA-Labore | Informationen über die Testsammlung der IDeA-Labore | Informationen über die Nutzung des Datenmanagement-systems REDCap | Informationen über das Raumbuchungs-system Booked |  
 
 **Tipp:** Das Wiki kann auch über das Suchfeld ganz oben durchsucht werden. Man muss bei den Suchergebnissen dann nur links die Kategorie *Wikis* anklicken.
+=======
+>>>>>>> f3a4421d9e9d2f0d73d2562841bc47ff05d50383
 
 ## Das Laborteam
 

@@ -1,6 +1,9 @@
 
 ### Tests
 
+Schaupp, H., Lenart, F. & Holzer, N. (2020). Eggenberger Rechentest 4+.
+Diagnostikum für Dyskalkulie für das Ende der 4. Schulstufe bis Ende der 6. Schulstufe. Göttingen, Germany: Hogrefe.
+
 Krajewski, K., Dix, S. & Schneider, W. (2020). Deutscher Mathematiktest für zweite Klasse. 2. aktualisierte und neu normierte Auflage. Göttingen, Germany: Hogrefe. 
 
 Lohaus, A., Eschenbeck, H., Kohlmann, C.-H., Klein-Heßling, J. (2018). Fragebogen zur Erhebung von Stress und Stressbewältigung im Kindes- und Jugendalter - Revision. Göttingen, Germany: Hogrefe.
@@ -17,12 +20,10 @@ Wechsler, D. & Kaplan, E. (2015). Wechsler Intelligence Scale for Children - Fif
 
 Wechsler, D. (2009). Wechsler Individual Achievement Test (3rd ed.). Bloomington, MN: Pearson.
 
-Paul,T., Thiel, A. (2005). Eating  Disorder Inventory-2. Göttingen, Hogrefe.
-
 
 ### Manuale
 
 Breaux, K. (2018). WIAT-III Dyslexia Index Scores Manual. Bloomington, MN: Pearson
 
 
-*(Stand: August, 2020)*
+*(Stand: September, 2020)*

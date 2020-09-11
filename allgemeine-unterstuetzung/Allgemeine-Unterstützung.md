@@ -1,0 +1,23 @@
+## Ausleihe von Equipment  
+Ihr könnt bei uns [[Equipment für Testungen|Ausleihe-von-Equipment]] ausleihen (z.B. Lautsprecher, Stoppuhren, Computerzubehör oder Koffer). Auch Laptops oder Tablets können wir, soweit vorhanden, verleihen. Sprecht dafür [Filip Marinkovic](http://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic) an. 
+
+## EEG, MRT & Eyetracking
+Ein EEG-System sowie Eyetracker können wir zur Nutzung vor Ort zur Verfügung stellen. Die MRT-Scanner befinden sich am [BIC](https://www.uni-frankfurt.de/50884672/Brain_Imaging_Center) der Goethe-Universität. Vor Ort am DIPF findet Ihr einen nachgebauten Scanner, mit dem Ihr vor der eigentlich Testung mit den Kindern unter realistischen Bedingungen üben könnt.   
+Da für diese Verfahren unsere Ressourcen begrenzt sind und zum Teil auch ein erheblicher Vorbereitungsaufwand erforderlich ist, sprecht [Sebastian Korinth](http://www.idea-frankfurt.eu/de/mitarbeiter/korinth) an, sobald Ihr mit der Planung einer Studie beginnt. 
+
+## Rekrutierung von Teilnehmer*innen  
+### Teilnahmedatenbank  
+In unserer [Teilnahmedatenbank](https://www.idea-frankfurt.eu/de/mitmachen-service/studienteilnahme) sammeln wir Daten von Eltern, die mit ihren Kindern an Studien teilnehmen möchten - online oder vor Ort. Neben den Kontaktdaten der Eltern haben wir lediglich Alter und Geschlecht der Kinder erfasst. Wenn Ihr Kinder für eine Studie aus der Datenbank rekrutieren wollt, meldet Euch bei [Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde).  
+
+### Kooperationsschulen 
+Für Erhebungen oder Rekrutierungen an Schulen haben wir ein [Kooperationsprogramm](https://www.idea-frankfurt.eu/de/mitmachen-service/IDeA-Kooperationsschulen) mit Schulen. Wir sind ständig dabei, neue Kooperationsschulen zu finden. Bitte die Kooperationsschulen nicht direkt ansprechen, sondern den Kontakt über [Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde) herstellen. 
+
+### Übersicht Schulen  
+Auf der IDeA-Website gibt es eine [Übersicht aller Grundschulen](https://www.idea-frankfurt.eu/intranet/leitfaeden/rekrutierung-von-teilnehmern-innen) im Rhein-Main-Gebiet. 
+
+## Unterstützung beim Erstellen oder der Suche nach experimentellen Stimuli
+
+In Experimenten zur Erforschung von Sprachverarbeitung oder des Lesens wird häufig mit Stimuli gearbeitet, deren Eigenschaften auf mehreren Ebenen quantifizierbar sein müssen. Zum Beispiel kann es notwendig sein, für Aufgaben, bei denen Bilder von Gegenständen benannt werden sollen, auf standardisierte Items zurückzugreifen. Somit läßt sich auf Item-Ebene dafür kontrollieren, welche Gegenstände besonders leicht und schnell benannt werden können. In der [[Linksammlung auf dieser Seite|Experimentelle-Stimuli]] werden nach und nach Links zu bestehenden Stimulus-Datenbanken eingestellt. 
+
+
+
