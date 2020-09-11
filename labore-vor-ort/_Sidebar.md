@@ -1,4 +1,4 @@
-[[Labore vor Ort|Labore-vor-Ort]]
+[[Home]] > [[Labore vor Ort|Labore-vor-Ort]]
 
 * [[Betreuungsbereich]]   
 * [[Laborleihschlüssel]]  
