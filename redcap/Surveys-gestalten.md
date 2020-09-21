@@ -132,8 +132,10 @@ Zum Schluss noch ein Hinweis zur Verwendung dieser Funktion: Ihr solltet dieses 
 ### Gestaltung von Antwortoptionen bei Multiple-Choice-Fragen
 Momentan gibt es keine Möglichkeit, die Antwortalternativen bei Multiple-Choice-Fragen zu formatieren. Es ist lediglich möglich, zwischen Antworten   Absätze (&lt;BR&gt;) einzubauen. So könnt Ihr bestimmte Gruppen von Alternativen räumlich gruppieren. Bei "Custom Alignment" muss dafür „horizontal“ ausgewählt werden.  
 
+Antwortalternativen im Variableneditor:  
 [[images/survey1.png]]  
-Antwortalternativen im Variableneditor  
-[[images/survey1.png]]  
-Antwortalternativen im Survey  
+
+Antwortalternativen im Survey:    
+[[images/survey2.png]]  
+
 
