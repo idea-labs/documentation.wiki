@@ -8,13 +8,13 @@ Daten zu exportieren findet Ihr auf der linken Seite unter dem Menüpunkt
 Stats“.
 
 
-[[images/Dataexp_start.png]]
+[[images/exportimport1.png]]
 
 Im neuen Fenster werden Euch zwei Optionen zur Verfügung gestellt. Ihr
 könnt entweder alle Daten oder ausgewählte Instrumente exportieren.
 
 
-[[images/Dataexp_datachoice.png]]
+[[images/exportimport2.png]]
 
 Nachdem Ihr die zu exportierenden Daten gewählt habt, klickt unter dem
 entsprechenden Reportnamen auf „Export Data“. Im neuen Fenster kann
@@ -22,14 +22,14 @@ das Dateiformat gewählt werden und es können weitere Spezifikationen zum
 Export eingestellt werden.
 
 
-[[images/Dataexp_formatchoice.png]]
+[[images/exportimport3.png]]
 
 **Hinweis:** "Raw data“ bedeutet, dass REDCap die Rohwerte exportiert; bei „Labels“
 werden die Bezeichnungen exportiert, denen die Werte zugeordnent sind. Ein
 Beispiel:
 
 
-[[images/Dataexp_difLabelRaw.png]]
+[[images/exportimport4.png]]
 
 Beim Export der Rohdaten wird in der CSV-Datei unter der entsprechenden
 Variable 0 oder 1 gespeichert. Exportiert Ihr Labels, wird „ja“ oder
@@ -44,7 +44,7 @@ gelangt Ihr über „Data Import Tool => Applications“
 auf der rechten Seite.
 
 
-[[images/Dataimp_start.png]]
+[[images/exportimport5.png]]
 
 **Schritt 1:** Vorbereitung im Developement-Modus
 
@@ -69,7 +69,7 @@ direkt ausgefüllt werden und ohne zusätzliche Arbeitsschritte wieder in
 REDCap importiert werden.
 
 
-[[images/Dataimp_downloadtemplate.png]]
+[[images/exportimport6.png]]
 
 **Schritt 3:** Anpassung der CSV-Tabelle, die Ihr importieren möchtet
 
@@ -84,7 +84,7 @@ Ladet die CSV-Tabelle hoch. Benutzt dafür das Interface und beseitigt
 mögliche Fehler.
 
 
-[[images/Dataimp_upload.png]]
+[[images/exportimport7.png]]
 
 Alle Variablen, die in Eurer Excel-Tabelle eingetragen sind, müssen auch
 in Eurem REDCap-Projekt sein. Befinden sich Variablen in Eurer Datei,
