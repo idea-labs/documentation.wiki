@@ -1,31 +1,26 @@
 
 ### Daten exportieren
 REDCap bietet die Möglichkeit, die erhobenen Daten zu exportieren, um
-mit ihnen in Excel oder SPSS weiter zu arbeiten. Ebenso könnt Ihr die
-Anwendung verwenden, um Sicherungskopien zu erstellen. Das Interface, um
+mit ihnen in Excel oder SPSS weiter zu arbeiten. Das Interface, um
 Daten zu exportieren findet Ihr auf der linken Seite unter dem Menüpunkt
-„Applications => Data Exports, Reports, and
-Stats“.
-
+„Application“.
 
 [[images/exportimport1.png]]
 
 Im neuen Fenster werden Euch zwei Optionen zur Verfügung gestellt. Ihr
-könnt entweder alle Daten oder ausgewählte Instrumente exportieren.
-
+könnt entweder alle Daten oder ausgewählte Instrumente exportieren. Wenn Ihr schon Reports (Link) erstellt habt, könnt Ihr diese auf die gleiche Weise exportieren. 
 
 [[images/exportimport2.png]]
 
 Nachdem Ihr die zu exportierenden Daten gewählt habt, klickt unter dem
 entsprechenden Reportnamen auf „Export Data“. Im neuen Fenster kann
 das Dateiformat gewählt werden und es können weitere Spezifikationen zum
-Export eingestellt werden.
-
+Export eingestellt werden. **Wichtig:** Bei "Set CSV delimiter character" unbedingt "Semicolon" einstellen, nur dann werden die Daten in einem gut lesbaren Format exportiert. Pro Account muss das nur einmal gemacht werden, danach wird es als bevorzugte Option gespeichert. 
 
 [[images/exportimport3.png]]
 
 **Hinweis:** "Raw data“ bedeutet, dass REDCap die Rohwerte exportiert; bei „Labels“
-werden die Bezeichnungen exportiert, denen die Werte zugeordnent sind. Ein
+werden die Bezeichnungen exportiert, denen die Werte zugeordnet sind. Ein
 Beispiel:
 
 
@@ -33,8 +28,7 @@ Beispiel:
 
 Beim Export der Rohdaten wird in der CSV-Datei unter der entsprechenden
 Variable 0 oder 1 gespeichert. Exportiert Ihr Labels, wird „ja“ oder
-„nein“ exportiert. In der Regel empfiehlt sich der Export von
-Rohdaten.
+„nein“ exportiert. Der Export von Rohdaten ist sinnvoll, wenn Ihr mit den Daten in einem Statistikprogramm weiterarbeiten wollt. Zwingend notwendig ist der Export von Rohdaten, wenn Ihr die Daten nach Ergänzungen / Änderungen wieder importieren wollt. Gerade in Projekten zu organisatorischen Zwecken kann aber auch der Export von Labels sinnvoll sein. 
 
 ### Daten importieren  
 Mit REDCap könnt Ihr Daten aus einer Excel-Tabelle hochladen, welche
@@ -48,8 +42,7 @@ auf der rechten Seite.
 
 **Schritt 1:** Vorbereitung im Developement-Modus
 
-Daten werden in der Regel erst importiert, nachdem das Projekt in den
-Produktionsmodus gegangen ist. Beim Anlegen der Instrumente empfehlen
+Achtet bereits beim Anlegen von Instrumenten und Variablen auf eine Import-freundliche Benennung. Beim Anlegen der Instrumente empfehlen
 wir euch:
 
 -   Legt für jeden externen Test ein eigenes Instrument an.
