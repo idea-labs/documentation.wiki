@@ -94,14 +94,15 @@ werden. Folgende Variationen beim Umgang mit Werten ist möglich:
 Insbesondere letzteres ist hilfreich, wenn Ihr später noch neue Antwortalternativen hinzufügen wollt. 
 
 ## Matrix 
-Wenn Ihr viele Fragen habt, die inhaltlich zusammengehören und das gleiche Antwortformat haben, könnt ihr eine Matrix erstellen. Dazu klickt Ihr statt "Add Field" "Add Matrix of Fields" an. Ihr habt dann die Möglichkeit für alle Variablen einen gemeinsamen Einleitungstext zu erstellen. Ansonsten erfolgt die Erstellung des Fragebogens wie bei einzelnen Variablen. Eine Matrix ist allerdings nur für Multiple Choice Fragen möglich. Wollt Ihr z.B. Fragen mit freien Antworten in dieser Form abbilden, müsst Ihr auf Field Embedding zurückgreifen. Noch ein Hinweis: Achtet darauf, dass die Option "Allow only 1 choice to be selected per column" nur angeklickt ist, wenn Ihr das auch wirklich wollt (z.B. bei einem Ranking). In den meisten Fällen ist es nicht notwendig.  
+Wenn Ihr viele Fragen habt, die inhaltlich zusammengehören und das gleiche Antwortformat haben, könnt ihr eine Matrix erstellen. Dazu klickt Ihr statt "Add Field" "Add Matrix of Fields" an. Ihr habt dann die Möglichkeit für alle Variablen einen gemeinsamen Einleitungstext zu erstellen. Ansonsten erfolgt die Erstellung des Fragebogens wie bei einzelnen Variablen. Für die gesamte Matrix muss ein Name vergeben werden. Beim Export und in Reports werden die Variablen ganz normal als einzelne Variablen angezeigt. 
 
-Für die gesamte Matrix muss ein Name vergeben werden. Beim Export und in Reports werden die Variablen ganz normal als einzelne Variablen angezeigt. 
-Beispiel für die Erstellung einer Matrix:  
+Eine Matrix ist nur für Multiple Choice Fragen möglich. Wollt Ihr z.B. Fragen mit freien Antworten in dieser Form abbilden, müsst Ihr auf Field Embedding zurückgreifen. Noch ein Hinweis: Achtet darauf, dass die Option "Allow only 1 choice to be selected per column" nur angeklickt ist, wenn Ihr das auch wirklich wollt (z.B. bei einem Ranking). In den meisten Fällen ist es nicht notwendig.    
+ 
+Beispiel für die Erstellung einer Matrix:    
 
 [[images/variables11.png]]
 
-So sieht die Matrix im Fragebogen aus: 
+So sieht die Matrix im Fragebogen aus:   
 
 [[images/variables12.png]]
 
