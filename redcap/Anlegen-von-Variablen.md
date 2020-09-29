@@ -62,7 +62,7 @@ Fertiger Fragebogen:
 
 [[images/piping2.png]]
 
-Sobald man einen Namen einträgt, wird dieser in der Frage nach dem Alter automatisch eingefügt. 
+Sobald man einen Namen einträgt, wird dieser in der Frage nach dem Alter automatisch eingefügt ("Wie alt ist Susi?"). 
 
 Ihr könnt Piping auch an anderer Stelle, z.B. in Survey-Einladungen, verwenden; es geht überall da, wo Ihr individuellen Text einfügen könnt. Auch das Piping von anderen Feldern, z.B. Eventnamen in Längsschnittstudien, ist möglich. 
 
