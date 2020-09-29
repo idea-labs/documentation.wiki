@@ -47,7 +47,7 @@ Die aussagekräftige Benennung der Variablen ist vor allem wichtig für eine sp�
 ## Required 
 Wird das Feld "Required" angekreuzt, kann ein Fragebogen nur gespeichert werden, wenn die entsprechende Variable ausgefüllt wurde. 
 
-[[images/survey_required1.png]]
+[[images/variables7.png]]
 
 Für die Ausfüllenden steht unter der Frage im Fragebogen in Rot "must provide value". In [[Surveys kann dieser Text ausgeblendet|Surveys-gestalten]] und (wenn gewünscht) durch einen deutschen Text ersetzt werden. Grundsätzlich solltet Ihr mit dieser Funktion "Required" zurückhaltend umgehen und sie nur einsetzen, wenn eine Auswertung des Fragebogens ohne diese Angabe nicht möglich ist. 
 
@@ -56,11 +56,11 @@ Piping bietet vielfältige Möglichkeiten, um Fragebögen, Surveys oder Survey-E
 
 Fragebogen im Online-Designer:
 
-[[images/piping1.png]]
+[[images/variables8.png]]
 
 Fertiger Fragebogen: 
 
-[[images/piping2.png]]
+[[images/variables9.png]]
 
 Sobald man einen Namen einträgt, wird dieser in der Frage nach dem Alter automatisch eingefügt ("Wie alt ist Susi?"). 
 
@@ -69,7 +69,7 @@ Ihr könnt Piping auch an anderer Stelle, z.B. in Survey-Einladungen, verwenden;
 ## Action Tags
 Action Tags ermöglichen diverse Funktionen für eine bestimmte Variable. Sie bestehen jeweils aus "@" und einem Befehl und müssen in Großbuchstaben geschrieben sein. 
 
-[[images/actiontag.png]]
+[[images/variables10.png]]
 
 Wenn Ihr das rote Feld zu Action Tags anklickt, findet Ihr eine Übersicht aller vorhandenen Action Tags. Durch Updates können auch neue Action Tags dazukommen. Im folgenden ein paar Beispiele für nützliche Action Tags: 
 - **@HIDDEN-SURVEY:** Diese Variable wird im Online-Survey nicht angezeigt, sondern nur in der Eingabemaske in REDCap. Dies kann man z.B. nutzen, um nachträgliche Anmerkungen zu Versuchspersonen oder Testsituationen zu ergänzen. 
@@ -94,8 +94,15 @@ werden. Folgende Variationen beim Umgang mit Werten ist möglich:
 Insbesondere letzteres ist hilfreich, wenn Ihr später noch neue Antwortalternativen hinzufügen wollt. 
 
 ## Matrix 
+Wenn Ihr viele Fragen habt, die inhaltlich zusammengehören und das gleiche Antwortformat haben, könnt ihr eine Matrix erstellen. Dazu klickt Ihr statt "Add Field" "Add Matrix of Fields" an. Ihr habt dann die Möglichkeit für alle Variablen einen gemeinsamen Einleitungstext zu erstellen. Ansonsten erfolgt die Erstellung des Fragebogens wie bei einzelnen Variablen. Eine Matrix ist allerdings nur für Multiple Choice Fragen möglich. Wollt Ihr z.B. Fragen mit freien Antworten in dieser Form abbilden, müsst Ihr auf Field Embedding zurückgreifen. Noch ein Hinweis: Achtet darauf, dass die Option "Allow only 1 choice to be selected per column" nur angeklickt ist, wenn Ihr das auch wirklich wollt (z.B. bei einem Ranking). In den meisten Fällen ist es nicht notwendig.  
 
+Für die gesamte Matrix muss ein Name vergeben werden. Beim Export und in Reports werden die Variablen ganz normal als einzelne Variablen angezeigt. 
+Beispiel für die Erstellung einer Matrix:  
 
+[[images/variables10.png]]
 
+So sieht die Matrix im Fragebogen aus: 
+
+[[images/variables11.png]]
 
 
