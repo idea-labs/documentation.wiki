@@ -16,14 +16,17 @@ Achenbach, T. M., & Rescorla, L. A. (2001). Manual for the ASEBA School-Age Form
 
 Wechsler, D.  (2014). Wechsler Intelligence Scale for Children - Fifth Edition - Integrated. Bloomington, MN: Pearson. 
 
-Wechsler, D. & Kaplan, E. (2015). Wechsler Intelligence Scale for Children - Fifth Edition - Integrated. Bloomington, MN: Pearson. 
-
 Wechsler, D. (2009). Wechsler Individual Achievement Test (3rd ed.). Bloomington, MN: Pearson.
 
 
 ### Manuale
 
 Breaux, K. (2018). WIAT-III Dyslexia Index Scores Manual. Bloomington, MN: Pearson
+
+
+### Trainings
+
+Müller, B., Richter, T., & Otterbein-Gutsche, G. (2020). Lesen mit Willy Wortbär - Ein silbenbasiertes Training zur Förderung der Worterkennung beim Lesen. Göttingen: Hogrefe.
 
 
 *(Stand: September, 2020)*
