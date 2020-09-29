@@ -99,10 +99,10 @@ Wenn Ihr viele Fragen habt, die inhaltlich zusammengehören und das gleiche Antw
 Für die gesamte Matrix muss ein Name vergeben werden. Beim Export und in Reports werden die Variablen ganz normal als einzelne Variablen angezeigt. 
 Beispiel für die Erstellung einer Matrix:  
 
-[[images/variables10.png]]
+[[images/variables11.png]]
 
 So sieht die Matrix im Fragebogen aus: 
 
-[[images/variables11.png]]
+[[images/variables12.png]]
 
 
