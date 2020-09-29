@@ -15,12 +15,11 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - Online Designer und Data Dictionary   
 - [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
 - [[User Rights und Rollen|User-Rights-und-Rollen]]   
-- [[Calculated Fields|Calculated-Fields]]   
 - [[Anlegen von Variablen|Anlegen-von-Variablen]]   
+- [[Calculated Fields|Calculated-Fields]]   
 - Eine Längsschnittstudie einrichten  
 - Teilnehmer per Mail zu einer Befragung einladen  
 - [[Status des Projekts: Development und Production|Development-and-Production]]  
-- Fertige Instrumente ausprobieren  
 
 **Projekte durchführen**  
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]] 
