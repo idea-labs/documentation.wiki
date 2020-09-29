@@ -1,5 +1,3 @@
-## In Bearbeitung ##
-
 Um eine neue Variable anzulegen, geht Ihr in ein Instrument und dort auf "Add Field". Ihr könnt auch eine bereits existierende Variable kopieren. Bei Verwendung des IDeA-Templates sind die häufigsten Variablenarten bereits als Beispiel angelegt. Variablen findet Ihr in REDCap unter dem Begriff "Fields". Als erstes wählt Ihr die Art der Variable aus. Die Reihenfolge im Drop-Down-Menü entspricht dabei in etwa auch der Häufigkeit der Verwendung der Variablen-Typen. Wenn kein spezifisches Format vorgesehen ist, aber auch für Sachen wie E-Mail-Adresse, Datum und alle Arten von Zahlen verwendet Ihr "Text Box". Die zweite, häufig verwendete Variablenart sind verschiedene Formen von Multiple-Choice-Formaten. 
 
 [[images/variables4.png]]
