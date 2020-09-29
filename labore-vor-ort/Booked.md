@@ -15,27 +15,26 @@ Folgendes bitten wir auf jeden Fall zu berücksichtigen:
 achtet darauf, dass alle Personen, die die Laborräume nutzen, in die Labornutzungsliste (https://redcap.link/labnutzung)
 eingetragen sind, damit wir Euch im Notfall schnell erreichen können. 
 
-### 2. Dashboard
+### 2. Übersicht
 
 Booked ist sehr intuitiv und man kann wenig falsch machen, daher geben
 wir Euch hier nur eine Übersicht der wichtigsten Funktionen sowie ein
 paar Tipps. 
   
-Navigiert wird in Booked über die Reiter „Dashboard“, „My Account“ und
-„Schedule“ neben dem Booked-Logo oben links.
+Navigiert wird in Booked über die Reiter „Übersicht“, „Mein Benutzerkonto“ und
+„Terminplan“ neben dem Booked-Logo oben links.
 
-[[images/Booked_dashboard.png]]
-
-
+[[images/booked1.png]]
 
 
-Unter dem Reiter „Dashboard“ findet Ihr einen Überblick zu allen
-anstehenden Terminen. Das Dashboard ist zudem die Startseite, die nach
-dem Einloggen angezeigt wird.
 
-### 3. My Account
 
-Unter „My Account“ könnt Ihr Änderungen an Eurem Account vornehmen, so
+Unter dem Reiter „Übersicht“ findet Ihr einen Überblick zu allen
+anstehenden und buchbaren Terminen.
+
+### 3. Mein Benutzerkontop
+
+Unter „Mein Benutzerkonto“ könnt Ihr Änderungen an Eurem Benutzerkonto vornehmen, so
 zum Beispiel:
 
 -   Zugangsname und Angaben ändern
@@ -47,63 +46,62 @@ zum Beispiel:
 Euer Passwort wird in der Regel vom Laborteam eingerichtet, weshalb Ihr
 dieses nicht ändern könnt.
 
-[[images/Booked_account.png]]
+[[images/booked2.png]]
 
 
-### 4. Schedule
+### 4. Terminplan
 
-„Schedule“ ist beim Arbeiten mit Booked der wichtigste Reiter, da Ihr
+Der „Terminplan“ ist beim Arbeiten mit Booked der wichtigste Reiter, da Ihr
 dort die Buchungsübersicht findet.
 
-[[images/Booked_schedule.png]]
+[[images/booked3.png]]
 
 
 Unter „Schedule“ findet Ihr:
 
--   **„My Calendar“:** Der Kalender gibt Euch einen Überblick zu allen
+-   **„Mein Kalender“:** Der Kalender gibt Euch einen Überblick zu allen
     anstehenden Raumreservierungen, die von Euch vollzogen worden sind.
     Die Reservierungen anderer Nutzerinnen und Nutzer werden dabei nicht
     angezeigt.
 
--   **„Ressource Calendar“** gibt Euch eine Übersicht zu allen
+-   **„Ressourcen Kalendar“** gibt Euch eine Übersicht zu allen
     Reservierungen der IDeA-Labore. Es werden also auch die
     Reservierungen anderer Personen angezeigt (sofern Euer Projekt für
     diese Räume freigeschaltet ist).
 
--   **„Bookings“** erlaubt einen detaillierten Einblick in das
+-   **„Buchungen“** erlaubt einen detaillierten Einblick in das
     Buchungssystem, das werdet Ihr aber sicher nicht brauchen.
 
--   **„Find a Time“:** Hier kann ein Zeitraum definiert werden für den
+-   **„Termin finden“:** Hier kann ein Zeitraum definiert werden für den
     Euch Booked alle zur Verfügung stehenden Räume anzeigt. Diese Option
     werdet Ihr in der Regel auch nicht brauchen.
 
 ### 5. Ansichten wechseln und im Kalender blättern
 
-Auf der rechten Seite könnt Ihr zwischen den Ansichtsoptionen „Month“,
-„Week“ und „Day“ wählen. Die Pfeile auf der linken Seite ermöglichen das
+Auf der rechten Seite könnt Ihr zwischen den Ansichtsoptionen „Monat“,
+„Woche“ und „Tag“ wählen. Die Pfeile auf der linken Seite ermöglichen das
 Blättern durch den Kalender in der jeweils gewählten Ansicht. Das
-Auswahlfeld „Change Calendar“ in der Mitte ermöglicht die Ansicht
+Auswahlfeld „Kalender ändern“ in der Mitte ermöglicht die Ansicht
 einzelner Räume oder Raumgruppen (z.B. die Darstellung aller
 Verhaltenslabore).
 
-[[images/Booked_switch.png]]
+[[images/booked4.png]]
 
 
 **Tipp:** Die Monatsansicht ist in der Regel völlig ausreichend.
 
 ### 6. Einen Raum buchen
 
-Um einen Raum zu buchen, wählt zuerst unter „Change Calendar“ den
+Um einen Raum zu buchen, wählt zuerst unter „Kalender ändern“ den
 entsprechenden Raum aus (Ist kein konkreter Raum ausgewählt, erscheint
-eine Fehlermeldung). Es öffnet sich dann ein Auswahlmenü, bei dem Ihr
-auf „Create Reservation“ klicken könnt. Klickt im Kalender auf den
-entsprechenden Tag und tragt den Testzeitraum und den Namen der Versuchsleitung ein. Ihr könnt auch weitere für Euch relevante
+eine Fehlermeldung). Nun klickt ihr im Kalender auf das Datum, für welches Ihr den Raum reservieren wollt. Es öffnet sich ein Auswahlmenü, bei dem Ihr
+auf „Reservierung anlegen“ klicken könnt. Tragt jetzt den Testzeitraum und den Namen der Versuchsleitung ein. Ihr könnt auch weitere für Euch relevante
 Daten eintragen (Namen der Versuchspersonen, ob ein Parkplatz gebucht wurde etc.). All diese Informationen können nur innerhalb Eures Projektes gesehen werden. 
 
 Sinnvoll ist es, die Räume mit einer Pufferzeit vor und nach der
 eigentlichen Testung zu buchen (mindestens eine halbe Stunde). 
 
-[[images/Booked_createres.png]]
+[[images/booked5.png]]
 
 
 ### 7. Buchungsinformationen – Schnellansicht
@@ -113,21 +111,21 @@ detaillierte Informationen abzufragen. Es reicht aber auch, mit dem
 Cursor auf den Eintrag zu gehen; dadurch öffnet sich ein kleines Fenster
 mit den Buchungsdetails.
 
-[[images/Booked_resinfo.png]]
+[[images/booked6.png]]
 
 
-**Wichtig:** Die Buchungseinträge anderer Labornutzerinnen und -nutzer
+**Wichtig:** Die Buchungseinträge anderer Labornutzer*innen
 zeigen lediglich Details zur Buchung sowie den Namen der Testleitung.
 Der Name der Testperson wird nur innerhalb
-eines Projekts mit dem gleichen Account angezeigt. 
+eines Projekts mit dem gleichen Account angezeigt.  
 
 ### 8. Eine Reservierung bearbeiten/stornieren
 
 Um eine Reservierung zu bearbeiten oder zu stornieren, klickt auf den
 entsprechenden Termin. Im Auswahlmenü oben/unten rechts unter dem Punkt
-„More“ wählt Ihr den Punkt „delete“, um den Termin zu stornieren.
+„Mehr“ wählt Ihr den Punkt „Löschen“, um den Termin zu stornieren.
 
-[[images/Booked_delete.png]]
+[[images/booked7.png]]
 
 **Anmerkung:** Sollten Termine im Vorfeld abgesagt werden, hilft es uns, wenn Ihr sie wieder löscht. Wahrgenommene Termine müssen nach Abschluss nicht
 wieder herausgenommen werden.
