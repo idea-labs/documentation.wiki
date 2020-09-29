@@ -6,9 +6,9 @@
  
 **Ein Projekt erstellen**  
 - [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
-- [[User Rights und Rollen|User-Rights-und-Rollen]]   
-- [[Variablen|Anlegen-von-Variablen]]   
-- [[Calculated Fields|Calculated-Fields]]       
+- [[User Rights und Rollen|User-Rights-und-Rollen]]     
+- [[Calculated Fields|Calculated-Fields]]  
+- [[Variablen|Anlegen-von-Variablen]]          
 - [[Development und Production|Development-and-Production]]   
 
 **Projekte durchführen**  
