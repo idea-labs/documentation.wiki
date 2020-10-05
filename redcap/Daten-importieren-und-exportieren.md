@@ -1,5 +1,5 @@
 
-### Daten exportieren
+## Daten exportieren
 REDCap bietet die Möglichkeit, die erhobenen Daten zu exportieren, um
 mit ihnen in Excel oder SPSS weiter zu arbeiten. Das Interface, um
 Daten zu exportieren findet Ihr auf der linken Seite unter dem Menüpunkt
@@ -30,7 +30,7 @@ Beim Export der Rohdaten wird in der CSV-Datei unter der entsprechenden
 Variable 0 oder 1 gespeichert. Exportiert Ihr Labels, wird „ja“ oder
 „nein“ exportiert. Der Export von Rohdaten ist sinnvoll, wenn Ihr mit den Daten in einem Statistikprogramm weiterarbeiten wollt. Zwingend notwendig ist der Export von Rohdaten, wenn Ihr die Daten nach Ergänzungen / Änderungen wieder importieren wollt. Gerade in Projekten zu organisatorischen Zwecken kann aber auch der Export von Labels sinnvoll sein. 
 
-### Daten importieren  
+## Daten importieren  
 Mit REDCap könnt Ihr Daten aus einer Excel-Tabelle hochladen, welche
 dann in den dazugehörigen Variablen und dem entsprechenden Record
 eingetragen werden. Damit habt Ihr die Möglichkeit, außerhalb von REDCap entstandene Daten in REDCap zu speichern. Zur Import-Oberfläche
@@ -88,14 +88,14 @@ und der Import wird abgebrochen.
 entscheiden, welche Daten gespeichert werden sollen.
 
 
-## 2.4 Instrumente als Zip herunterladen
+## Instrumente als Zip herunterladen und zwischen Projekten verschieben
 
 REDCap bietet die Möglichkeit, ein komplettes Instrument als Zip
 herunter zu laden. Gleichzeitig ist es möglich, ein Instrument als Zip in
-Eurem Projekt hochzuladen.
+Eurem Projekt hochzuladen. Das ist ein einfacher Weg, um Instrumente auch einem Projekt einem anderen Projekt hinzuzufügen. 
 
 Das Herunterladen des Instruments als ZIP kann im Online-Designer
-vorgenommen werden. Man erhält dann eine Datei im CSV-Format, die man in Excel oder in Libre-Office öffnen kann. 
+vorgenommen werden. Man erhält dann eine Datei im CSV-Format, die man in Excel oder in Libre-Office öffnen kann. In einem anderem Projekt kann man über den Upload-Button im Online-Designer dieses Instrument dann wieder hinzufügen. 
 
 
 [[images/exportimport8.png]]
