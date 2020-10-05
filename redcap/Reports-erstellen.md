@@ -13,6 +13,8 @@ Bei Verwendung des IDeA-Templates ist ein erster Report ("List of Participants")
 
 [[images/reports1.png]]
 
+
+
 Ist noch kein Report angelegt, klickt auf der linken Seite unter Application auf „Data Exports, Reports, and Stats“.
 
 [[images/reports2.png]]
@@ -44,7 +46,7 @@ Ihr könnt die Liste der ausgewählten Variablen dann weiter bearbeiten, Variabl
 
 [[images/reports6.png]]
 
-## Schritt 3: Filter 
+### Schritt 3: Filter 
 Filter sind, obwohl optional, häufig das wichtigste Element eines Reports. Ihr könnt mit ihrer Hilfe nur die Records anzeigen lassen, die bestimmte Kriterien erfüllen (z.B. nur die, in denen ein bestimmter Grenzwert überschritten wird, nicht ausgefüllte Variablen oder Kinder eines bestimmten Alters). Als Filter können ALLE Variablen dienen, nicht nur die, die Ihr zuvor ausgewählt habt. Als Filter können auch einzelne Events dienen (wenn Ihr z.B. nur die Variablen der Prä-Messung anzeigen wollt). Es gibt feste Filter und dynamische Filter (Live Filter). Aller Filter lassen sich durch die Verknüpfungen "and" und "or" beliebig kombinieren. 
 
 #### Feste Filter
@@ -64,3 +66,6 @@ Als Live Filter könnt Ihr nur Multiple-Choice-Fragen mit **einer** Antwortoptio
 Im fertigen Report werden jetzt im Gegensatz zum festen Filter weiterhin alle Records angezeigt. Über das Fenster Live Filter oben könnt Ihr nun aber zwischen den Reports für entliehene, nichtentliehene oder alle Tests wechseln. 
 
 [[images/reports10.png]]
+
+### Schritt 4: Reihenfolge der Ergebnisse
+Es ist voreingestellt, dass die Ergebnisse nach der Record-ID sortiert werden, diese wiederum spiegelt die Reihenfolge der Erstellung wieder. Ihr könnt aber auch jede andere Variable als Basis für die Reihenfolge nehmen. Über das Feld "Additional Customization" im Project Setup könnt Ihr auch einstellen dass neben der Record-ID noch ein weiteres charakteristisches Feld angezeigt wird (Namen, Codes oder in unserem Beispiel der Testname). Wie das geht haben wir [[hier|Record-Status-Dashbaord]] unter der Überschrift "Im Record Status Dashboard Record-IDs mit zusätzlichen Informationen ausstatten" beschrieben. **Diese Informationen werden jedoch nicht mit exportiert.** Benötigt Ihr diese Informationen in einer exportierten Datei, müsst Ihr auch die entsprechende Variable im Report haben. 
