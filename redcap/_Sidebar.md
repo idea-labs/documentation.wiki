@@ -18,5 +18,6 @@
 - [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]  
 - [[Daten exportieren und importieren|Daten-exportieren-und-importieren]]    
 -  [[Double Data Entry|Double-Data-Entry]]   
+-  [[Reports erstellen|Reports-erstellen]]  
 - [[Record Status Dashboard]]   
 - [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-umstrukturieren]]
