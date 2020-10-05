@@ -87,3 +87,20 @@ und der Import wird abgebrochen.
 **Hinweis:** Es ist kein Problem, Daten zu importieren, die bereits vorhanden sind. REDCap erkennt diese und verlangt eine Bestätigung zum Überschreiben. Sollten korrigierte Werte dabei sein, fordert Euch REDCap auf zu
 entscheiden, welche Daten gespeichert werden sollen.
 
+
+## 2.4 Instrumente als Zip herunterladen
+
+REDCap bietet die Möglichkeit, ein komplettes Instrument als Zip
+herunter zu laden. Gleichzeitig ist es möglich, ein Instrument als Zip in
+Eurem Projekt hochzuladen.
+
+Das Herunterladen des Instruments als ZIP kann im Online-Designer
+vorgenommen werden. Man erhält dann eine Datei im CSV-Format, die man in Excel oder in Libre-Office öffnen kann. 
+
+
+[[images/exportimport8.png]]
+
+
+
+
+
