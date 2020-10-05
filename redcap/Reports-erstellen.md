@@ -38,18 +38,3 @@ Beispiele für Einsatzmöglichkeiten sind:
 
 
 
-## 2.4 Projekte als Zip herunterladen
-
-REDCap bietet die Möglichkeit, ein komplettes Instrument als Zip
-herunter zu laden. Gleichzeitig ist es möglich, ein Projekt als Zip in
-Eurem Projekt hochzuladen.
-
-Das Herunterladen des Instruments als ZIP kann im Online-Designer
-vorgenommen werden. Man erhält dann eine Datei im CSV-Format, die man in Excel oder in Libre-Office öffnen kann. 
-
-
-[[images/Instrument_zip.png]]
-
-
-
-
