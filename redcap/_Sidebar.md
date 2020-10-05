@@ -16,7 +16,7 @@
 **Projekte durchführen**  
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]  
 - [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]  
-- [[Daten exportieren und importieren|Daten importieren-und-exportieren]]    
+- [[Daten exportieren und importieren|Daten-exportieren-und-importieren]]    
 -  [[Double Data Entry|Double-Data-Entry]]   
 - [[Record Status Dashboard]]   
 - [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-umstrukturieren]]
