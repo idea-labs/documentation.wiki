@@ -1,38 +1,40 @@
 ## In Bearbeitung ##
 
-## Reports erstellen
-
 Mit Reports könnt Ihr Euch gezielt Daten aus den Records zusammenstellen
-und in einer Tabelle anzeigen lassen. Sie helfen Euch insbesondere,
-Daten schneller zu finden, und nicht auf einzelne Records zugreifen zu
-müssen.
+und in einer Tabelle anzeigen lassen. Sie helfen Euch,
+Daten schneller zu finden und nicht auf einzelne Records zugreifen zu müssen. Reports werden automatisch aktualisiert, sobald sich etwas in den Daten verändert. Sie sind eine gute Möglichkeit, um schnell einen Überblick über einzelne Variablen zu bekommen (sich z.B. nur das Feedback zum Fragebogen anzeigen zu lassen).
 
-Um einen Report zu erstellen, klickt auf der linken Seite auf „Data
-Exports, Reports, and Stats“ unter dem Punkt
-„Applications“.
+**Weitere Einsatzmöglichkeiten:**   
+- Vollständigkeit: Welche Records sind vollständig?  
+- Kontaktdaten: Erstellt Euch einen Report, mit dem Ihr auf einen Blick seht, ob alle Kontaktdaten vollständig angegeben wurden.    
+- Proband&ast;innen mit kritischen Werten: Welche Personen haben in einem Test einen bestimmten Werten über- oder unterschritten?  
+- Terminvergabe / Gruppeneinteilung: Wer ist zu welchem Termin / zu welcher Gruppe angemeldet?  
 
-[[images/Reports_start.png]]
+## Einen (ersten) Report erstellen
+Bei Verwendung des IDeA-Templates ist ein erster Report ("List of Participants") bereits eingerichtet. Ihr findet ihn in der linken Menüleiste. Ihr könnt diesen Report beliebig verändern und bearbeiten. 
 
-Unter dem Menüpunkt „+Create Report“ könnt Ihr Euch einen individuellen
-Report zusammenstellen.
+[[images/reports1.png]]
+
+Ist noch kein Report angelegt, klickt auf der linken Seite unter Application auf „Data Exports, Reports, and Stats“.
+[[images/reports2.png]]
+
+Unter dem Menüpunkt „+Create Report“ könnt Ihr einen ersten Report erstellen.
+
+[[images/reports3.png]]
+
+Danach findet Ihr alle Eure Reports auf der linken Seite unter "Reports". 
+
+[[images/reports4.png]]
+
+Mit "Quick Add" könnt Ihr durch Anklicken alle Variablen auswählen, die in einem bestimmten Report angezeigt werden sollen. 
 
 
-[[images/Reports_newReport.png]]
 
-Beispiele für Einsatzmöglichkeiten sind:
+## Filter 
+### Feste Filter
 
--   Vollständigkeit: Welche Records sind vollständig?
 
--   Telefonliste: Erstellt Euch einen Report, mit dem Ihr alle
-    Telefonnummern auf einem Überblick habt
-
--   Probanden mit kritischen Werten: Welche Probanden haben in einem
-    Test einen bestimmten Werten über- oder unterschritten
-
--   ...  
-**ergänzen: Filter udn Live Filter**
-
-# Arbeiten mit REDCap einfacher gestalten
+### Dynamische Filter (Live Filter)
 
 
 
