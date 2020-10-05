@@ -1,5 +1,3 @@
-## In Bearbeitung ##
-
 Mit Reports könnt Ihr Euch gezielt Daten aus den Records zusammenstellen
 und in einer Tabelle anzeigen lassen. Sie helfen Euch,
 Daten schneller zu finden und nicht auf einzelne Records zugreifen zu müssen. Reports werden automatisch aktualisiert, sobald sich etwas in den Daten verändert. Sie sind eine gute Möglichkeit, um schnell einen Überblick über einzelne Variablen zu bekommen (sich z.B. nur das Feedback zum Fragebogen anzeigen zu lassen).
@@ -16,6 +14,7 @@ Bei Verwendung des IDeA-Templates ist ein erster Report ("List of Participants")
 [[images/reports1.png]]
 
 Ist noch kein Report angelegt, klickt auf der linken Seite unter Application auf „Data Exports, Reports, and Stats“.
+
 [[images/reports2.png]]
 
 Unter dem Menüpunkt „+Create Report“ könnt Ihr einen ersten Report erstellen.
@@ -38,9 +37,11 @@ Wer soll den Report später sehen/bearbeiten können? In beiden Fällen würdet 
 
 ### Schritt 2: Variablen für den Report auswählen
 Für eine erste Auswahl geht Ihr am besten auf "Quick Add"; hier seht Ihr eine Liste aller Variablen des Projekts. Daraus könnt Ihr die Variablen auswählen, die im Report angezeigt werden sollen. Für den Report spielt es keine Rolle, zu welchem Instrument die Variablen gehören. 
+
 [[images/reports5.png]]
 
 Ihr könnt die Liste der ausgewählten Variablen dann weiter bearbeiten, Variablen löschen oder hinzufügen oder die Reihenfolge der Variablen verändern. Das Feld "Combine checkbox options into single column" kann angeklickt werden, wenn ihr Multiple-Choice-Fragen mit Mehrfachantworten im Report anschauen wollt. Dann werden alle Antworten in einer Spalte angezeigt. Fürs Anschauen des Reports in REDCap ist das übersichtlicher, für den Export solltet Ihr dieses Feld jedoch wieder deaktivieren und jede Antwort in einer eigenen Spalte anzeigen. 
+
 [[images/reports6.png]]
 
 ## Schritt 3: Filter 
@@ -48,6 +49,7 @@ Filter sind, obwohl optional, häufig das wichtigste Element eines Reports. Ihr 
 
 #### Feste Filter
 Es sollen nur die Records angezeigt werden, die entliehen sind, d.h. "Availabilty = No".
+
 [[images/reports7.png]]
 
 Im fertigen Reports werden dann nur die 138 der 454 Tests angezeigt, die ausgeliehen sind: 
