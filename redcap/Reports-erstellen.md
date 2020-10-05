@@ -37,12 +37,11 @@ Als erstes gebt Ihr dem Report einen Namen (z.B.: Ausgeliehene Tests). Dann erst
 Wer soll den Report später sehen/bearbeiten können? In beiden Fällen würdet Ihr hier die Voreinstellung "All users" belassen. Das bedeutet, alle Personen, die [[Zugangsrechte für dieses Projekt|User-Rights-und-Rollen]] haben, können die Reports sehen. Bisher ist uns noch keine Situation begegnet, in der es sinnvoll gewesen wäre, die Zugangsrechte für einzelne Reports einzuschränken. 
 
 ### Schritt 2: Variablen für den Report auswählen
-Unter "Quick Add" seht ihr eine Liste aller Variablen des Projekts, die in einem bestimmten Report angezeigt werden sollen. Die Zuordnung zu einem Instrument wird angezeigt (hier gibt es nur ein Instrument "Testinhalte"), Ihr könnt aber für den Report Variablen aus verschiedenen Instrumenten auswählen. 
+Für eine erste Auswahl geht Ihr am besten auf "Quick Add"; hier seht Ihr eine Liste aller Variablen des Projekts. Daraus könnt Ihr die Variablen auswählen, die im Report angezeigt werden sollen. Für den Report spielt es keine Rolle, zu welchem Instrument die Variablen gehören. 
 [[images/reports5.png]]
 
-[[images/reports6.png]]
-
 Ihr könnt die Liste der ausgewählten Variablen dann weiter bearbeiten, Variablen löschen oder hinzufügen oder die Reihenfolge der Variablen verändern. Das Feld "Combine checkbox options into single column" kann angeklickt werden, wenn ihr Multiple-Choice-Fragen mit Mehrfachantworten im Report anschauen wollt. Dann werden alle Antworten in einer Spalte angezeigt. Fürs Anschauen des Reports in REDCap ist das übersichtlicher, für den Export solltet Ihr dieses Feld jedoch wieder deaktivieren und jede Antwort in einer eigenen Spalte anzeigen. 
+[[images/reports6.png]]
 
 ## Schritt 3: Filter 
 Filter sind, obwohl optional, häufig das wichtigste Element eines Reports. Ihr könnt mit ihrer Hilfe nur die Records anzeigen lassen, die bestimmte Kriterien erfüllen (z.B. nur die, in denen ein bestimmter Grenzwert überschritten wird, nicht ausgefüllte Variablen oder Kinder eines bestimmten Alters). Als Filter können ALLE Variablen dienen, nicht nur die, die Ihr zuvor ausgewählt habt. Als Filter können auch einzelne Events dienen (wenn Ihr z.B. nur die Variablen der Prä-Messung anzeigen wollt). Es gibt feste Filter und dynamische Filter (Live Filter). Aller Filter lassen sich durch die Verknüpfungen "and" und "or" beliebig kombinieren. 
