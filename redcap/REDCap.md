@@ -21,7 +21,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - [[User Rights und Rollen|User-Rights-und-Rollen]]   
 - [[Anlegen von Variablen|Anlegen-von-Variablen]]   
 - [[Calculated Fields|Calculated-Fields]]   
-- Eine Längsschnittstudie einrichten  
+- [[Eine Längsschnittstudie einrichten|Eine-Längsschnittstudie-einrichten]]  
 - Teilnehmer per Mail zu einer Befragung einladen  
 - [[Status des Projekts: Development und Production|Development-and-Production]]  
 
@@ -30,7 +30,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [Annett W
 - [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]
 - [[Daten exportieren und importieren|Daten exportieren-und-importieren]]   
 -  Dateneingabe mit dem Data Entry Form  
--  [[Double Data Entry|Double-Data-Entry]]  
+- [[Double Data Entry|Double-Data-Entry]]  
 - [[Reports erstellen|Reports-erstellen]]  
 - [[Record Status Dashboard]] 
 - [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-umstrukturieren]]
