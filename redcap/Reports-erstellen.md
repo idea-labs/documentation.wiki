@@ -51,7 +51,7 @@ Filter sind, obwohl optional, häufig das wichtigste Element eines Reports. Ihr 
 #### Feste Filter
 Es sollen nur die Records angezeigt werden, die entliehen sind, d.h. "Availabilty = No".
 
-[[images/reports7.png]]
+[[images/reports7-640.png]]
 
 Im fertigen Reports werden dann nur die 138 der 454 Tests angezeigt, die ausgeliehen sind: 
 
