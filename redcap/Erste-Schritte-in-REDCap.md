@@ -17,23 +17,17 @@ Das zentrale Element eines Projekts wiederum sind die Instrumente, diese werden 
 
 ### Online Designer und Data Dictionary
 
-Online Designer: Hier sind alle Instrumente und Variablen in einer grafischen Benutzeroberfläche dargestellt, durch einfaches anklicken lassen sich Fragebögen erstellen. Kurze Fragebögen lassen sich hier schnell erstellen.  
 
-Data Dictionary: Die Instrumente und Variablen sind in einer CSV-Datei dargestellt, die man in Excel oder LibreOffice bearbeiten kann. Das Data Dictionary ist hilfreich bei umfangreichen Fragebögen. Insbesondere wenn man viele Variablen kopieren oder verschieben möchte geht das mit dem Data Dictionary schnell und bequem. 
+(Online) Designer und Data Dictionary: hier erstellt und bearbeitet man Variablen/ Instrumente
 
-Zu Beginn werdet Ihr hauptsächlich mit dem Online Designer arbeiten, viele Dinge sind aber leichter und schneller mit dem Data Dictionary zu erledigen, also probiert es aus, wenn Ihr Euch ein wenig eingearbeitet habt. 
+Survey Distribution Tools: Einen Link für eine Umfrage erstellen oder Teilnehmer über Participant List einladen: Wichtig: Sowohl im Setup (für das gesamte Projekt) als auch im Online Designer (für einzelne Instrumente) muss Survey aktiviert sein
 
+Record Status Dashboard: hier werden alle eingegeben Daten angezeigt. Selbst Daten eingeben, um Fragebögen auszuprobieren. 
 
+Reports: Während im Record Status Dashboard alle Variablen und Instrumente angezeigt werden, kann man in den Reports eine Auswahl treffen und sich nur bestimmte Variablen anzeigen lassen. 
 
-Ein typischer Ablauf für eine Befragung wäre: 
+User Rights: Hier fügt man alle hinzu, die ebenfalls mit dem Projekt arbeiten sollen. 
 
-* ein Projekt erstellen
-* mittels Online Designer und Data Dictionary den Fragebogen erstellen
-* weitere Nutzer hinzufügen (z.B. Hilfskräfte, die Daten eingeben)
-* diesen zwischendurch immer wieder ausprobieren 
-* ein Survey einrichten
-* das Projekt in den Production Modus überführen
-* Daten eingeben (entweder per Hand => Dashboard oder online)
-* einen Report erstellen 
-* die Daten in eine SPSS-Datei herunterladen und analysieren (oder mit R über eine API direkt mit dem Datensatz arbeiten)
+Projekt Setup: Eine Vielzahl für Funktionen und Einstellungen für das Projekt. Wichtig: Einstellungen ob Survey und Längsschnitt. Wenn Längsschnitt: Events festlegen und Instrumente Events zuweisen. Move Projekt to Production
+
 
