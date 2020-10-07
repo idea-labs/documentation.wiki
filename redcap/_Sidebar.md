@@ -10,7 +10,8 @@
 - [[Instrumente erstellen|Instrumente-erstellen]]  
 - [[Online Designer|Online-Designer]]     
 - [[Variablen|Anlegen-von-Variablen]]    
-- [[Calculated Fields|Calculated-Fields]]          
+- [[Calculated Fields|Calculated-Fields]]  
+- [[Längsschnittstudie|Eine-Längsschnittstudie-einrichten]]          
 - [[Development und Production|Development-and-Production]]   
 
 **Projekte durchführen**  
