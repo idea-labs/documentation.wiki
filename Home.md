@@ -9,7 +9,7 @@ Wir unterstützen die am IDeA-Zentrum tätigen Wissenschaftler*innen bei der Pla
 
 | [[Allgemeine Unterstützung]] | [[Labore vor Ort\|Labore-vor-Ort]] | [[REDCap]]       | [[Testothek]]    |  
 | :--------------------------: | :-------------------------------: | :--------------: | :---------------: |  
-| [<img src="https://i.postimg.cc/yYw84MdS/home-laborius128.png">](https://github.com/idea-labs/documentation/wiki/Allgemeine-Unterst%C3%BCtzung) | [<img src="https://i.postimg.cc/gct04Xbs/home-kabine128.png">](https://github.com/idea-labs/documentation/wiki/Labore-vor-Ort) | [<img src="https://i.postimg.cc/KvK8WGZ2/home-redcap128.png">](https://github.com/idea-labs/documentation/wiki/REDCap) |  [<img src="https://i.postimg.cc/2Sh8z0b9/home-testothek128.png">](https://github.com/idea-labs/documentation/wiki/Testothek) |   
+| <a href="../Allgemeine%20Unterst%C3%BCtzung">[[images/home_laborius128.png]] | <a href="../Labore-vor-Ort">[[images/home_kabine128.png]] | <a href="../REDCap">[[images/home_redcap128.png]] | <a href="../Testothek">[[images/home_testothek128.png]] |   
 | Informationen über die technische, methodische und organisatorische Unterstützung von Forschungsprojekten | Informationen über die Laborräume und das Raumbuchungssystem Booked | Informationen über die Nutzung des Datenmanagement-systems REDCap |  Informationen über die Testsammlung der IDeA-Labore|  
 
 
