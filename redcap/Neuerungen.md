@@ -2,6 +2,7 @@ Wir listen hier auf, was seit dem letzten Update neu in REDCap ist und was es an
 
 ### Coming soon (beim nächsten Update)
 
+### Update vom 12.10.2020, Version 10.3.6
 **New ”Keep the Survey Queue hidden from participants?” setting** in the “Set up Survey Queue” dialog on the Online Designer : This setting will keep the Survey Queue table hidden from participants, and will force Auto Start to be enabled for all queue-activated surveys. This is useful if users wish to use the Survey Queue to automatically guide survey participants to the next survey without displaying the queue of surveys.
 
 ### Update vom 16.7.2020, Version 10.1.2
