@@ -35,7 +35,7 @@ Wenn Ihr ein Angebot der IDeA-Labore nutzen wollt (egal ob Ihr REDCap oder die L
 
 ## Das Laborteam
 
-Unsere Kontaktdaten findet Ihr auf der [IDeA-Homepage](http://www.idea-frankfurt.eu/de/labore):
+Unsere Kontaktdaten findet Ihr auf der [🔗 IDeA-Homepage](http://www.idea-frankfurt.eu/de/labore):
 
 - [Björn Rump](http://www.idea-frankfurt.eu/de/mitarbeiter/rump), Leitung 
 - [Sebastian Korinth](http://www.idea-frankfurt.eu/de/mitarbeiter/korinth), Unterstützung neuro-kognitive Methoden
