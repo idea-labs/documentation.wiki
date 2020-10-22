@@ -1,5 +1,7 @@
 Booked ist das zentrale Buchungssystem der IDeA-Labore, über das Ihr die Laborräume buchen könnt. Für uns ist es wichtig, über alle Nutzungen im Vorfeld informiert zu werden, dann können wir den Betreuungsbereich (und eventuell die
-Laborräume) für euch vorbereiten. Es hilft uns auch, wenn Versuchspersonen warten aber keine Versuchsleitung da ist.
+Laborräume) für euch vorbereiten. Es hilft uns auch, wenn Versuchspersonen warten aber keine Versuchsleitung da ist. 
+
+Link zu Booked: https://booked.idea-frankfurt.eu
 
 ### 1. Wichtige Hinweis zur Nutzung von Booked  
 
