@@ -12,10 +12,10 @@ Folgendes bitten wir auf jeden Fall zu berücksichtigen:
 - Legt bitte für jede Testung einen eigenen Termin an, auch wenn Ihr mehrere Testungen nacheinander habt. 
 - Da in der Regel jedes Projekt einen eigenen Raum nutzt, ist es nicht notwendig Termine zu blocken. Falls es dennoch notwendig sein sollte, denkt daran nicht benötigte Termine so bald wie möglich wieder zu löschen. 
 - Bitte
-achtet darauf, dass alle Personen, die die Laborräume nutzen, in die 🔗 Labornutzungsliste (https://redcap.link/labnutzung)
+achtet darauf, dass alle Personen, die die Laborräume nutzen, in die [🔗 Labornutzungsliste](https://redcap.link/labnutzung)
 eingetragen sind, damit wir Euch im Notfall schnell erreichen können. 
 
-### 2. Übersicht
+### 2. Übersicht 
 
 Booked ist sehr intuitiv und man kann wenig falsch machen, daher geben
 wir Euch hier nur eine Übersicht der wichtigsten Funktionen sowie ein
