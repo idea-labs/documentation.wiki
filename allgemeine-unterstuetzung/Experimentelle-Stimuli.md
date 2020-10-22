@@ -8,39 +8,39 @@
 
 ## Bilder/Fotos
 
-[MultiPic Projekt](https://www.bcbl.eu/databases/multipic/)
+[🔗 MultiPic Projekt](https://www.bcbl.eu/databases/multipic/)
 
-[BOSS - Bank of Standardized Stimuli](https://sites.google.com/site/bosstimuli/home)
+[🔗 BOSS - Bank of Standardized Stimuli](https://sites.google.com/site/bosstimuli/home)
 
 ## Worteigenschaften
 
 ### Visuelle Komplexität
 
-[R-Funktionen, mit denen Bilddateien von Wörtern generiert und deren viuselle Komplexität quantifiziert werden kann](https://github.com/SebastianKorinth/imWo)
+[🔗 R-Funktionen, mit denen Bilddateien von Wörtern generiert und deren viuselle Komplexität quantifiziert werden kann](https://github.com/SebastianKorinth/imWo)
 
 ### Worthäufigkeit, n-gram Häufigkeit, Nachbarschaftsmaße etc. für: 
 
 #### Kinder (deutsch)
 
-[childLex](http://alpha.dlexdb.de/pages/help/dbs/childlex/)
+[🔗 childLex](http://alpha.dlexdb.de/pages/help/dbs/childlex/)
 
 #### Erwachsene (deutsch)
-[dlexDB](http://www.dlexdb.de/)
+[🔗 dlexDB](http://www.dlexdb.de/)
 
-[Wortschatz Projekt der Uni Leipzig](https://wortschatz.uni-leipzig.de/de)
+[🔗 Wortschatz Projekt der Uni Leipzig](https://wortschatz.uni-leipzig.de/de)
 
 #### Erwachsene (verschiedene Sprachen)
-[Corpora für viele Sprachen](https://corpora.uni-leipzig.de/de?corpusId=deu_newscrawl-public_2018)
+[🔗 Corpora für viele Sprachen](https://corpora.uni-leipzig.de/de?corpusId=deu_newscrawl-public_2018)
 
 #### Zeitlicher Verlauf 
-[Google Trends](https://trends.google.de/trends/?geo=DE)
+[🔗 Google Trends](https://trends.google.de/trends/?geo=DE)
 
-[Ngrams von Google Books](https://books.google.com/ngrams)
+[🔗 Ngrams von Google Books](https://books.google.com/ngrams)
 
 ### Pseudowörter
-[Wuggy - Ein Pseudowort-Generator](http://crr.ugent.be/programs-data/wuggy)
+[🔗 Wuggy - Ein Pseudowort-Generator](http://crr.ugent.be/programs-data/wuggy)
 
 
 ### Semantik
-[GermanNet Projekt der Uni Tübingen](https://uni-tuebingen.de/en/faculties/faculty-of-humanities/departments/modern-languages/department-of-linguistics/chairs/general-and-computational-linguistics/ressources/lexica/germanet/)
+[🔗 GermanNet Projekt der Uni Tübingen](https://uni-tuebingen.de/en/faculties/faculty-of-humanities/departments/modern-languages/department-of-linguistics/chairs/general-and-computational-linguistics/ressources/lexica/germanet/)
 
