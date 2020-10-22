@@ -12,7 +12,7 @@ Wichtig ist zuerst einmal, das Häkchen oben links zu setzen (_Don't prompt me w
 
 Wir möchten Euch Möglichkeit B) wärmstens ans Herz legen, da man bei den E-Mails immer warten bzw. wiederholt auf "Nachrichten abrufen" klicken muss bis man den Code zur Verfügung hat, während man über die App den Code direkt ablesen und eingeben kann. Die App muss einmalig eingerichtet werden, was aber nur wenige einfache Schritte erfordert:
 
-1. Auf Eurem Telefon die App [FreeOTP Authenticator](https://freeotp.github.io) herunterladen. Die App ist kostenlos (Größe: 2,61 MB) und verfügbar für iOS und Android.
+1. Auf Eurem Telefon die App [📄 FreeOTP Authenticator](https://freeotp.github.io) herunterladen. Die App ist kostenlos (Größe: 2,61 MB) und verfügbar für iOS und Android.
 
 2. In REDCap rechts oben auf "My Profile" klicken.
 
