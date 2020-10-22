@@ -6,5 +6,5 @@ Wenn Ihr in für Eure Erhebung REDCap nutzen wollt, könnt ihr von uns erstellte
 
 In einem Organigramm ist die Funktionsweise von REDCap noch einmal grafisch dargestellt. 
 
-Die Dokumente findet Ihr in [Nextcloud](https://cloud.dipf.de/s/B5r7DJq2nyfHd36). Sie sind passwortgeschützt, die Passwörter findet Ihr im [IDeA-Intranet](https://www.idea-frankfurt.eu/intranet/labore/labor-startseite) (dazu müsst Ihr im IDeA-Intranet eingeloggt sein). 
+Die Dokumente findet Ihr in [📄 Nextcloud](https://cloud.dipf.de/s/B5r7DJq2nyfHd36). Sie sind passwortgeschützt, die Passwörter findet Ihr im [🔗 IDeA-Intranet](https://www.idea-frankfurt.eu/intranet/labore/labor-startseite) (dazu müsst Ihr im IDeA-Intranet eingeloggt sein). 
 
