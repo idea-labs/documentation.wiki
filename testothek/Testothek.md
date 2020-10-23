@@ -13,7 +13,7 @@ Im unserem Wiki findet Ihr noch einige [[Hinweise zur Suche|Hinweise zur Suche]]
 Neben Tests zur Ausleihe gibt es auch **Testhefte**, die in anderen Projekten übrig geblieben sind und die gerne verwendet werden können. Hier findet Ihr eine 
 [📄 Übersicht über verfügbare Testhefte](https://cloud.dipf.de/s/orD3eR7yrwM17IM).
    
-Wir haben euch eine Reihe von Informationen zu [[Suche]], [[Ausleihe]] und [[Rückgabe]] zusammengestellt. Falls etwas entliehen ist, das Ihr gerne hättet, könnt Ihr im REDCap-Eintrag nachschauen, wer es entliehen hat und Euch direkt bei der Person melden. Oder Ihr schreibt eine E-Mail an Annett Wilde. Falls etwas nicht im Bestand vorhanden ist, gibt es meist die Möglichkeit, das anzuschaffen. Auch dann genügt eine kurze E-Mail an Annett Wilde. 
+Wir haben euch eine Reihe von Informationen zu [[Suche|Hinweise zur Suche]], [[Ausleihe]] und [[Rückgabe]] zusammengestellt. Falls etwas entliehen ist, das Ihr gerne hättet, könnt Ihr im REDCap-Eintrag nachschauen, wer es entliehen hat und Euch direkt bei der Person melden. Oder Ihr schreibt eine E-Mail an Annett Wilde. Falls etwas nicht im Bestand vorhanden ist, gibt es meist die Möglichkeit, das anzuschaffen. Auch dann genügt eine kurze E-Mail an Annett Wilde. 
 
 Nützliche Links zum Thema Tests und Testverfahren:   
 - [🔗 Hogrefe-Testzentrale](https://www.testzentrale.de/)  
