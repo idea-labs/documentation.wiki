@@ -4,7 +4,7 @@ Die Testothek befindet sich in der Bibliothek im 1. OG. Sie ist abgeschlossen, a
 
 Für die Suche im Testotheksbestand haben wir eine extra Webseite erstellt, wo Ihr im Testotheksbestand suchen könnt: 
 
-**[🔗 Die Testothek auf Shinyapps](https://idea-labs.shinyapps.io/idea_testothek/)**.
+**[🔗 Die Testothek auf Shinyapps](https://idea-labs.shinyapps.io/idea_testothek/)**
 
 > Bitte die Suchseite immer schließen, sobald Ihr fertig seid, da unser Zeitkontingent für die Nutzung der Seite begrenzt ist!
 
