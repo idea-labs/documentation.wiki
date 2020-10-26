@@ -2,7 +2,7 @@
 
 # Linksammlung zu Stimulus-Datenbanken
 
-Über Hinweise, wie diese Seite ergänzt werden kann, würden wir uns freuen; gern per E-Mail an [Sebastian Korinth](mailto:korinth@dipf.de).
+Über Hinweise, wie diese Seite ergänzt werden kann, würden wir uns freuen; gern per E-Mail an [✉️ Sebastian Korinth](mailto:korinth@dipf.de).
 
 
 

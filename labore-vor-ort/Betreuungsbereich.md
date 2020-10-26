@@ -9,11 +9,11 @@ Im Betreuungsbereich gibt es zwei Hinweisblätter, einmal zur Nutzung der **Milc
 Bei Problemen oder Fragen könnt ihr uns jederzeit ansprechen: 
 
 Annett Wilde   
-[annett.wilde@dipf.de](mailto:annett.wilde@dipf.de)  
-T: 24708 878
+✉️ [annett.wilde@dipf.de](mailto:annett.wilde@dipf.de)  
+📞 069 24708 878
 
 Filip Marinkovic  
-[marinkovic@dipf.de](mailto:marinkovic@dipf.de)  
-T: 24708 805
+✉️ [marinkovic@dipf.de](mailto:marinkovic@dipf.de)  
+📞 069 24708 805
 
 
