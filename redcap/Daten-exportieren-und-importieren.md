@@ -1,13 +1,13 @@
-## Generelle Hinweise für den Export und Import von Daten
+## 1. Generelle Hinweise für den Export und Import von Daten
 
 ### CSV-Format
 Die Daten werden im CSV-Format exportiert. Falls Ihr Daten auch wieder importieren wollt, muss das CSV-Format unbedingt beibehalten werden. 
 
 ### Trennzeichen (Delimiter) in Excel und Libre-Office 
 Wenn Ihr mit Excel arbeitet, muss sowohl beim Export als auch beim Import von Daten als Trennzeichen (Delimiter) für die CSV-Datei **"Semikolon"** eingestellt werden. Wie das geht, haben wir in der Anleitung weiter unten beschrieben. Wird eine exportierte Datei nicht richtig angezeigt oder erhaltet Ihr beim Import einer Datei eine Fehlermeldung, liegt das in den meisten Fällen daran, dass versehentlich ein anderes Trennzeichen (z.B. Komma) eingestellt wurde.   
-Wenn Ihr diese Probleme vermeiden wollt, empfehlen wir, statt Excel die frei verfügbaren Software [🔗 Libre Office](https://de.libreoffice.org) zu benutzen. Dort müsst Ihr die voreingestellten Trennzeichen nicht verändern, es passiert aber auch nichts, wenn Ihr versehentlich etwas anderes einstellt. 
+Wenn Ihr diese Probleme vermeiden wollt, empfehlen wir, **statt Excel die frei verfügbaren Software [🔗 Libre Office](https://de.libreoffice.org)** zu benutzen. Dort müsst Ihr die voreingestellten Trennzeichen nicht verändern, es passiert aber auch nichts, wenn Ihr versehentlich etwas anderes einstellt. 
 
-## Daten exportieren
+## 2. Daten exportieren
 REDCap bietet die Möglichkeit, die erhobenen Daten zu exportieren, um
 mit ihnen in z.B. in Excel oder SPSS weiter zu arbeiten. Das Interface, um
 Daten zu exportieren findet Ihr auf der linken Seite unter dem Menüpunkt
@@ -38,7 +38,7 @@ Beim Export der Rohdaten wird in der CSV-Datei unter der entsprechenden
 Variable 0 oder 1 gespeichert. Exportiert Ihr Labels, wird „ja“ oder
 „nein“ exportiert. Der Export von Rohdaten ist sinnvoll, wenn Ihr mit den Daten in einem Statistikprogramm weiterarbeiten wollt. Zwingend notwendig ist der Export von Rohdaten, wenn Ihr die Daten nach Ergänzungen / Änderungen wieder importieren wollt. Gerade in Projekten zu organisatorischen Zwecken kann aber auch der Export von Labels sinnvoll sein. 
 
-## Daten importieren  
+## 3. Daten importieren  
 Mit REDCap könnt Ihr Daten aus einer Excel-Tabelle hochladen, welche
 dann in den dazugehörigen Variablen und dem entsprechenden Record
 eingetragen werden. Damit habt Ihr die Möglichkeit, außerhalb von REDCap entstandene Daten in REDCap zu speichern. Zur Import-Oberfläche
@@ -96,7 +96,7 @@ und der Import wird abgebrochen.
 entscheiden, welche Daten gespeichert werden sollen.
 
 
-## Instrumente als Zip herunterladen und zwischen Projekten verschieben
+## 4. Instrumente als Zip herunterladen und zwischen Projekten verschieben
 
 REDCap bietet die Möglichkeit, ein komplettes Instrument als Zip
 herunter zu laden. Gleichzeitig ist es möglich, ein Instrument als Zip in
