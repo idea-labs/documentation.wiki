@@ -22,4 +22,4 @@ Zum Einloggen benötigt Ihr Euren persönlichen HRZ-Account bestehend aus Benutz
 - Wichtig: Zum Verlassen der Tiefgarage die gelben Treppenhäuser nutzen (Ausgang auf die Max-Horkheimer-Straße).   
 
 
-Bei Problemen wendet Euch bitte an [✉️ Annett Wilde](mailto:annett.wilde@dipf.de). 
+Bei Problemen wendet Euch bitte an [👤 Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde). 

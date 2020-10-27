@@ -5,7 +5,7 @@ Für die Nutzung der Laborleihschlüssel gelten folgende Regeln. Darüber bitte 
 * Die Projektleitung muss jederzeit wissen, bei wem sich jeder Leihschlüssel befindet, den das Projekt erhalten hat.  
 * Wenn jemand mittels eines Laborleihschlüssels das DIPF-Gebäude betritt, darf dieses nur zum Zwecke von Testungen und Projektarbeit erfolgen, und die Person darf sich auch nur im Laborbereich und/oder Projekträumen aufhalten.  
 * Es dürfen ausschließlich Testpersonen und deren Begleitung sowie andere Mitarbeiterinnen und Mitarbeiter des selben Projekts ins Gebäude gelassen werden.  
-* Der Verlust eines Schlüssels ist sofort an Annett Wilde und Björn Rump zu melden.  
+* Der Verlust eines Schlüssels ist sofort an [👤 Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde) und [👤 Björn Rump](http://www.idea-frankfurt.eu/de/mitarbeiter/rump) zu melden.  
 * Bei Ende der Labornutzung sind die Schlüssel unaufgefordert zurückzugeben.  
 
 Außerdem ist zu beachten, dass die Schlüssel einmal pro Woche am Eingang aktiviert werden müssen. 

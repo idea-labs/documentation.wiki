@@ -30,7 +30,7 @@ Die GitHub-Vorschau fügt den relativen "a href"-Links noch ein "Home" hinzu (z.
 
 
 ## Kontakt   
-Wenn Ihr ein Angebot der IDeA-Labore nutzen wollt (egal ob Ihr REDCap oder die Laborräume nutzen oder nur etwas ausleihen wollt) wendet Euch an [✉️ Annett Wilde](mailto:annett.wilde@dipf.de).
+Wenn Ihr ein Angebot der IDeA-Labore nutzen wollt (egal ob Ihr REDCap oder die Laborräume nutzen oder nur etwas ausleihen wollt) wendet Euch an [👤 Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde).
 
 
 ## Das Laborteam

@@ -27,4 +27,4 @@
 
 **Absage von Testterminen**  
 * Falls Ihr einen Testtermin absagen müsst: bitte möglichst lange im vorraus und nach Möglichkeit telefonisch und nicht per E-Mail.    
-* Falls Ihr sehr kurzfristig absagen müsst und nur eine Emailadresse habt: entweder dafür sorgen, dass trotzdem jemand da ist und die Person nicht umsonst warten muss (falls Ihr im Testraum seid, Tür offen lassen) oder sagt am Empfang des DIPF (extern: 24708-0, intern 100) Bescheid, sodass die DIPF-Mitarbeiter*in dort es an die Versuchspersonen weitergeben kann.
+* Falls Ihr sehr kurzfristig absagen müsst und nur eine Emailadresse habt: entweder dafür sorgen, dass trotzdem jemand da ist und die Person nicht umsonst warten muss (falls Ihr im Testraum seid, Tür offen lassen) oder sagt am Empfang des DIPF (extern: 📞 069/24708-0, intern: 100) Bescheid, sodass die DIPF-Mitarbeiter*in dort es an die Versuchspersonen weitergeben kann.
