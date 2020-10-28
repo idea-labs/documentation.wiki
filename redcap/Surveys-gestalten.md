@@ -129,13 +129,6 @@ Wenn man hier "No" einstellt, wird der Text nicht mehr angezeigt. Den deutschen 
 
 Zum Schluss noch ein Hinweis zur Verwendung dieser Funktion: Ihr solltet dieses Feature nur vorsichtig einsetzen, und zwar nur dann, wenn die Variable wirklich ausgefüllt werden **muss**, weil ansonsten der Fragebogen nicht sinnvoll bearbeitet werden kann. Ansonsten ist es eher kontraproduktiv, aus zwei Gründen: Zum einen kann es bei den Proband&ast;innen Reaktanz auslösen, zum Ausfüllen einer Variable quasi "gezwungen" zu werden und die weitere Bearbeitung des Fragebogens gefährden. Zum anderen erscheint beim Nichtausfüllen eine voreingestellte Warnung auf Englisch, die unter Umständen dann wieder extra erklärt werden muss oder die Teilnehmenden verwirrt.
 
-### Gestaltung von Antwortoptionen bei Multiple-Choice-Fragen
-Momentan gibt es keine Möglichkeit, die Antwortalternativen bei Multiple-Choice-Fragen zu formatieren. Es ist lediglich möglich, zwischen Antworten   Absätze (&lt;BR&gt;) einzubauen. So könnt Ihr bestimmte Gruppen von Alternativen räumlich gruppieren. Bei "Custom Alignment" muss dafür „horizontal“ ausgewählt werden.  
 
-Antwortalternativen im Variableneditor:  
-[[images/survey1.png]]  
-
-Antwortalternativen im Survey:    
-[[images/survey2.png]]  
 
 
