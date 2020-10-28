@@ -22,3 +22,5 @@
 -  [[Reports erstellen|Reports-erstellen]]  
 - [[Record Status Dashboard]]   
 - [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-umstrukturieren]]
+
+[\[Wiki-Suche\]](https://github.com/idea-labs/documentation/search?q=&type=Wikis)
