@@ -9,7 +9,7 @@ Hinweise zu **Dokumenten in Nextcloud**(📄): Ihr könnt die Dokumente gern her
 *  [[Betreuungsbereich]]   
 *  [[Laborleihschlüssel]]   
 *  [[Empfang von Versuchspersonen|Empfang-von-Versuchspersonen]]  
-*  [📄 Corona-Schutzmaßnahmen](https://cloud.dipf.de/s/Qm8b5foeAboxQxE) bei Labortestungen. Diese Schutzmaßnahmen sind unbedingt einzuhalten. 
+*  [📄 Corona-Schutzmaßnahmen](https://cloud.dipf.de/s/Qm8b5foeAboxQxE) bei Labortestungen **(Nur für den internen Gebrauch)**. Diese Schutzmaßnahmen sind unbedingt einzuhalten. 
 
 **Anfahrt, Parken und Zugang zum DIPF:**  
 * [📄 Anfahrtsbeschreibung](https://cloud.dipf.de/s/co6o4x5ATwXwBjt)   
