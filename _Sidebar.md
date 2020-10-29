@@ -5,4 +5,4 @@
 * [[REDCap]]
 * [[Testothek]]
 
-[\[🔍 Wiki-Suche\]](https://github.com/idea-labs/documentation/search?q=&type=Wikis)
+[🔍 Wiki-Suche](https://github.com/idea-labs/documentation/search?q=&type=Wikis)
