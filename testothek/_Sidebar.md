@@ -5,4 +5,4 @@
 * [[Rückgabe]]
 * [[Neuzugänge|Neu-in-der-Testothek]]
 
-[🔍 Wiki-Suche](https://github.com/idea-labs/documentation/search?q=&type=Wikis)
+[🔍 Wiki-Suche](https://redcap.link/a5kq9kcq)
