@@ -1,0 +1,1 @@
+Dummy file in original "lab-documentation"-Ordner, um Zombie-Eintrag aus Wiki-Suche zu löschen.
