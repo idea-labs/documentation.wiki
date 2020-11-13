@@ -58,7 +58,9 @@ Leere Zeilen vergrößern das dargestellte Feld
 
 Tabellen und/oder längere Texte sehen als eingefügtes Bild oft
 ansprechender aus. Sollte Euer Text in einem „Descriptive Text"-Feld
-nicht ansprechend aussehen, fügt ihn stattdessen als Abbildung ein.
+nicht ansprechend aussehen, fügt ihn stattdessen als Abbildung ein. Um Bilder oder Videos einzufügen, wählt Ihr als Fieldtyp ebenfalls "Descriptive Text" aus. Ihr könnt dann unten rechts ein Bild hochladen. Damit es im Fragebogen direkt angezeigt wird, die Option "Inline Image" auswählen. 
+
+[[images/editsurvey5.png]]
 
 In manchen Fällen hilft auch das Einfügen von Symbolen, um Euren Survey
 ansprechender zu gestalten.
