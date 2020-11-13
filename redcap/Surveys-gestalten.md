@@ -38,11 +38,11 @@ Um dem **gesamten Instrument** ein Layout zuzuweisen, gibt es im Online Designer
 Über das Feld „Beginn New Section" könnt Ihr neue Absätze in Euren
 Survey einbauen. 
 
-[[images/survey_newsection.png]]
+[[images/editsurvey1.png]]
 
 In den Survey Settings könnt Ihr einstellen, ob der gesamte Survey auf einer Seite angezeigt oder pro Abschnitt eine neue Seite angezeigt wird: 
 
-[[images/survey_newsection1.png]]
+[[images/editsurvey2.png]]
 
 ### „Descriptive Text"-Felder ohne Inhalt oder mit leere Zeilen einfügen
 
@@ -50,9 +50,9 @@ In den Survey Settings könnt Ihr einstellen, ob der gesamte Survey auf einer Se
 ein leeres Feld den Fragebogen auf oder wirkt ästhetisch ansprechender.
 Leere Zeilen vergrößern das dargestellte Feld
 
-[[images/survey_descriptive_blank.png]]
+[[images/editsurvey3.png]]
 
-[[images/survey_descriptive_tripleblank.png]]
+[[images/editsurvey4.png]]
 
 ### Mit Bildern arbeiten  
 
@@ -65,19 +65,19 @@ nicht ansprechend aussehen, fügt ihn stattdessen als Abbildung ein. Um Bilder o
 In manchen Fällen hilft auch das Einfügen von Symbolen, um Euren Survey
 ansprechender zu gestalten.
 
-[[images/survey_image_symbol.png]]
+[[images/editsurvey6.png]]
 
 ### Zu lange Matrizen vermeiden  
 
 Fragebögen mit Antworten im gleichen Antwortformat können als Matrix dargestellt werden (Zur Erstellung statt "Add Variable" "Add Matrix of Fields" anklicken). Es werden dann einzelne Variablen für einen Fragebogen angelegt, die Antwortalternativen müssen jedoch nur einmal angelegt werden und werden nur einmal angezeigt. 
 
-[[images/survey_matrix2.png]]
+[[images/editsurvey7.png]]
 
 Vermeidet jedoch, dass die Matrix zu lange wird. Ab einer gewissen Länge müssen die
 Teilnehmenden scrollen und die Überschrift sowie Ankreuzoptionen sind
 bei den unteren Fragen nicht mehr sichtbar.
 
-[[images/survey_matrix_err.png]]
+[[images/editsurvey8.png]]
 
 Teilt dann lieber die Matrix auf, damit zu jeder Frage immer
 die Antwortoptionen angezeigt werden.
@@ -87,13 +87,13 @@ die Antwortoptionen angezeigt werden.
 Haben eine Frage und/oder ihre Antwortoptionen viel Text,
 wird der Text gequetscht bzw. über mehrere Zeilen angezeigt.
 
-[[images/survey_text_err.png]]
+[[images/editsurvey9.png]]
 
 Ordnet die Antworten in diesem Fall links und vertikal (Left/Vertical
 (LV)) an. Auf die Art werden sie auf allen Geräten am attraktivsten
 angezeigt.
 
-[[images/survey_text_alt.png]]
+[[images/editsurvey10.png]]
 
 Gleiches gilt für Matrizen. Sind die Fragen und/oder Antwortoptionen
 sehr textintensiv, wirkt die Matrix sehr gequetscht. Zieht an der Stelle
@@ -109,21 +109,21 @@ korrekt. Auto-Numbering sollte deshalb nur genutzt werden, wenn keine Branching 
 ### Ausfüllen einer Variable erzwingen  
 Wenn Ihr eine Variable erstellt, könnt ihr einstellen, dass diese ausgefüllt werden **muss**, indem Ihr bei "Required" "Yes" anklickt. 
 
-[[images/survey_required1.png]]
+[[images/editsurvey11.png]]
 
 Die Variable sieht im Survey dann so aus: 
 
-[[images/survey_required2.png]]
+[[images/editsurvey12.png]]
 
 Wird sie nicht ausgefüllt, erscheint folgender Text: 
 
-[[images/survey_required3.png]]
+[[images/editsurvey13.png]]
 
 
 
 Wenn Ihr die Required-Funktion benutzt, besteht die Möglichkeit, die Warnung "Must Provide Value" im Survey auszublenden und durch einen deutschen Text (z.B. "Feld darf nicht leer sein" oder "Feld muss ausgefüllt werden") zu ersetzen. Dafür öffnet man die Survey Settings im Online Designer, hier findet man unter "Survey Customizations" die entsprechende Einstellung: 
 
-[[images/survey_required4.png]]
+[[images/editsurvey14.png]]
 
 Wenn man hier "No" einstellt, wird der Text nicht mehr angezeigt. Den deutschen Text kann man direkt in der Variable z.B. in der „Field note“ im Online Designer eintragen, sodass die Proband&ast;innen trotzdem darauf hingewiesen werden, dass diese Variable ausgefüllt werden muss. 
 
