@@ -1,13 +1,28 @@
 Wir listen hier auf, was seit dem letzten Update neu in REDCap ist und was es an zukünftigen Neuerungen gibt. Die Auswahl ist eher selektiv und danach gerichtet, was uns interessant erscheint. Es kann also gut sein, dass Ihr Neuerungen entdeckt, die hier nicht aufgelistet sind. Aber vielleicht ist auch in dieser Liste für Euch etwas dabei. Probiert es aus!
 
-### Coming soon (beim nächsten Update)
-Version 10.4.0 
+## Coming soon (beim nächsten Update)
 
+### Version 10.5.0
+
+**New special functions:** left(), right(), mid(), length(), find(), trim(), upper(), lower(), and concat(). These nine new functions can be specifically used when dealing with text values and may be especially useful when using them in conjunction with the @CALCTEXT action tag. To learn more and to see some practical examples of their usage, click the blue 'Special Functions' button in the Online Designer in any project.
+
+* **_left_**_(text, number of characters)_\- Returns the leftmost characters from a text value. For example, left(\[last\_name\], 3) would return 'Tay' if the value of \[last\_name\] is 'Taylor'.
+* **_right_**_(text, number of characters)_\- Returns the rightmost characters from a text value. For example, right(\[last\_name\], 4) would return 'ylor' if the value of \[last\_name\] is 'Taylor'.
+* **_length_**_(text)_\- Returns the number of characters in a text string. For example, length(\[last\_name\]) would return '6' if the value of \[last\_name\] is 'Taylor'.
+* **_find_**_(needle, haystack)_\- Finds one text value within another. Is case insensitive. The "needle" may be one or more characters long. For example, find('y', \[last\_name'\]) would return '3' if the value of \[last\_name\] is 'Taylor'. The value '0' will be returned if "needle" is not found within "haystack".
+* **_mid_**_(text, start position, number of characters)_\- Returns a specific number of characters from a text string starting at the position you specify. The second parameter denotes the starting position, in which the beginning of the text value would be '1'. The third parameter represents how many characters to return. For example, mid(\[last\_name\], 2, 3) would return 'AYL' if the value of \[last\_name\] is 'TAYLOR'.
+* **_concat_**_(text,text,...)_\- Combines/concatenates the text from multiple text strings into a single text value. For example, concat(\[first\_name\], ' ', \[last\_name\]) would return something like 'Rob Taylor'. Each item inside the function must be separated by commas. Each item might be static text (wrapped in single quotes or double quotes), a field variable, or a Smart Variable.
+* **_upper_**_(text)_\- Converts text to uppercase. For example, upper('John Doe') will return 'JOHN DOE'.
+* **_lower_**_(text)_\- Converts text to lowercase. For example, lower('John Doe') will return 'john doe'.
+* **_trim_**_(text)_\- Removes any spaces from both the beginning and end of a text value. For example, trim(' Sentence with spaces on end. ') will return 'Sentence with spaces on end.'.
+
+### Version 10.4.0 
 
 **New action tag: @CALCDATE** - Performs a date calculation by adding or subtracting a specified amount of time from a specified date or datetime field and then provides the result as a date or datetime value - e.g., @CALCDATE([visit_date], 7, 'd'). The first parameter inside the @CALCDATE() function should be a text field with date, datetime, or datetime_seconds validation, in which you may specify (if needed) the event and repeating instance - e.g., @CALCDATE([baseline_event][visit_date], 7, 'd'). The second parameter represents the offset number amount that should be added or subtracted. It can be a decimal number or integer. Tip: To subtract (i.e., go backwards in time), use a negative number. The third parameter represents the units of the offset amount, which will be represented by the following options: 'y' (years, 1 year = 365.2425 days), 'M' (months, 1 month = 30.44 days), 'd' (days), 'h' (hours), 'm' (minutes), 's' (seconds). The unit option must be wrapped in quotes or apostrophes. NOTE: Both the source field and the result field must be a text field with date, datetime, or datetime_seconds validation. It is important to realize that a field with @CALCDATE will not be editable on the survey page or data entry form, and the field will function almost exactly like a normal calculated field, in which its value may get updated via a data import, when running Data Quality rule H, or in real-time during normal data entry on a form or survey.  
 
 **New action tag: @CALCTEXT** - Evaluates logic that is provided inside a @CALCTEXT() function and outputs the result as text, typically performed with an if(x,y,z) function - e.g., @CALCTEXT(if([gender]='1', 'male', 'female')). NOTE: It is important to realize that a field with @CALCTEXT will not be editable on the survey page or data entry form, and the field will function almost exactly like a normal calculated field, in which its value may get updated via a data import, when running Data Quality rule H, or in real-time during normal data entry on a form or survey. If desired, it is possible to return the value as a number - e.g., @CALCTEXT(if([age] >= 18, 'adult', 5*[other_field])).
 
+## Bereits bei uns verfügbare neue Funktionen
 
 ### Update vom 12.10.2020, Version 10.3.6
 **New ”Keep the Survey Queue hidden from participants?” setting** in the “Set up Survey Queue” dialog on the Online Designer : This setting will keep the Survey Queue table hidden from participants, and will force Auto Start to be enabled for all queue-activated surveys. This is useful if users wish to use the Survey Queue to automatically guide survey participants to the next survey without displaying the queue of surveys.
