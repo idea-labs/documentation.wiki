@@ -1,6 +1,8 @@
 
 ### Tests
 
+Lenhart, J., Segerer, R., Marx, P. & Schneider, W. (2020). Fehleridentifikationstest - Rechtschreibung für neunte und zehnte Klassen. Göttingen, Germany: Hogrefe.
+
 Schaupp, H., Lenart, F. & Holzer, N. (2020). Eggenberger Rechentest 4+.
 Diagnostikum für Dyskalkulie für das Ende der 4. Schulstufe bis Ende der 6. Schulstufe. Göttingen, Germany: Hogrefe.
 
@@ -13,8 +15,6 @@ Jack, M. (2007). Fragebogen zur ERfassung von Reessourcen und Selbstmanagementsf
 Kubinger, K. D., Hagenmüller, B. (2019). Gruppentest zur Erfassung der Intelligenz auf Basis des AID. Göttingen, Germany: Hogrefe
 
 Achenbach, T. M., & Rescorla, L. A. (2001). Manual for the ASEBA School-Age Forms & Profiles.  Burlington, VT: University of Vermont, Research Center for Children, Youth, & Families.
-
-Wechsler, D.  (2014). Wechsler Intelligence Scale for Children - Fifth Edition - Integrated. Bloomington, MN: Pearson. 
 
 Wechsler, D. (2009). Wechsler Individual Achievement Test (3rd ed.). Bloomington, MN: Pearson.
 
@@ -29,4 +29,4 @@ Breaux, K. (2018). WIAT-III Dyslexia Index Scores Manual. Bloomington, MN: Pears
 Müller, B., Richter, T., & Otterbein-Gutsche, G. (2020). Lesen mit Willy Wortbär - Ein silbenbasiertes Training zur Förderung der Worterkennung beim Lesen. Göttingen: Hogrefe.
 
 
-*(Stand: September, 2020)*
+*(Stand: November, 2020)*
