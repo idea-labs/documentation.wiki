@@ -1,1 +1,0 @@
-Dummy file, um dessen Zombie-Doppeleintrag aus Wiki-Suche zu entfernen.
