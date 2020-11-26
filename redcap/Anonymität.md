@@ -1,4 +1,3 @@
-## In Bearbeitung ##
 
 Im Folgenden geht es darum, welche Möglichkeiten es gibt, Daten in REDCap anonym zu erheben. Wir haben dabei absteigend nach dem Grad der Anonymität sortiert. 
 
