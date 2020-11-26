@@ -17,6 +17,7 @@
 **Projekte durchführen**  
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]  
 - [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]  
+- [[Anonymität in Surveys|Anonymität]]    
 - [[Daten exportieren und importieren|Daten-exportieren-und-importieren]]    
 -  [[Double Data Entry|Double-Data-Entry]]   
 -  [[Reports erstellen|Reports-erstellen]]  

@@ -8,7 +8,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 
 ## Themen   
 **Getting Started**  
-- Als neuer Nutzer einloggen   
+- Als neue&ast;r Nutzer&ast;in einloggen   
 - [[Startseite]]  
 - [[Dual Authentification|Dual-Authentification]] 
  
@@ -26,8 +26,9 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - [[Status des Projekts: Development und Production|Development-and-Production]]  
 
 **Projekte durchführen**  
-- [[Nutzung von Surveys (Online-Fragebogen)|Surveys]] 
-- [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]
+- [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]   
+- [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]    
+- [[Anonymität in Surveys|Anonymität]]  
 - [[Daten exportieren und importieren|Daten exportieren-und-importieren]]   
 -  Dateneingabe mit dem Data Entry Form  
 - [[Double Data Entry|Double-Data-Entry]]  
