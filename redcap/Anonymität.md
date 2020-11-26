@@ -3,12 +3,12 @@ Im Folgenden geht es darum, welche Möglichkeiten es gibt, Daten in REDCap anony
 
 ## Anonymität, gleicher Link für alle 
 
-Wenn Ihr Daten komplett anonym und ohne Rückschluss auf die Person (und ohne mögliche Zuordnung zu einer E-Mail-Adresse) nutzen wollt, verwendet Ihr den Public-Survey-Link. Ihr könnt ihn kopieren und per Email verschicken. Sofern im Fragebogen keine persönlichen Angaben erhoben werden, sind die Records dann komplett anonym. Ihr könnt den von REDCap vorgegebenen Link-Namen verwenden, einen kurzen Link erstellen oder den Link selbst benennen (Create Custom Survey Link). Ein Nachteil dieser Methode ist, dass theoretisch die gleiche Person einen Fragebogen mehrfach ausfüllen kann. 
+Wenn Ihr Daten komplett anonym und ohne Rückschluss auf die Person (ohne mögliche Zuordnung zu einer E-Mail-Adresse) nutzen wollt, verwendet Ihr den Public-Survey-Link. Ihr könnt ihn kopieren und per Email verschicken. Sofern im Fragebogen keine persönlichen Angaben erhoben werden, sind die Records dann komplett anonym. Ihr könnt den von REDCap vorgegebenen Link-Namen verwenden, einen kurzen Link erstellen lassen oder den Link selbst benennen (Create Custom Survey Link). Ein Nachteil dieser Methode ist, dass theoretisch die gleiche Person einen Fragebogen mehrfach ausfüllen kann. 
 
 [[images/anonym1.png]]
 
 ## Anonymität, individueller Link
-Statt jeder Person den gleichen Link zu schicken könnt Ihr auch jeder Person einen individuellen Link schicken, der auf der Systemebene von REDCAap mit jeweils einer E-Mail-Adresse verknüpft ist. Dafür benötigt Ihr die E-Mail-Adressen Eurer Teilnehmer*innen. Ihr geht auf den Reiter "Participant List" und fügt dort über "Add Participants" die E-Mail-Adressen hinzu. Mit "Compose Survey Inivtations" könnt Ihr eine Einladungsmail erstellen, die an jede Person ihren individuellen Link schickt.
+Statt jeder Person den gleichen Link zu schicken könnt Ihr auch jeder Person einen individuellen Link schicken, der auf der Systemebene von REDCAap mit jeweils einer E-Mail-Adresse verknüpft ist. Dafür benötigt Ihr die E-Mail-Adressen Eurer Teilnehmer*innen. Ihr geht auf den Reiter "Participant List" und fügt dort über "Add Participants" die E-Mail-Adressen hinzu. Mit "Compose Survey Invitations" könnt Ihr eine Einladungsmail erstellen, die an jede Person ihren individuellen Link schickt.
 
 [[images/anonym2.png]]
 
