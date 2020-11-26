@@ -38,6 +38,8 @@ Beim Export der Rohdaten wird in der CSV-Datei unter der entsprechenden
 Variable 0 oder 1 gespeichert. Exportiert Ihr Labels, wird „ja“ oder
 „nein“ exportiert. Der Export von Rohdaten ist sinnvoll, wenn Ihr mit den Daten in einem Statistikprogramm weiterarbeiten wollt. Zwingend notwendig ist der Export von Rohdaten, wenn Ihr die Daten nach Ergänzungen / Änderungen wieder importieren wollt. Gerade in Projekten zu organisatorischen Zwecken kann aber auch der Export von Labels sinnvoll sein. 
 
+Wenn Ihr in Excel mit den Daten weiterarbeiten wollt, haben wir hier noch einen Tipp, wie man Text (z.B. Literaturangaben) aus [[einer Zelle auf mehrere Zellen verteilen|Text-auf-Spalten-verteilen]] kann.
+
 ## 3. Daten importieren  
 Mit REDCap könnt Ihr Daten im CSV-Format hochladen, welche
 dann in die dazugehörigen Variablen und dem entsprechenden Record
