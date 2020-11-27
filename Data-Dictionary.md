@@ -14,12 +14,12 @@ Achtet des weiteren darauf, **immer im CSV-Format zu speichern** (Ihr werdet bei
 
 [🔗 Hier](https://redcap.idea-frankfurt.eu/redcap/redcap_v9.9.1/Design/data_dictionary_demo_download.php) findet Ihr eine Beispielsdatei, in der eine *mögliche* Formatierung eines Data Dictionarys dargestellt ist. Das Data Dictionary findet Ihr im "Project Setup" unter dem Punkt "Design your data collection instruments & enable your surveys".
 
-[[images/datadictionary1.png]]
+[[images|datadictionary1.png]]
 
 ## Felder
 Um einen Eintrag im Data Dictionary vorzunehmen, werden mindestens vier Felder benötigt, bei bestimmten Fragearten auch mehr (beispielsweise der "Matrix Group Name", bei Fragen die in einer Matrix dargestellt werden sollen oder die Antwortmöglichkeiten bei Multiple Choice Fragen).
 
-[[images/datadictionary2.png]]
+[[images|datadictionary2.png]]
 
 ### Variable / Field Name  
 Als erstes muss der Variablenname eingegeben werden. Jeder Variablenname darf nur einmal im Projekt vergeben werden und darf nur aus Kleinbuchstaben, Zahlen und Unterstrichen bestehen. Der Variablenname wird zur eigenen Datenbearbeitung angelegt. Er wird nicht im Projekt dargestellt. 
