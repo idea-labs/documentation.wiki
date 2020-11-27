@@ -17,14 +17,14 @@ Achtet des weiteren darauf, **immer im CSV-Format zu speichern** (Ihr werdet bei
 [[images/datadictionary1.png]]
 
 ## Felder
-Um einen Eintrag im Data Dictionary vorzunehmen, werden mindestens vier Felder benötigt, bei bestimmten Fragearten auch mehr (beispielsweise der "Matrix Group Name", bei Fragen die in einer Matrix dargestellt werden sollen oder die Antwortmöglichkeiten bei Multiple Choice Fragen).
+Um einen Eintrag im Data Dictionary vorzunehmen, werden mindestens vier Felder benötigt, bei bestimmten Fragearten auch mehr (beispielsweise der "Matrix Group Name", bei Fragen die in einer Matrix dargestellt werden sollen oder die Antwortmöglichkeiten bei Multiple Choice Fragen). Da Ihr hier eine Menge Fehler machen könnt, ist es sinnvoll, zuerst ein paar Variablen im Online Designer anzulegen und dann im Data Dictionary mit diesen Variablen durch Kopieren weiter zu arbeiten. 
 
 [[images/datadictionary2.png]]
 
 ### Variable / Field Name  
 Als erstes muss der Variablenname eingegeben werden. Jeder Variablenname darf nur einmal im Projekt vergeben werden und darf nur aus Kleinbuchstaben, Zahlen und Unterstrichen bestehen. Der Variablenname wird zur eigenen Datenbearbeitung angelegt. Er wird nicht im Projekt dargestellt. 
 
-Wichtig ist, dass sich die erste Variable im Projekt auf die Namen bzw. die Nummerierung der Einträge beziehen muss. Sie muss von daher als Textfeld formatiert sein, sodass entweder die Namen manuell eingegeben werden können oder  Redcap eine automatische Nummerierung durchführen kann. Das "field label" (s.u.) kann hier jedoch beliebig festgelegt werden.
+Wichtig ist, dass die erste Variable im Projekt die Record-ID sein muss. Sie muss als Textfeld formatiert sein, sodass entweder die Namen manuell eingegeben werden können oder Redcap eine automatische Nummerierung durchführen kann. Das "Field Label" (s.u.) kann hier jedoch beliebig festgelegt werden.
 
 Variablennamen sollten im Nachhinein nur mit größter Vorsicht geändert werden um Datenverlust zu vermeiden. Wenn ein Variablenname im Data Dictionary geändert wird, wertet Redcap dies als **Löschen** der alten Variable und als Erstellen einer neuen. Dadurch werden die Daten, die unter der alten Variable gesammelt wurden, ebenfalls gelöscht. Deshalb ist es wichtig, in den [[Productionmodus|Development and Production]] zu wechseln, sobald echte Daten eingegeben werden. Das verhindert durch eine Zwischenüberprüfung, dass man durch Umbenennung einer Variable versehentlich Daten löscht.  
 
@@ -60,8 +60,8 @@ Alle anderen Felder sind optional auszufüllen, hier eine kurze Übersicht über
 * "Section Header" teilen das Instrument in Abschnitte mit Überschriften ein.
 * Mit "Field Notes" kann man unter dem Feld einen kleinen Text darstellen, beispielsweise um zusätzliche Erklärungen zu liefern.
 * Mittels "Text Validation" könnt Ihr vorgeben, dass der Text ein einem Feld ein bestimmtes Format haben soll. Zum Beispiel können hier numeric, integer oder date eingegeben werden. 
-* "Branching Logic" definiert unter welchen Umständen eine Frage angezeigt oder versteckt werden soll. Zur Erklärung der Logik die Redcap verwendet siehe den [🔗 Eintrag im Redcap FAQ](https://redcap.idea-frankfurt.eu/redcap/index.php?action=help&newwin=1#ss78).
-* Bei [[calculated Fields|Calculated-Fields]] ist darauf zu achten, dass Excelformeln von Redcap nicht erkannt werden. Unter dem Link im vorherigen Punkt erfahrt Ihr mehr über die Formatierung von calculated Fields.
+* "Branching Logic" definiert unter welchen Umständen eine Frage angezeigt oder versteckt werden soll. Am einfachsten ist es auch hier, ein paar Beispiele für Branching Logic im Online Designer anzulegen und davon ausgehend im Data Dictionary weiterzuarbeiten.
+* Bei [[calculated Fields|Calculated-Fields]] ist darauf zu achten, dass Excelformeln von Redcap nicht erkannt werden. 
 * Man kann ein Feld als benötigt festlegen, dafür einfach in der Spalte "Required Field?" ein "y" eingeben.
 
 ## Upload und Testen
