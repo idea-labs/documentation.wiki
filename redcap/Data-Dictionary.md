@@ -8,11 +8,12 @@ Eine weitere Möglichkeit, um das Projekt und die Instrumente zu bearbeiten, bie
 * Es ist einfach möglich, gleichzeitig mehrere Felder zu bearbeiten.
 
 **Ein wichtiger Hinweis, bevor Ihr mit dem Data Dictionary arbeitet:** Beim Upload des überarbeiteten Data Dictionary werden **ALLE** Instrumente und Felder überschrieben. Das bedeutet, Ihr solltet: 
-- nicht parallel mit Data Dictionary und Online Designer arbeiten, sondern immer nur in einem von beiden
-- wenn Ihr abwechselnd mit Data Dictionary und Online Designer arbeitet, immer das aktuelle Data Dictionary herunterladen.  
+- nicht parallel mit Data Dictionary und Online Designer arbeiten, sondern immer nur in einem von beiden.
+- wenn Ihr abwechselnd mit Data Dictionary und Online Designer arbeitet, immer das aktuelle Data Dictionary herunterladen.   
+
 Achtet des weiteren darauf, **immer im CSV-Format zu speichern** (Ihr werdet beim Speichern des Dokuments danach gefragt), ansonsten lässt sich das Data Dictionary nicht hochladen.
 
-[🔗 Hier](https://redcap.idea-frankfurt.eu/redcap/redcap_v9.9.1/Design/data_dictionary_demo_download.php) findet Ihr eine Beispielsdatei, in der eine *mögliche* Formatierung eines Data Dictionarys dargestellt ist. Das Data Dictionary findet Ihr im "Project Setup" unter dem Punkt "Design your data collection instruments & enable your surveys".
+In dieser [📄 Beispieldatei](https://redcap.idea-frankfurt.eu/redcap/redcap_v9.9.1/Design/data_dictionary_demo_download.php) ist ein mögliches Data Dictionary dargestellt. Das Data Dictionary findet Ihr im "Project Setup" unter dem Punkt "Design your data collection instruments & enable your surveys" oder in der linken Seitenleiste unter "Project Home and Design". 
 
 [[images/datadictionary1.png]]
 
@@ -26,7 +27,7 @@ Als erstes muss der Variablenname eingegeben werden. Jeder Variablenname darf nu
 
 Wichtig ist, dass die erste Variable im Projekt die Record-ID sein muss. Sie muss als Textfeld formatiert sein, sodass entweder die Namen manuell eingegeben werden können oder Redcap eine automatische Nummerierung durchführen kann. Das "Field Label" (s.u.) kann hier jedoch beliebig festgelegt werden.
 
-Variablennamen sollten im Nachhinein nur mit größter Vorsicht geändert werden um Datenverlust zu vermeiden. Wenn ein Variablenname im Data Dictionary geändert wird, wertet Redcap dies als **Löschen** der alten Variable und als Erstellen einer neuen. Dadurch werden die Daten, die unter der alten Variable gesammelt wurden, ebenfalls gelöscht. Deshalb ist es wichtig, in den [[Productionmodus|Development and Production]] zu wechseln, sobald echte Daten eingegeben werden. Das verhindert durch eine Zwischenüberprüfung, dass man durch Umbenennung einer Variable versehentlich Daten löscht.  
+Variablennamen sollten im Nachhinein nur mit größter Vorsicht geändert werden um Datenverlust zu vermeiden. Wenn ein Variablenname im Data Dictionary geändert wird, wertet Redcap dies als **Löschen** der alten Variable und als Erstellen einer neuen. Dadurch werden die Daten, die unter der alten Variable gesammelt wurden, ebenfalls gelöscht. Deshalb ist es wichtig, in den [[Produktionsmodus|Development and Production]] zu wechseln, sobald echte Daten eingegeben werden. Das verhindert durch eine Zwischenüberprüfung, dass man durch Umbenennung einer Variable versehentlich Daten löscht.  
 
 ### Form Name  
 Der "Form Name" ist das zweite benötigte Feld. Als Forms werden die Seiten bezeichnet, auf denen die Daten eingetragen werden, beispielsweise für Fragebögen oder Datenbanken. Es gelten die gleichen Zeichenbeschränkungen wie für Variablen. Die Reihenfolge der Form Names im Data Dictionary bestimmt die Reihenfolge, wie diese im Projekt angezeigt werden.
