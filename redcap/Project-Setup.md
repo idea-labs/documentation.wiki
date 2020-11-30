@@ -4,7 +4,7 @@ Wenn Ihr ein neues Projekt erstellt habt, wählt ihr aus den Reitern oben "Proje
 
 **Main Project Settings:** Hier könnt Ihr entscheiden, ob eure Studie längsschnittlich angelegt werden soll und ob Ihr Umfragen nutzen wollt. Falls das der Fall ist, jeweils auf "Enable" klicken. Außerdem könnt Ihr verschiedene Angaben zum Projekt ändern. 
 
-**Design your data collection instruments:** Dies ist sicher eines der wichtigsten Felder. Hier könnt Ihr direkt online eure Instrumente und Variablen erstellen ([[Online Designer]]) oder Ihr erstellt sie in einer Excel-Tabelle und ladet sie später hoch ([[Data Dictionary|Data-Dictionaries]]). Meist ist beim Anlegen der Instrumente eine Kombination aus Online Designer und Data Dictionary der beste Weg. 
+**Design your data collection instruments:** Dies ist sicher eines der wichtigsten Felder. Hier könnt Ihr direkt online eure Instrumente und Variablen erstellen ([[Online Designer]]) oder Ihr erstellt sie in einer Excel-Tabelle und ladet sie später hoch ([[Data Dictionary]]). Meist ist beim Anlegen der Instrumente eine Kombination aus Online Designer und Data Dictionary der beste Weg. 
 
 **Enable optional modules and customizations:** Hier könnt Ihr verschiedene Dinge einstellen, die das Arbeiten mit REDCap und den Überblick über eure Daten erleichtern. Einige nützliche Tricks stellen wir weiter unten vor. 
 
