@@ -16,7 +16,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - Ein neues Projekt starten  
 - [[Instrumente erstellen|Instrumente-erstellen]]
 - [[Online Designer|Online-Designer]]
-- Data Dictionary   
+- [[Data Dictionary|Data-Dictionary]]   
 - [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
 - [[User Rights und Rollen|User-Rights-und-Rollen]]   
 - [[Anlegen von Variablen|Anlegen-von-Variablen]]   
