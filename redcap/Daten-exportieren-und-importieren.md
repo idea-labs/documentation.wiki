@@ -56,7 +56,7 @@ Bei einem umfangreichen Import von Daten empfiehlt es sich, das Data
 Import Template herunter zu laden. Ihr erstellt damit eine Excel-Tabelle
 mit allen Variablen Eures Projektes. Diese Tabelle kann bei Bedarf
 direkt ausgefüllt werden und ohne zusätzliche Arbeitsschritte wieder in
-REDCap importiert werden. Ihr könnt auch nur eine Auswahl an Variablen / Records exportieren (siehe oben), Veränderungen und Ergänzungen vornehmen und diese veränderte Datei dann wieder hochladen. 
+REDCap importiert werden. Ihr könnt aber auch einen [[Report|Reports-erstellen]] mit einer Auswahl an Variablen exportieren (siehe oben), Veränderungen und Ergänzungen vornehmen und diesen Report dann wieder importieren. 
 
 
 [[images/exportimport6.png]]
@@ -64,8 +64,8 @@ REDCap importiert werden. Ihr könnt auch nur eine Auswahl an Variablen / Record
 ### Schritt 2: Anpassung der CSV-Tabelle, die Ihr importieren möchtet
 
 Passt die CSV-Tabelle so an, dass sie alle Variablen enthält, die Ihr
-bei REDCap hochladen möchtet. Es reicht dabei, wenn die Tabelle nur die Variablen enthält, in denen Ihr Veränderungen vorgenommen habt. Nur die Variable „record_id“ muss
-vorhanden sein. Es ist kein Problem, Daten zu importieren, die bereits vorhanden sind. REDCap erkennt diese und verlangt eine Bestätigung zum Überschreiben. Sollten korrigierte Werte dabei sein, fordert Euch REDCap auf zu
+bei REDCap hochladen möchtet. Es reicht dabei, wenn die Tabelle nur die Variablen enthält, in denen Ihr Veränderungen vorgenommen habt. **Nur die Variable „record_id“ muss
+vorhanden sein und sie muss in der ersten Spalte stehen.** Es ist kein Problem, Daten zu importieren, die bereits vorhanden sind. REDCap erkennt diese und verlangt eine Bestätigung zum Überschreiben. Sollten korrigierte Werte dabei sein, fordert Euch REDCap auf zu
 entscheiden, welche Daten gespeichert werden sollen.
 
 ### Schritt 3: Import von Daten
