@@ -5,10 +5,11 @@
 - [[Dual Authentification|Dual-Authentification]] 
  
 **Ein Projekt erstellen**  
+- [[Instrumente erstellen|Instrumente-erstellen]]   
+- [[Online Designer|Online-Designer]]   
+- [[Data Dictionary|Data-Dictionary]]    
 - [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
-- [[User Rights und Rollen|User-Rights-und-Rollen]]  
-- [[Instrumente erstellen|Instrumente-erstellen]]  
-- [[Online Designer|Online-Designer]]     
+- [[User Rights und Rollen|User-Rights-und-Rollen]]      
 - [[Variablen|Anlegen-von-Variablen]]    
 - [[Calculated Fields|Calculated-Fields]]  
 - [[Längsschnittstudie|Eine-Längsschnittstudie-einrichten]]          
