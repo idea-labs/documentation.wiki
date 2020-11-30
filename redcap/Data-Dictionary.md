@@ -1,5 +1,3 @@
-## In Bearbeitung ##
-
 Eine weitere Möglichkeit, um das Projekt und die Instrumente zu bearbeiten, bietet  neben dem [[Online Designer|Online-Designer]] das Data Dictionary. Dabei weist dieses einige Vorteile gegenüber dem Online Designer auf:
 
 * Das Data Dictionary ist ein Spreadsheet-Dokument. Ihr könnt es also offline bearbeiten.
