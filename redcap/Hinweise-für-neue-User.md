@@ -12,7 +12,7 @@ Beim Start eines Projekts befindet Ihr Euch im Development-Status. Bitte unbedin
 - Es lassen sich alle probeweise angelegten Records auf einmal löschen und die Nummerierung der Record-ID startet wieder bei Eins. 
 
 ### Nur das Aktivieren, was Ihr wirklich braucht
-REDCap bietet einige Möglichkeiten, das Projekt an die eigenen Bedürfnisse anzupassen (Längsschnitt ja/nein, Online-Surveys ja/nein etc., Verwendung von Repeatable Instruments). Die meisten dieser Anpassungen erfolgen im Project Setup. Um das Projekt möglichst übersichtlich zu gestalten, solltet Ihr nur das aktivieren, was Ihr wirklich braucht. Wenn sich im Laufe des Projekts etwas ändern (z.B. wenn Ihr doch einen zweiten Messzeitpunkt habt) könnt ihr das problemlos jederzeit ändern. Geht also einmal das Project Setup durch und deaktiviert alles, was Ihr nicht benötigt. 
+REDCap bietet einige Möglichkeiten, das Projekt an die eigenen Bedürfnisse anzupassen (Längsschnitt ja/nein, Online-Surveys ja/nein etc., Verwendung von Repeatable Instruments). Die meisten dieser Anpassungen erfolgen im Project Setup. Um das Projekt möglichst übersichtlich zu gestalten, solltet Ihr nach das aktivieren, was Ihr wirklich braucht. Wenn sich im Laufe des Projekts etwas ändern (z.B. wenn Ihr doch einen zweiten Messzeitpunkt habt) könnt ihr das problemlos jederzeit ändern. Geht also einmal das Project Setup durch und deaktiviert alles, was Ihr nicht benötigt. 
 
 ### Immer wieder Testen 
 Sowohl bei Online-Surveys als auch bei der Nutzung des Data Entry Forms ist es sehr hilfreich, bereits während der Erstellung den Fragebogen immer wieder auszuprobieren. Bei Survey kann man einfach über den Public Survey Link einen Survey in einem zweiten Fenster öffnen. Nach Änderungen am Design müsst Ihr nur das Survey-Fenster aktualisieren um direkt Eure Änderungen zu sehen.   
@@ -23,7 +23,9 @@ Branching Logic
 Nutzt Action Tags (mehr dazu unter Variablen):   
 Beispiele: Jahrformat vorgeben  
 
-Zitieren  
+### Zitieren  
+-	Wichtiger Hinweis für Publikationen: Wenn Ihr bei Eurer Datenerhebung mit REDCap arbeitet und daraus Publikationen entstehen, solltet Ihr REDCap in Eurer Publikation nennen. Auf der REDCap-Seite findet Ihr eine Vorlage dazu, wie das aussehen kann: https://projectredcap.org/resources/citations/ 
+
 Projekt anlegen  
  
 
