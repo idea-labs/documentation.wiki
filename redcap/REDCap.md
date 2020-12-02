@@ -10,18 +10,19 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 **Getting Started**  
 - Als neue&ast;r Nutzer&ast;in einloggen   
 - [[Startseite]]  
-- [[Dual Authentification|Dual-Authentification]] 
+- [[Dual Authentification]]  
+- [[Hinweise für neue User]] 
  
 **Ein Projekt erstellen**  
 - Ein neues Projekt starten  
-- [[Instrumente erstellen|Instrumente-erstellen]]
-- [[Online Designer|Online-Designer]]
-- [[Data Dictionary|Data-Dictionary]]   
-- [[Redcap im Ethikantrag|Redcap-im-Ethikantrag]]  
-- [[User Rights und Rollen|User-Rights-und-Rollen]]   
-- [[Anlegen von Variablen|Anlegen-von-Variablen]]   
-- [[Calculated Fields|Calculated-Fields]]   
-- [[Eine Längsschnittstudie einrichten|Eine-Längsschnittstudie-einrichten]]  
+- [[Instrumente erstellen]]
+- [[Online Designer]]
+- [[Data Dictionary]]   
+- [[Redcap im Ethikantrag]]  
+- [[User Rights und Rollen]]   
+- [[Anlegen von Variablen]]   
+- [[Calculated Fields]]   
+- [[Eine Längsschnittstudie einrichten]]  
 - Teilnehmer per Mail zu einer Befragung einladen  
 - [[Status des Projekts: Development und Production|Development-and-Production]]  
 
@@ -29,10 +30,10 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]   
 - [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]    
 - [[Anonymität in Surveys|Anonymität]]  
-- [[Daten exportieren und importieren|Daten exportieren-und-importieren]]   
+- [[Daten exportieren und importieren]]   
 -  Dateneingabe mit dem Data Entry Form  
-- [[Double Data Entry|Double-Data-Entry]]  
-- [[Reports erstellen|Reports-erstellen]]  
+- [[Double Data Entry]]  
+- [[Reports erstellen]]  
 - [[Record Status Dashboard]] 
 - [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-umstrukturieren]]
 
