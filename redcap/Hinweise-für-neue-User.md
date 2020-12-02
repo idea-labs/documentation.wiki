@@ -3,7 +3,7 @@
 Wir haben hier ohne Rangfolge eine Reihe von Punkten aufgeführt, die Ihr beachten solltet, wenn Ihr mit REDCap arbeitet und die Euch die Arbeit mit REDCap erleichtern. Ausführliche Anleitungen findet Ihr unter den jeweiligen Links. 
 
 ### Projekte  
-Um überhaupt mit REDCap arbeiten zu können, benötigt Ihr Projekte. Ihr könnt entweder eigene Projekte erstellen oder Euch von jemanden anderen zu einem bereits bestehenden Projekt [hinzufügen|User-Rights-und-Rollen] lassen. Denkt daran, dass auch alle anderen Personen, die in Eurem Forschungsprojekt mitarbeiten und REDCap nutzen sollen (Hilfskräfte, Praktikant&ast;innen, neue Mitarbeiter&ast;innen) zu Eurem Projekt hinzugefügt werden müssen.
+Um überhaupt mit REDCap arbeiten zu können, benötigt Ihr Projekte. Ihr könnt entweder eigene Projekte erstellen oder Euch von jemanden anderen zu einem bereits bestehenden Projekt [[hinzufügen|User-Rights-und-Rollen]] lassen. Denkt daran, dass auch alle anderen Personen, die in Eurem Forschungsprojekt mitarbeiten und REDCap nutzen sollen (Hilfskräfte, Praktikant&ast;innen, neue Mitarbeiter&ast;innen) zu Eurem Projekt hinzugefügt werden müssen.
 
 ### Development und Production  
 Beim Start eines Projekts befindet Ihr Euch im Development-Status. Bitte unbedingt **vor der Erhebung echter Daten** (d.h. Daten, die Ihr nicht verlieren wollt) in den Production-Status wechseln! Änderungen am Projektdesign sind auch dann noch möglich. Der Production-Status bietet zwei wichtige Vorteile:  
