@@ -8,6 +8,7 @@ Das zentrale Element von REDCap sind Projekte. Jede Befragung und jede Studie bi
 
 
 Unter "My Projects" seht Ihr alle Projekte, die ihr selbst neu gestartet habt oder zu denen Euch jemand hinzugefügt hat. Durch Klicken auf den Projektnamen gelangt Ihr in das Projekt.
+Hinweis zum Organisieren von Projekten
 
 ## Instrumente
 Jedes Projekt muss wiederum mindestens ein Instrument enthalten. Der Begriff Instrument ist dabei sehr weit gefasst, es kann ein Fragebogen, ein Online-Survey oder auch nur ein beschreibender Text sein (wenn Ihr z.B. auf ein Experiment auf einer anderen Platform verlinken wollt). Im IDeA-Template sind bereits drei Instrumente als Beispiel angelegt. Ihr könnt diese Instrumente als Basis für Eure eigenen Instrumente nutzen und umbenennen und verändern; Ihr könnt sie auch komplett löschen und mit neuen Instrumenten beginnen. Die Instrumente enthalten die einzelnen Variablen, diese werden in REDCap "Field" genannt. 
