@@ -21,12 +21,11 @@ Bei der Nutzung des Data Entry Forms könnt Ihr ebenfalls in einem separaten Fen
 Wichtiger Hinweis für Publikationen: Wenn Ihr bei Eurer Datenerhebung mit REDCap arbeitet und daraus Publikationen entstehen, solltet Ihr REDCap in Eurer Publikation nennen. Auf der REDCap-Seite findet Ihr [🔗 Hinweise zum Zitieren von REDCap](https://projectredcap.org/resources/citations/).
 
 ### Hilfreiche Features zur Gestaltung von Fragebögen
-Branching Logic 
-Action Tags (mehr dazu unter Variablen):   
-Piping
-Field Embedding
-Matrix
-
+**[[Branching Logic|Online-Designer]]:** Mittels Branching Logic werden Variablen nur dann sichtbar, wenn zuvor bestimmte Bedingungen erfüllt wurden (z.B. erscheint die Frage nach dem Alter des Kindes nur, wenn man zuvor die Frage, ob man Kinder hat, mit "ja" beantwortet hat).       
+**[[Action Tags|Anlegen-von-Variablen]]:** Action Tags ermöglichen es, zu Variablen ganz unterschiedliche Funktionen hinzuzufügen. Die Spannbreite dessen, was man mit Action Tags machen kann, ist sehr groß, deshalb haben wir auch im Wiki nur eine Auswahl angeführt, die uns bisher als nützlich erschien. Eine Übersicht über alle Action Tags findet Ihr direkt im Editierfeld der Variable. Nur ein Beispiel: mit dem Action Tag "Randomorder" können die Antwortalternativen bei Multiple-Choice-Fragen in zufälliger Reihenfolge angezeigt werden.      
+**[[Piping|Anlegen-von-Variablen]]:**  Mittels Piping kann man Antworten aus vorherigen Fragen, aber auch Eventnamen und anderes in Fragen oder Texte (z.B. in Survey-Einladungen) einfügen und so Fragen und Texte individualisieren.   
+**Field Embedding:**  Dieses Feature ist relativ neu, deshalb gibt es dazu noch keine Anleitung. Es ermöglicht, die lineare Struktur von Fragebögen aufzubrechen, indem man Fragen an jeder beliebigen Stelle "einbettet". Es gibt ein Beispielprojekt zu Field Embedding, zu dem Ihr Euch gern hinzufügen lassen könnt, um es auszuprobieren.   
+**[[Matrix|Anlegen-von-Variablen]]:**  Wenn man sehr viele gleichartige Fragen hat (z.B. zehn Fragen zu Selbstwirksamkeit), kann man diese statt als zehn einzelne Fragen als Fragenblock anzeigen, in dem die Antwortalternativen nur einmal gezeigt werden. So kann man ermüdende Wiederholung und Gleichförmigkeit vermeiden.   
 
  
 
