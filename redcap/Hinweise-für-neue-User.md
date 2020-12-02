@@ -1,4 +1,3 @@
-## In Bearbeitung
 
 Wir haben hier eine Reihe von Punkten aufgeführt (ohne Rangfolge), die Ihr beachten solltet, wenn Ihr mit REDCap arbeitet und die Euch die Arbeit mit REDCap erleichtern. Ausführliche Anleitungen findet Ihr unter den jeweiligen Links. 
 
