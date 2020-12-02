@@ -75,7 +75,7 @@ Wenn Ihr das rote Feld zu Action Tags anklickt, findet Ihr eine Übersicht aller
 - **@MAXCHECKED:** Begrenzt die Anzahl der Antworten, die ausgewählt werden können (zum Beispiel: Kreuze deine drei Lieblings-Eissorten an, @MAXCHECKED=3). 
 - **@MAXCHOICE:** Begrenzt, wie oft eine Antwortalternative gewählt werden darf. Diese Funktion ist z.B. nützlich, wenn Ihr REDCap zur Terminvergabe nutzt. Wenn Ihr @MAXCHOICE="1" (1 = Montag, 15 Uhr) eingebt, ist dieser Termin nicht mehr wählbar, sobald er von jemandem ausgewählt wurde. 
 - **@PLACEHOLDER:** Zeigt einen Text im Textfeld, der auf den erwarteten Wert oder das Format hinweist (z.B. ein bestimmtes Datumsformat, @PLACEHOLDER="TT.MM.JJJJ"). Diese Funktion kann statt der Fieldnote eingesetzt werden, mit der ein Text unter dem Textfeld angezeigt wird. 
-- **@RANDOMORDER:** Zeigt die Antwortalternativen bei Multiple-Choise-Antworten in zufälliger Anordnung. 
+- **@RANDOMORDER:** Zeigt die Antwortalternativen bei Multiple-Choice-Antworten in zufälliger Anordnung. 
 
 ## Calculated Fields 
 Es gibt eine Reihe von Möglichkeiten, in REDCap Variablen anzulegen, die automatisch Berechnungen durchführen, sie heißen Calculated Fields. Beispiele und Hinweise zur Gestaltung findet Ihr [[hier|Calculated-Fields]]. 
