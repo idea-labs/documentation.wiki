@@ -22,8 +22,10 @@ Wichtiger Hinweis für Publikationen: Wenn Ihr bei Eurer Datenerhebung mit REDCa
 
 ### Hilfreiche Features zur Gestaltung von Fragebögen
 Branching Logic 
-Nutzt Action Tags (mehr dazu unter Variablen):   
-Beispiele: Jahrformat vorgeben  
+Action Tags (mehr dazu unter Variablen):   
+Piping
+Field Embedding
+Matrix
 
 
  
