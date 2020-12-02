@@ -1,8 +1,11 @@
 ## In Bearbeitung ##
 ## Projekte in REDCap
-Das zentrale Element von REDCap sind Projekte. Jede Befragung und jede Studie bildet ein eigenes Projekt. Innerhalb eines Forschungsprojekts wird es also häufig verschiedene REDCap-Projekte geben. Um mit REDCap arbeiten zu können müsst Ihr:  
-- ein eigenes neues Projekt anlegen (New Project) oder  
-- Euch von jemandem zu seinem Projekt hinzufügen lassen.  
+Das zentrale Element von REDCap sind Projekte. Jede Befragung und jede Studie bildet ein eigenes Projekt. Innerhalb eines Forschungsprojekts wird es also häufig verschiedene REDCap-Projekte geben. Wenn ihr ein neues Projekt startet, nutzt bitte das IDeA-Template (falls Ihr es nicht anklickt, tun wir es, aber auch wir sind vergesslich). Folgendes ist hier bereits voreingestellt: 
+- Beispiele für Instrumente und Variablen (die Ihr beliebig verändern und weiter bearbeiten oder auch löschen könnt)
+- ein Beispielreport
+- Verschiedene Rollen für User
+- nützliche Bookmarks (zum Wiki, zum Zitieren, zu Booked)
+
 
 Unter "My Projects" seht Ihr alle Projekte, die ihr selbst neu gestartet habt oder zu denen Euch jemand hinzugefügt hat. Durch Klicken auf den Projektnamen gelangt Ihr in das Projekt.
 
