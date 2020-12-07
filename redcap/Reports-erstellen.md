@@ -41,7 +41,7 @@ Für eine erste Auswahl geht Ihr am besten auf "Quick Add"; hier seht Ihr eine L
 
 [[images/reports5-640.png]]
 
-Ihr könnt die Liste der ausgewählten Variablen dann weiter bearbeiten, Variablen löschen oder hinzufügen oder die Reihenfolge der Variablen verändern. Unter "Include the survey identifier field and survey timestamp field(s)?" könnt Ihr anzeigen lassen, von wem (falls aktiviert) und wann ein Online-Survey ausgefüllt wurde. Das Feld "Combine checkbox options into single column" kann angeklickt werden, wenn ihr Multiple-Choice-Fragen mit Mehrfachantworten im Report anschauen wollt. Dann werden alle Antworten in einer Spalte angezeigt. Fürs Anschauen des Reports in REDCap ist das übersichtlicher, für den Export solltet Ihr dieses Feld jedoch wieder deaktivieren und jede Antwort in einer eigenen Spalte anzeigen. 
+Ihr könnt die Liste der ausgewählten Variablen dann weiter bearbeiten, Variablen löschen oder hinzufügen oder die Reihenfolge der Variablen verändern. Enthält Euer Projekt Online-Surveys, könnt Ihr unter "Include the survey identifier field and survey timestamp field(s)?" anzeigen lassen, von wem (falls aktiviert) und wann ein Online-Survey ausgefüllt wurde. Das Feld "Combine checkbox options into single column" kann angeklickt werden, wenn ihr Multiple-Choice-Fragen mit Mehrfachantworten im Report anschauen wollt. Dann werden alle Antworten in einer Spalte angezeigt. Fürs Anschauen des Reports in REDCap ist das übersichtlicher, für den Export solltet Ihr dieses Feld jedoch wieder deaktivieren und jede Antwort in einer eigenen Spalte anzeigen. 
 
 [[images/reports6.png]]
 
