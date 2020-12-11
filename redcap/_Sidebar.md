@@ -2,7 +2,7 @@
 
 **Getting Started**  
 - [[Startseite]]  
-- [[Dual Authentification|Dual-Authentification]]   
+- [[Dual Authentification]]   
 - [[Hinweise für neue User]]   
 - [[Neu in REDCap|Neuerungen]]
  
