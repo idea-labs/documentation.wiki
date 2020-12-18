@@ -26,4 +26,4 @@ Penner, Z. (unbekannt). LexPack1. Von Kategorien zu Wortbedeutungen. Materialien
 Müller, B., Richter, T., & Otterbein-Gutsche, G. (2020). Lesen mit Willy Wortbär - Ein silbenbasiertes Training zur Förderung der Worterkennung beim Lesen. Göttingen: Hogrefe.
 
 
-*(Stand: November, 2020)*
+*(Stand: Dezember, 2020)*
