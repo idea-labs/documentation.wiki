@@ -19,7 +19,7 @@ Das Data Dictionary findet Ihr im "Project Setup" unter dem Punkt "Design your d
 
 [[images/datadictionary1.png]]
 
-Wenn Ihr mit Excel arbeitet, müsst Ihr im Download-Fenster unbedingt als Trennzeichen "Semikolon" anklicken. 
+Wenn Ihr mit Excel arbeitet, NICHT "Download the Data Dictionary" anklicken, sondern "Download with Semicolon". Nur wenn Ihr beim Download Semikolon auswählt, könnt Ihr das Data Dictionary gut öffnen und später auch wieder hochladen.  
 
 [[images/datadictionary3.png]]
 
@@ -72,4 +72,9 @@ Alle anderen Felder sind optional auszufüllen, hier eine kurze Übersicht über
 * Man kann ein Feld als benötigt festlegen, dafür einfach in der Spalte "Required Field?" ein "y" eingeben.
 
 ## Upload und Testen
-Nachdem ihr das Data Dictionary bearbeitet habt, könnt Ihr es an der gleichen Stelle hochladen, an der Ihr es auch heruntergeladen habt. Redcap überprüft es dann auf Fehler und gibt dann eine Zusammenfassung aller Änderungen aus, die ihr nochmal bestätigen müsst. Erst dann werden sie aktiv. Es ist wie immer wichtig zu testen, ob alle Instrumente und Felder so funktionieren wie gedacht.
+Nachdem ihr das Data Dictionary bearbeitet habt, könnt Ihr es an der gleichen Stelle hochladen, an der Ihr es auch heruntergeladen habt. Achtet darauf, dass Ihr auch hier das Semikolon als Trennzeichen ausgewählt habt und die Datei im CSV-Format gespeichert ist.
+
+[[images/datadictionary4.png]]
+
+Redcap überprüft dann das Data Dictionary auf Fehler und gibt eine Zusammenfassung aller Änderungen aus, die ihr nochmal bestätigen müsst. Erst dann werden die Änderungen aktiviert. Ihr solltet nach dem Hochladen unbedingt testen, ob alle bearbeiteten Instrumente und Felder so funktionieren wie gedacht. Das geht am einfachsten, indem man einen Survey in einem extra Fenster geöffnet hat und den nach Änderungen aktualisiert. 
+
