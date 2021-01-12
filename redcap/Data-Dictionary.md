@@ -12,9 +12,16 @@ Eine weitere Möglichkeit, um das Projekt und die Instrumente zu bearbeiten, bie
 
 Achtet des weiteren darauf, **immer im CSV-Format zu speichern** (Ihr werdet beim Speichern des Dokuments danach gefragt), ansonsten lässt sich das Data Dictionary nicht hochladen.
 
-In dieser [📄 Beispieldatei](https://redcap.idea-frankfurt.eu/redcap/redcap_v9.9.1/Design/data_dictionary_demo_download.php) ist ein mögliches Data Dictionary dargestellt. Das Data Dictionary findet Ihr im "Project Setup" unter dem Punkt "Design your data collection instruments & enable your surveys" oder in der linken Seitenleiste unter "Project Home and Design". 
+In dieser [📄 Beispieldatei](https://redcap.idea-frankfurt.eu/redcap/redcap_v9.9.1/Design/data_dictionary_demo_download.php) ist ein mögliches Data Dictionary dargestellt. 
+
+## Download des Data Dictionary
+Das Data Dictionary findet Ihr im "Project Setup" unter dem Punkt "Design your data collection instruments & enable your surveys" oder in der linken Seitenleiste unter "Project Home and Design". 
 
 [[images/datadictionary1.png]]
+
+Wenn Ihr mit Excel arbeitet, müsst Ihr im Download-Fenster unbedingt als Trennzeichen "Semikolon" anklicken. 
+
+[[images/datadictionary3.png]]
 
 ## Felder
 Um einen Eintrag im Data Dictionary vorzunehmen, werden mindestens vier Felder benötigt, bei bestimmten Fragearten auch mehr (beispielsweise der "Matrix Group Name", bei Fragen die in einer Matrix dargestellt werden sollen oder die Antwortmöglichkeiten bei Multiple Choice Fragen). Da Ihr hier eine Menge Fehler machen könnt, ist es sinnvoll, zuerst ein paar Variablen im Online Designer anzulegen und dann im Data Dictionary mit diesen Variablen durch Kopieren weiter zu arbeiten. 
