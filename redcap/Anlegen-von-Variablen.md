@@ -51,7 +51,7 @@ Wird das Feld "Required" angekreuzt, kann ein Fragebogen nur gespeichert werden,
 Für die Ausfüllenden steht unter der Frage im Fragebogen in Rot "must provide value". In [[Surveys kann dieser Text ausgeblendet|Surveys-gestalten]] und (wenn gewünscht) durch einen deutschen Text ersetzt werden. Grundsätzlich solltet Ihr mit dieser Funktion "Required" zurückhaltend umgehen und sie nur einsetzen, wenn eine Auswertung des Fragebogens ohne diese Angabe nicht möglich ist. 
 
 ## Validation
-Unter dem Punkt Validation gibt es eine Reihe von Möglichkeiten, die dazu zwingen, bei der Eingabe auf ein bestimmtes Format zu achten (z.B. E-Mail, Zahlen, Postleitzahl etc.). Weicht die Eingabe von diesem Format ab, erscheint eine Fehlermeldung. 
+Unter dem Punkt Validation gibt es eine Reihe von Möglichkeiten, die dazu zwingen, bei der Eingabe auf ein bestimmtes Format zu achten (z.B. E-Mail-Adresse, Zahlen, Postleitzahl etc.). Weicht die Eingabe von diesem Format ab, erscheint eine Fehlermeldung. 
 
 **Aufpassen bei Verwendung von Zahlen mit Dezimalstellen:** Dezimalstellen müssen durch einen Punkt, nicht ein Komma, getrennt werden. Gibt man ein Komma, erscheint eine Fehlermeldung (bei Validierung als Zahl) oder die Eingabe wird nicht als Zahl erkannt (wichtig für Calculated Fields). Leider gibt die Fehlermeldung jedoch keinen Hinweis darauf, dass das Komma das Problem ist. Deshalb solltet Ihr insbesondere in Surveys versuchen, Zahlen mit Dezimalstellen zu vermeiden (Körpergröße z.B. in Zentimetern statt in Metern angeben lassen) oder die Person direkt bei der Eingabe darauf hinweisen. Letzteres ist eine gute Methode für Data Entry Forms, in die Hilfskräfte Daten eingeben. 
 
