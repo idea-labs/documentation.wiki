@@ -21,8 +21,8 @@ Auf der IDeA-Website gibt es eine [🔗 Übersicht aller Grundschulen](https://w
 # Unterstützung beim Erstellen von Experimenten
 
 ### Unterstützung beim Erstellen oder der Suche nach experimentellen Stimuli
-
 In Experimenten zur Erforschung von Sprachverarbeitung oder des Lesens wird häufig mit Stimuli gearbeitet, deren Eigenschaften auf mehreren Ebenen quantifizierbar sein müssen. Zum Beispiel kann es notwendig sein, für Aufgaben, bei denen Bilder von Gegenständen benannt werden sollen, auf standardisierte Items zurückzugreifen. Somit läßt sich auf Item-Ebene dafür kontrollieren, welche Gegenstände besonders leicht und schnell benannt werden können. In der [[Linksammlung auf dieser Seite|Experimentelle-Stimuli]] werden nach und nach Links zu bestehenden Stimulus-Datenbanken eingestellt. 
 
 
-
+### Lab Streaming Layer
+Sollen in einem Versuchsaufbau die Daten aus unterschiedlichen Quellen synchron erfasst werden (z.B., EEG, Tastatureingaben, Sprachaufzeichnungen), lässt sich dies derzeit am elegantesten mit dem Netzwerkprotokoll Lab Streaming Layer realsieren. Solltet ihr dazu Unterstützung benötigen, meldet euch bei [👤 Sebastian Korinth](http://www.idea-frankfurt.eu/de/mitarbeiter/korinth) oder informiert euch schon einmal auf der folgenden [[Seite|LSL-Dokumentation]]. 
