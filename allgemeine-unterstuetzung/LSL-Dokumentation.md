@@ -1,4 +1,4 @@
-# Lab StreamingLayer (LSL)
+# Lab Streaming Layer (LSL)
 
 ## Allgemein
 
