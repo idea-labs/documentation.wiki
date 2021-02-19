@@ -1,5 +1,3 @@
-Sprache-in-Surveys
-
 Als Sprache für Surveys ist für alle ab März 2021 neu erstellten Projekte als Standard Deutsch eingestellt. Für alle davor erstellten Projekte kann die Sprache für Surveys ebenfalls auf Deutsch geändert werden. Dafür bitte eine kurze Mail an einen Admin schicken, am besten mit Angabe der Projekt-ID. Wenn Ihr Englisch als Survey-Sprache verwenden wollt, bitte ebenfalls melden.  
 
 [[images/sprache1.png]]
@@ -13,9 +11,7 @@ Mit diesem externen Modul lassen sich (fast) alle Meldungen des Systems überset
 - individuelle und projektspezifische Übersetzungen vorzunehmen   
 - Fehler in den Übersetzungen sofort zu korrigieren 
 
-Zum Modul gelangt Ihr in der rechten Spalte über unter Applications über "External Moduls". 
-
-Muss das Modul erst enabled werden? als Test-User ausprobieren. 
+Zum Modul gelangt Ihr in der rechten Spalte unter Applications über "External Moduls". 
 
 [[images/sprache2.png]]
 
@@ -23,7 +19,7 @@ Hier klickt Ihr neben dem Modul "Language Editor" auf "Configure":
 
 [[images/sprache3.png]]
 
-Das Modul ist einfach zu bedienen: Ihr gebt die ID Eurer Meldung ein und Eure Übersetzung. Mit dem Plus-Zeichen könnt Ihr weitere Übersetzungen hinzufügen, mit dem Minus Übersetzungen löschen. 
+Das Modul ist einfach zu bedienen: Ihr gebt die ID Eurer Meldung ein sowie Eure Übersetzung. Mit dem Plus-Zeichen könnt Ihr weitere Übersetzungen hinzufügen, mit dem Minus Übersetzungen löschen. 
 
 Um eine Meldung bearbeiten zu können, benötigt Ihr die ID dieser Meldung (z.B. survey_04). Die ID könnt Ihr am schnellsten herausfinden, indem Ihr den Text oder einen Teil des Texts der Meldung im Suchfeld eingebt. 
  
