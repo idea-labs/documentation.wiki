@@ -48,7 +48,7 @@ Wird das Feld "Required" angekreuzt, kann ein Fragebogen nur gespeichert werden,
 
 [[images/variables7.png]]
 
-Für die Ausfüllenden steht unter der Frage im Fragebogen in Rot "must provide value". In [[Surveys kann dieser Text ausgeblendet|Surveys-gestalten]] und (wenn gewünscht) durch einen deutschen Text ersetzt werden. Grundsätzlich solltet Ihr mit dieser Funktion "Required" zurückhaltend umgehen und sie nur einsetzen, wenn eine Auswertung des Fragebogens ohne diese Angabe nicht möglich ist. 
+Für die Ausfüllenden steht unter der Frage im Fragebogen in Rot "must provide value". In [Surveys kann dieser Text ausgeblendet](https://github.com/idea-labs/documentation/wiki/Surveys-gestalten#ausf%C3%BCllen-einer-variable-erzwingen) und (wenn gewünscht) durch einen deutschen Text ersetzt werden. Grundsätzlich solltet Ihr mit dieser Funktion "Required" zurückhaltend umgehen und sie nur einsetzen, wenn eine Auswertung des Fragebogens ohne diese Angabe nicht möglich ist. 
 
 ## Validation
 Unter dem Punkt Validation gibt es eine Reihe von Möglichkeiten, die dazu zwingen, bei der Eingabe auf ein bestimmtes Format zu achten (z.B. E-Mail-Adresse, Zahlen, Postleitzahl etc.). Weicht die Eingabe von diesem Format ab, erscheint eine Fehlermeldung. 
