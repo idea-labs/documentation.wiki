@@ -31,3 +31,9 @@ Das externe Modul lässt sich nicht zwischen Projekten verschieben. Wenn Ihr jed
 (optional)" "All settings for External Modules" angeklickt ist.
 
 [[images/sprache4.png]]
+
+## Was momentan nicht übersetzt werden kann
+Es gibt einige wenige Angaben, die sich nicht übersetzen lassen: 
+- Die Spezifizierung eines Datumsformats: D-M-Y u.ä. 
+- Die Validierung bestimmter Zahlenformate: Der erste Teil "Erforderliches Format:" lässt sich übersetzen, nicht jedoch der zweite Teil (z.B. "Number (2 decimal places)")
+
