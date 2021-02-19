@@ -11,13 +11,11 @@ Mit diesem externen Modul lassen sich (fast) alle Meldungen des Systems überset
 - individuelle und projektspezifische Übersetzungen vorzunehmen   
 - Fehler in den Übersetzungen sofort zu korrigieren 
 
-Zum Modul gelangt Ihr in der rechten Spalte unter Applications über "External Moduls". 
+Zum Modul gelangt Ihr in der rechten Spalte unter Applications über "External Moduls". Hier klickt Ihr neben dem Modul "Language Editor" auf "Configure". 
 
 [[images/sprache2.png]]
 
-Hier klickt Ihr neben dem Modul "Language Editor" auf "Configure": 
 
-[[images/sprache3.png]]
 
 Das Modul ist einfach zu bedienen: Ihr gebt die ID Eurer Meldung ein sowie Eure Übersetzung. Mit dem Plus-Zeichen könnt Ihr weitere Übersetzungen hinzufügen, mit dem Minus Übersetzungen löschen. 
 
