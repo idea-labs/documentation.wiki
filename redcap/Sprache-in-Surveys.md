@@ -1,8 +1,8 @@
-Als Sprache für Surveys ist für alle ab März 2021 neu erstellten Projekte als Standard Deutsch eingestellt. Für alle davor erstellten Projekte kann die Sprache für Surveys ebenfalls auf Deutsch geändert werden. Dafür bitte eine kurze Mail an einen Admin schicken, am besten mit Angabe der Projekt-ID. Wenn Ihr Englisch als Survey-Sprache verwenden wollt, bitte ebenfalls melden.  
+Als Sprache für Surveys ist für alle ab März 2021 neu erstellten Projekte als Standard Deutsch eingestellt. Für alle davor erstellten Projekte kann die Sprache für Surveys ebenfalls auf Deutsch geändert werden. Dafür bitte eine kurze Mail an einen Admin schicken, am besten mit Angabe der Projekt-ID. Wenn Ihr Englisch als Survey-Sprache verwenden wollt, bitte ebenfalls melden. Die Sprachumstellung betrifft **nur Surveys**, also das, was Versuchspersonen zu sehen bekommen. Alle übrigen Bereiche bleiben weiterhin auf Englisch. Allerdings ist die Sprachumstellung an einigen wenigen Stellen global wirksam, sodass Euch auch außerhalb von Surveys vereinzelt deutsche Begriffe begegnen können (z.B. statt "Survey Queue" "Ihre Umfragen").   
 
 [[images/sprache1.png]]
 
-Solltet Ihr in den deutschen Meldungen Fehler entdecken oder fehlen Euch Übersetzungen, bitten wir um eine kurze Mitteilung. Die Änderungen können dann beim nächsten Update aktiviert werden. Wenn Ihr direkt Änderungen in den Spracheinstellungen vornehmen wollt, könnt Ihr das externe Modul "Language Editor" nutzen. 
+Solltet Ihr in den deutschen Meldungen Fehler entdecken oder fehlen Euch Übersetzungen (in Surveys), bitten wir um eine kurze Mitteilung. Die Änderungen können dann beim nächsten Update aktiviert werden. Wenn Ihr direkt Änderungen in den Spracheinstellungen vornehmen wollt, könnt Ihr das externe Modul "Language Editor" nutzen. 
 
 ## Das externe Modul "Language Editor"
 
@@ -30,8 +30,10 @@ Das externe Modul lässt sich nicht zwischen Projekten verschieben. Wenn Ihr jed
 
 [[images/sprache4.png]]
 
-## Was momentan nicht übersetzt werden kann
-Es gibt einige wenige Angaben, die sich nicht übersetzen lassen: 
-- Die Spezifizierung eines Datumsformats: D-M-Y u.ä. 
+## Hinweise
+**Einige wenige Meldungen lassen sich nicht übersetzen:**   
+- Die Spezifizierung eines Datumsformats: D-M-Y u.ä.   
 - Die Validierung bestimmter Zahlenformate: Der erste Teil "Erforderliches Format:" lässt sich übersetzen, nicht jedoch der zweite Teil (z.B. "Number (2 decimal places)")
+
+**Die "Survey Queue" heißt im Online-Designer jetzt "Ihre Umfragen"**
 
