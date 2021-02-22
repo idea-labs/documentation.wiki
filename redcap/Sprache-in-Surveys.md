@@ -33,11 +33,11 @@ Das externe Modul lässt sich nicht zwischen Projekten verschieben. Wenn Ihr jed
 ## Hinweise
 **Einige wenige Meldungen lassen sich nicht übersetzen:**   
 - Die Spezifizierung eines Datumsformats: D-M-Y u.ä.   
-- Die Validierung bestimmter Zahlenformate: Der erste Teil "Erforderliches Format:" lässt sich übersetzen, nicht jedoch der zweite Teil (z.B. "Number (2 decimal places)")
+- Die Validierung bestimmter Zahlenformate: Der erste Teil "Erforderliches Format:" lässt sich übersetzen, nicht jedoch der zweite Teil.
 
 [[images/sprache5.png]]
 
-Letzteres ist besonders schwierig, da die Meldung auch keinen Hinweis darauf gibt, wenn als Dezimaltrennzeichen ein Komma verwendet wurde (muss Punkt sein). Dieses Problem besteht allerdings nur, wenn ein bestimmtes Zahlenformat vorgegeben ist [Validierung.](https://github.com/idea-labs/documentation/wiki/Anlegen-von-Variablen#validation)
+Diese Meldung ist besonders schwierig, da sie auch keinen Hinweis darauf gibt, wenn als Dezimaltrennzeichen ein Komma statt eines Punkts verwendet wurde. Dieses Problem besteht allerdings nur, wenn ein bestimmtes Zahlenformat vorgegeben ist [(Validierung).](https://github.com/idea-labs/documentation/wiki/Anlegen-von-Variablen#validation)
 
 **"Survey Queue" im Online-Designer**  
 Die Übersetzung von Survey Queue als "Ihre Umfragen", die notwendig ist, wenn die Befragten die Survey Queue sehen, wird auch im Online Designer wirksam. 
