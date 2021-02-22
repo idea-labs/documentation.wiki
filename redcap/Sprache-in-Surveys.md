@@ -37,7 +37,7 @@ Das externe Modul lässt sich nicht zwischen Projekten verschieben. Wenn Ihr jed
 
 [[images/sprache5.png]]
 
-Letzteres ist besonders schwierig, da die Meldung auch keinen Hinweis darauf gibt, wenn als Dezimaltrennzeichen ein Komma verwendet wurde (muss Punkt sein). Dieses Problem besteht allerdings nur, wenn ein bestimmtes (Zahlenformat vorgegeben ist.)[https://github.com/idea-labs/documentation/wiki/Anlegen-von-Variablen#validation]
+Letzteres ist besonders schwierig, da die Meldung auch keinen Hinweis darauf gibt, wenn als Dezimaltrennzeichen ein Komma verwendet wurde (muss Punkt sein). Dieses Problem besteht allerdings nur, wenn ein bestimmtes [Zahlenformat vorgegeben ist.](https://github.com/idea-labs/documentation/wiki/Anlegen-von-Variablen#validation)
 
 **"Survey Queue" im Online-Designer**  
 Die Übersetzung von Survey Queue als "Ihre Umfragen", die notwendig ist, wenn die Befragten die Survey Queue sehen, wird auch im Online Designer wirksam. 
