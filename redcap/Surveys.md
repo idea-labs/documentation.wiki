@@ -38,7 +38,7 @@ Aktiviert im Project Setup unter dem Punkt “Main project settings” das
 Feld “Use survey in this project?”
 
 
-[[images/Survey_projectsetup_enable.png]]
+[[images/survey1.png]]
 
 Die Aktivierung der Survey Settings öffnet im Online Designer weitere
 Auswahlmöglichkeiten. Zudem könnt Ihr dort Instrumente als Surveys
@@ -46,7 +46,7 @@ auswählen. Aktiviert das Instrument, das Ihr als Online-Survey verwenden
 möchtet, über den “Enable”-Button.
 
 
-[[images/survey_onlinedesigner_enable.png]]
+[[images/survey2.png]]
 
 Sobald Ihr “Enable” angeklickt habt, gelangt Ihr zu den “Survey
 Settings”. Hier können alle formalen Details des Surveys wie Titel,
@@ -59,11 +59,11 @@ vervollständigen wollen, findet Ihr den Link zu den “Survey Settings” in
 der “List of Instruments” im Online Designer.
 
 
-[[images/Survey_onlinedesigner_surveysettings.png]]
+[[images/survey3.png]]
 
 **Umfrage beenden:** Wenn Ihr eine Umfrage beenden möchtet, könnt Ihr in den Survey Settings ein Enddatum eintragen. Ihr könnt auf diese Weise eine Umfrage nur eine begrenzte Zeit laufen lassen oder eine laufende Umfrage jederzeit beenden. 
 
- [[images/Survey_Expiration.png]]
+[[images/survey4.png]]
 
 **Hinweis:** Wenn Ihr ein Survey als Teil einer Studie verwendet, und es
 werden die Records vor dem Versenden des Surveys angelegt, darf dieses
@@ -83,14 +83,14 @@ Sofern Ihr es noch nicht gemacht habt, legt (am besten im Instrument
 der Versuchsperson gespeichert wird. **Wichtig:** Aktiviert auf der rechten Seite unter "Validation" das Feld “E-Mail”. Nur dann ist der nächste Schritt möglich. 
 
 
-[[images/Survey_email_validation.png]]
+[[images/survey5.png]]
 
 Aktiviert im Survey Setup unter dem Punkt “Enable optional modules and
 customizations” die Auswahl “Designate an email field to use for
 invitations for survey participants”.
 
 
-[[images/Survey_email_designate.png]]
+[[images/survey6.png]]
 
 Im neuen Fenster werden alle Variablen angezeigt, die eine
 E-Mail-Validation haben. Hier könnt Ihr die Variable auswählen, unter der
@@ -103,7 +103,7 @@ Production-Modus statt, wenn echte Daten angelegt sind. Ihr solltet
 dennoch das Einladen und den Umgang mit Surveys zuvor üben.
 
 
-[[images/Survey_email_emailfield.png]]
+[[images/survey7.png]]
 
 <span style="color:red"> **Achtung**: </span>Das Problem bei dieser Vorgehensweise ist (darauf werdet Ihr auch von REDCap hingewiesen), dass Umfragen dann nicht mehr [[anonym|Anonymität]] sind. Ihr könnt es also nur dann verwenden, wenn die befragten Personen nicht anonym sein müssen. 
 
@@ -123,21 +123,20 @@ klickt in der linken Spalte unter “Data
 Collection” auf “Manage survey participants”.
 
 
-[[images/Survey_management_start.png]]
+[[images/survey8.png]]
 
 Die aufgeführte Liste zeigt den Status aller teilnehmenden Personen. Zu
 Beginn ist der “Responded”-Button grau und zeigt damit an, dass noch
 keine Rückmeldung stattgefunden hat. Unter "Invitation sent" wird der
 Status der Einladungsversendung angezeigt. 
 
-[[images/Survey_sendinvitation_compsurinv.png]]
+[[images/survey9.png]]
 
 Unter "Invitation sent" sollte zu Beginn ein geschlossener Umschlag dargestellt werden.
 „Compose survey invitations“ führt zum Fenster, über das die E-Mail
 verfasst und versendet wird.
 
-
-[[images/Survey_sendinvitation_plattform.png]]
+[[images/survey10.png]]
 
 Auf der linken Seite des E-Mail-Fensters sind die Grundeinstellungen
 aufgeführt, die den Inhalt der E-Mail betreffen. Sollte es einen
@@ -164,8 +163,7 @@ Sent” mit einem Briefumschlag markiert. Personen, die einen Survey
 noch nicht beantwortet haben (egal ob die Einladung verschickt wurde oder nicht), sind unter “Responded?” mit einem grauen Punkt
 vermerkt.
 
-
-[[images/survey_management_allblanc.png]]
+[[images/survey11.png]]
 
 Alle eingeladenen Personen sind mit einen
 “abgehakten” Briefumschlag markiert. Eingeladene Personen, die auf ein Survey
@@ -174,7 +172,7 @@ kenntlich gemacht. Im “Record Status Dashboard” wird das Survey
 ebenfalls als Responded" angezeigt.
 
 
-[[images/Survey_management_alldone.png]]
+[[images/survey20.png]]
 
 **Hinweis:** REDCap bietet Euch auch die Möglichkeit, das Survey anstelle der Versuchsperson auszufüllen.
 
@@ -197,7 +195,7 @@ Das Einrichten des E-Mail-Verteilers erfolgt unter “Manage Survey
 Participants”. Dort klickt Ihr auf “Add Participants”.
 
 
-[[images/Survey_initialEmail_addParticipants.png]]
+[[images/survey12.png]]
 
 Im neuen Fenster könnt Ihr Eure E-Mail-Adressenliste anlegen oder direkt
 hineinkopieren. Dabei sollte jede E-Mail in einer neuen Zeile beginnen.
@@ -205,7 +203,7 @@ Des weiteren können Identifier gesetzt werden, die helfen, die
 teilnehmenden Personen zu identifizieren. Dies können der Name oder andere Attribute der Person sein.
 
 
-[[images/Survey_initialEmail_interface.png]]
+[[images/survey21.png]]
 
 ##  2.2. Die Einladung von Versuchspersonen über einen öffentlich zugänglichen Link
 
@@ -214,7 +212,7 @@ Survey Link“ unter dem Punkt „Manage survey participants“ verfügbar.
 Diesen könnt Ihr beliebig auf Hompages oder in E-Mails einbetten.
 
 
-[[images/Survey_initialLink_details.png]]
+[[images/survey22.png]]
 
 **Hinweis:** Auch hier muss das benutze Instrument das erste oder
 einzige Instrument im Onlinedesigner sein. Andernfalls ist der Link
@@ -232,7 +230,7 @@ E-Mail-Liste erweitern. Den Status einer Survey-Einladung könnt Ihr auch
 im „Record Status Dashboard“ nachverfolgen.
 
 
-[[images/Survey_initialLink_submitted.png]]
+[[images/survey13.png]]
 
 # 3. Hilfreiche Survey-Features
 
@@ -254,10 +252,10 @@ Das Einrichten des Survey Logins erfolgt unter “Survey Login” im
 Online-Designer.
 
 
-[[images/Survey_login_start.png]]
+[[images/survey14.png]]
 
 
-[[images/Survey_login_interface.png]]
+[[images/survey15.png]]
 
 ##  3.2. Automatisiertes Verschicken von Surveys (nicht für Einladungs-Surveys)
 
@@ -279,13 +277,13 @@ Die Schnittstelle zum Einrichten automatisierter Einladungen findet Ihr im
 Online Designer unter “+Automated Invitations”.
 
 
-[[images/Survey_autoinvitation_start.png]]
+[[images/survey16.png]]
 
 Die Bedingungen, unter denen das Online-Survey verschickt werden, können
 im Interface “Step 2: Conditions” des Online-Designers definiert werden.
 
 
-[[images/Survey_autoinvitation_interface.png]]
+[[images/survey17.png]]
 
 **Hinweis:** Die Einladung wird in dem Moment verschickt, in dem das
 Instrument gespeichert, also “save” angeklickt wird. Der
@@ -307,7 +305,7 @@ wird das Survey auch als “beantwortet” gespeichert.
 werden die Eingaben zwar gespeichert, aber nicht im unter “Manage Survey
 Participants” als beantwortet gesichert.
 
-[[images/Survey_management_surveyaccess.png]]
+[[images/survey18.png]]
 
 ##  3.4. Survey als Option, fehlende Daten zu sammeln
 
@@ -335,4 +333,4 @@ deaktiviert Ihr lediglich die Survey-Funktion, das Instrument wird aber
 nicht gelöscht.
 
 
-[[images/Survey_deleteSurvey.png]]
+[[images/survey19.png]]
