@@ -11,7 +11,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - Als neue&ast;r Nutzer&ast;in einloggen   
 - [[Startseite]]  
 - [[Dual Authentification]]  
-- [[Hinweise für neue User]] 
+- [[Tipps für eine erfolgreiche Nutzung von REDCap|Hinweise-für-neue-User]] 
  
 **Ein Projekt erstellen**  
 - Ein neues Projekt starten  
