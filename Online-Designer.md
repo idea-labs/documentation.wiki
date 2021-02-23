@@ -25,12 +25,12 @@ Eine Besonderheit stellen die "Action Tags" dar. Mit diesen können Beispielswei
 
 Mehr Hinweise zur Gestaltung von Variablen findet ihr [[hier|Anlegen-von-Variablen]].
 
-### Branching
+### Branching Logic
 [[images/designer5.png]]
 
-Wenn Ihr Fragen in Euer Instrument implementieren wollt, die nur unter bestimmten Konditionen sichtbar sind, könnt Ihr dies mittels Branching erreichen. Am einfachsten ist es, wenn Ihr dafür den "Drag-N-Drop Logic Builder" benutzt. 
+Wenn Ihr Fragen in Euer Instrument implementieren wollt, die nur unter bestimmten Konditionen sichtbar sind, könnt Ihr dies mittels Branching Logic erreichen. Am einfachsten ist es, wenn Ihr dafür den "Drag-N-Drop Logic Builder" benutzt. 
 
-Im rechten Feld seht Ihr eine Auswahl all eurer Fragen in dem Instrument, wobei Ihr nicht nur auf diese limitiert seid. Über das Drop-Down-Menü könnt Ihr ebenfalls Felder aus anderen Instrumenten zu Konditionen machen. Mittels Drag & Drop können hier verschiedene Fragen Felder nach links verschoben werden. Ihr habt dann die Auwahl, ob das Feld (für das Ihr gerade die Branching Logic festlegt) angezeigt werden soll, wenn **alle** oder wenn **mindestens eine** der Bedingungen erfüllt sind.
+Im rechten Feld seht Ihr eine Auswahl all eurer Fragen in dem Instrument, wobei Ihr nicht nur auf diese limitiert seid. Über das Drop-Down-Menü könnt Ihr ebenfalls Felder aus anderen Instrumenten zu Konditionen machen. Mittels Drag & Drop können hier verschiedene Fragen Felder nach links verschoben werden. Ihr habt dann die Auswahl, ob das Feld (für das Ihr gerade die Branching Logic festlegt) angezeigt werden soll, wenn **alle** oder wenn **mindestens eine** der Bedingungen erfüllt sind.
 
 [[images/designer6.png]]
 
