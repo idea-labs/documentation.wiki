@@ -3,7 +3,7 @@
 **Getting Started**  
 - [[Startseite]]  
 - [[Dual Authentification]]   
-- [[Hinweise für neue User]]   
+- [[Tipps für erfolgreiche Nutzung|Hinweise-für-neue-User]]   
 - [[Neu in REDCap|Neuerungen]]
  
 **Ein Projekt erstellen**  
