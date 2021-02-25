@@ -8,6 +8,7 @@
  
 **Ein Projekt erstellen**  
 - [[Instrumente erstellen]]   
+- [[Sprache in Surveys]] 
 - [[Online Designer]]   
 - [[Data Dictionary]]    
 - [[Redcap im Ethikantrag]]  
