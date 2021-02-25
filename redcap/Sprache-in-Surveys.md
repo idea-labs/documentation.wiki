@@ -1,4 +1,4 @@
-Ab sofort besteht die Möglichkeit in Surveys für alle systemseitigen Meldungen, Buttons u.ä. als Standardsprache Deutsch einzustellen. Für neue Projekte wird Deutsch zukünftig die Standardsprache sein. Für alle bereits erstellten Projekte kann die Sprache für Surveys ebenfalls auf Deutsch umgestellt werden. Dafür bitte eine kurze Mail an einen ✉️ [Admin](mailto:redcap@idea-frankfurt.eu) schicken, am besten mit Angabe der Projekt-ID. Wenn Ihr bei einem neuen Projekt Englisch als Survey-Sprache verwenden wollt, vermerkt das bitte im Anmerkungsfeld bei der Projekterstellung. Die Sprachumstellung betrifft **nur Surveys**, also das, was Versuchspersonen zu sehen bekommen. Alle übrigen Bereiche bleiben weiterhin auf Englisch. Allerdings ist die Sprachumstellung an einigen wenigen Stellen global wirksam, sodass Euch auch außerhalb von Surveys vereinzelt deutsche Begriffe begegnen können (z.B. statt "Survey Queue" "Ihre Umfragen").   
+Ab sofort besteht die Möglichkeit in Surveys für alle systemseitigen Meldungen, Buttons u.ä. als Standardsprache Deutsch einzustellen. Für neue Projekte wird Deutsch zukünftig die Standardsprache sein. Für alle bereits erstellten Projekte kann die Sprache für Surveys ebenfalls auf Deutsch umgestellt werden. Dafür bitte eine kurze Mail an einen ✉️ [Admin](mailto:redcap@idea-frankfurt.eu) schicken, am besten mit Angabe der Projekt-ID. Wenn Ihr bei einem neuen Projekt Englisch als Survey-Sprache verwenden wollt, vermerkt das bitte im Anmerkungsfeld bei der Projekterstellung. Die Sprachumstellung betrifft **nur Surveys**, also das, was Versuchspersonen zu sehen bekommen. Alle übrigen Bereiche bleiben weiterhin auf Englisch. Allerdings ist die Sprachumstellung an einigen wenigen Stellen global wirksam, sodass Euch auch außerhalb von Surveys vereinzelt deutsche Begriffe begegnen können (z.B. heißt es statt "Survey Queue" jetzt "Ihre Umfragen").   
 
 [[images/sprache1.png]]
 
@@ -11,7 +11,7 @@ Mit diesem externen Modul lassen sich (fast) alle Meldungen des Systems überset
 - individuelle und projektspezifische Übersetzungen vorzunehmen   
 - Fehler in den Übersetzungen sofort zu korrigieren 
 
-Zum Modul gelangt Ihr in der rechten Spalte unter Applications über "External Moduls". Hier klickt Ihr neben dem Modul "Language Editor" auf "Configure". 
+Zum Modul gelangt Ihr in der rechten Spalte unter "Applications" über "External Moduls". Hier klickt Ihr neben dem Modul "Language Editor" auf "Configure". 
 
 [[images/sprache2.png]]
 
@@ -37,7 +37,7 @@ Das externe Modul lässt sich nicht zwischen Projekten verschieben. Wenn Ihr jed
 
 [[images/sprache5.png]]
 
-Diese Meldung ist besonders schwierig, da sie auch keinen Hinweis darauf gibt, wenn als Dezimaltrennzeichen ein Komma statt eines Punkts verwendet wurde. Dieses Problem besteht allerdings nur, wenn ein bestimmtes Zahlenformat vorgegeben ist [(Validierung).](https://github.com/idea-labs/documentation/wiki/Anlegen-von-Variablen#validation)
+Diese Meldung ist besonders schwierig, da sie auch keinen Hinweis darauf gibt, wenn als Dezimaltrennzeichen fälschlicherweise ein Komma statt eines Punkts verwendet wurde. Dieses Problem besteht allerdings nur, wenn ein bestimmtes Zahlenformat vorgegeben ist [(Validierung).](https://github.com/idea-labs/documentation/wiki/Anlegen-von-Variablen#validation)
 
 **"Survey Queue" im Online-Designer**  
-Die Übersetzung von Survey Queue als "Ihre Umfragen", die notwendig ist, wenn die Befragten die Survey Queue sehen, wird auch im Online Designer wirksam. 
+Die Übersetzung von "Survey Queue" als "Ihre Umfragen", die notwendig ist, wenn die Befragten die Survey Queue sehen sollen, wird auch im Online Designer wirksam. 
