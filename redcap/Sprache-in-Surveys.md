@@ -2,7 +2,7 @@ Als Sprache für Surveys ist für alle ab März 2021 neu erstellten Projekte als
 
 [[images/sprache1.png]]
 
-Solltet Ihr in den deutschen Meldungen Fehler entdecken oder fehlen Euch Übersetzungen (in Surveys), bitten wir um eine kurze Mitteilung. Die Änderungen können dann beim nächsten Update aktiviert werden. Wenn Ihr direkt Änderungen in den Spracheinstellungen vornehmen wollt, könnt Ihr das externe Modul "Language Editor" nutzen. 
+Solltet Ihr in den deutschen Meldungen Fehler entdecken oder fehlen Euch Übersetzungen (in Surveys), bitten wir um eine kurze Mitteilung mit ID der Meldung (✉️ [annett.wilde@dipf.de](mailto:annett.wilde@dipf.de)). Die Änderungen können dann beim nächsten Update aktiviert werden. Wenn Ihr direkt Änderungen in den Spracheinstellungen vornehmen wollt, könnt Ihr das externe Modul "Language Editor" nutzen. 
 
 ## Das externe Modul "Language Editor"
 
@@ -19,7 +19,7 @@ Zum Modul gelangt Ihr in der rechten Spalte unter Applications über "External M
 
 Das Modul ist einfach zu bedienen: Ihr gebt die ID Eurer Meldung ein sowie Eure Übersetzung. Mit dem Plus-Zeichen könnt Ihr weitere Übersetzungen hinzufügen, mit dem Minus Übersetzungen löschen. 
 
-Um eine Meldung bearbeiten zu können, benötigt Ihr die ID dieser Meldung (z.B. survey_04). Die ID könnt Ihr am schnellsten herausfinden, indem Ihr den Text oder einen Teil des Texts der Meldung im Suchfeld eingebt. 
+Um eine Meldung bearbeiten zu können, benötigt Ihr die ID dieser Meldung (z.B. survey_04). Die ID könnt Ihr herausfinden, indem Ihr den Text oder einen Teil des Texts der Meldung im Suchfeld eingebt. Alternativ könnt Ihr für die Suche auch unsere [📄 Excel-Übersichtsdatei](https://cloud.dipf.de/s/tcRnzbiEMaTXZDe) zu IDs und ihren Übersetzungen nutzen.
  
 Wichtig ist, jede Übersetzung auch auszuprobieren, da sie im Kontext des Surveys möglicherweise anders wirkt als im Language Editor. Zudem bestehen Meldungen häufig aus mehreren IDs, hier solltet Ihr überprüfen, ob auch alles zusammenpasst. 
 
