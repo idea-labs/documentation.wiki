@@ -10,6 +10,7 @@ Mit diesem externen Modul lassen sich (fast) alle Meldungen des Systems überset
 - Meldungen außerhalb von Surveys zu übersetzen  
 - individuelle und projektspezifische Übersetzungen vorzunehmen   
 - Fehler in den Übersetzungen sofort zu korrigieren 
+- Meldungen in einer anderen Sprache als Deutsch oder Englisch anzeigen zu lassen
 
 Zum Modul gelangt Ihr in der rechten Spalte unter "Applications" über "External Moduls". Hier klickt Ihr neben dem Modul "Language Editor" auf "Configure". 
 
