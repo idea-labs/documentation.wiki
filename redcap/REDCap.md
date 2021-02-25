@@ -15,6 +15,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
  
 **Ein Projekt erstellen**  
 - Ein neues Projekt starten  
+- [[Sprache in Surveys]]
 - [[Instrumente erstellen]]
 - [[Online Designer]]
 - [[Data Dictionary]]   
