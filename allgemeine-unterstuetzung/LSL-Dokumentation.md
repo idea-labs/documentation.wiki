@@ -21,19 +21,25 @@ Die Versuchspersonen hören in schneller Reihenfolge 200 Tonsignale, von denen 3
 
 Im PsychoPy Experiment wird in einem ersten Skript-Einschub (*lsl_setup*), der Stream für die zu sendenden Marker initialisiert. Das dafür notwendige Modul *pylsl* ist standarmäßig in PsychoPy installiert:
 
-`from pylsl import StreamInfo, StreamOutlet # import required classes`  
-`info = StreamInfo(name='TriggerStream', type='Markers', channel_count=1,`  
-`channel_format='int32', source_id='Example')` 
-`# sets variables for object info`  
-`outlet = StreamOutlet(info) # initialize stream.`  
+```python
+from pylsl import StreamInfo, StreamOutlet # import required module 
+
+info = StreamInfo(name='TriggerStream', type='Markers', channel_count=1, 
+	channel_format='int32', source_id='Example') # defines marker stream
+
+outlet = StreamOutlet(info) # initialize stream.
+```
 
 Der Name in StreamInfo kann angepasst werden, um zwischen den TriggerStreams von mehreren Versuchspersonen zu unterscheiden.
 
 Der zweite Skript-Einschub (*lsl_send_marker*) befindet sich im eigentichen Trial. Hier wird mit dem Befehl *push_sample()* für den vorher definierten *outlet* ein Wert gesendet, der sich aus der zu dem Stimulus gehörenden Wert (*trigger_number*, entweder 5 oder 10) ergibt. Es wird dann 5 ms gewartet und der Wert *0* gesendet.  
 
-`outlet.push_sample(x=[trigger_number])`  
-`core.wait(0.005)`  
-`outlet.push_sample(x=[0])`
+```python
+outlet.push_sample(x=[trigger_number]) 
+core.wait(0.005)
+outlet.push_sample(x=[0])
+```
+
 
 ## Weitere Apps
 
