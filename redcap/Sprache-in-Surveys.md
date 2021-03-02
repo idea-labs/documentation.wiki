@@ -36,6 +36,7 @@ Das externe Modul lässt sich nicht zwischen Projekten verschieben. Wenn Ihr jed
 - Die Meldung "Close" in manchen Popup-Fenstern. Wenn Ihr auf Meldungen stoßt, in denen "Close" nicht übersetzt ist, dann liegt das daran, dass das momentan nicht möglich ist. 
 - Die Spezifizierung eines Datumsformats: D-M-Y u.ä.   
 - Die meisten Dialoge und Meldungen beim Datei-Upload
+- "Attachment" bei Variablen mit Dateien zum Download
 - Die Validierung bestimmter Zahlenformate: Der erste Teil "Erforderliches Format:" lässt sich übersetzen, nicht jedoch der zweite Teil.
 
 [[images/sprache5.png]]
