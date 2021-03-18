@@ -8,7 +8,7 @@ Eine weitere Möglichkeit, um das Projekt und die Instrumente zu bearbeiten, bie
 **Ein wichtiger Hinweis, bevor Ihr mit dem Data Dictionary arbeitet:** Beim Upload des überarbeiteten Data Dictionary werden **ALLE** Instrumente und Felder überschrieben. Das bedeutet, Ihr solltet: 
 - nicht parallel mit Data Dictionary und Online Designer arbeiten, sondern immer nur in einem von beiden.
 - wenn Ihr abwechselnd mit Data Dictionary und Online Designer arbeitet, immer das aktuelle Data Dictionary herunterladen.  
-- zwischendurch immer wieder einen [Snapshot](|https://github.com/idea-labs/documentation/wiki/Instrumente-erstellen#aktuellen-fragebogen-w%C3%A4hrend-der-bearbeitung-sichern) des aktuellen Data Dictionary erstellen 
+- zwischendurch immer wieder einen [Snapshot](https://github.com/idea-labs/documentation/wiki/Instrumente-erstellen#aktuellen-fragebogen-w%C3%A4hrend-der-bearbeitung-sichern) des aktuellen Data Dictionary erstellen 
 
 Achtet des weiteren darauf, **immer im CSV-Format zu speichern** (Ihr werdet beim Speichern des Dokuments danach gefragt), ansonsten lässt sich das Data Dictionary nicht hochladen.
 
