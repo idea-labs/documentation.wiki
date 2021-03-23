@@ -29,7 +29,7 @@ dies über einen E-Mail-Verteiler (siehe Punkt 2.1) und/oder einen
 öffentlichen Link (Public Survey Link, siehe Punkt 2.2) machen. 
 Falls Ihr doch keinen Survey verwenden wollt oder es nur mal ausprobieren möchtet, könnt Ihr es jederzeit wieder deaktivieren. Hinweise dazu findet Ihr am Ende dieser Seite. Tipps zum ansprechenden Gestalten von Surveys haben wir auf einer [[extra Seite zusammengefasst|Surveys-gestalten]].
 
-**Wichtiger Hinweis zum Versenden von Surveys:** Um Proband&ast;innen eine Online-Umfrage per E-Mail zuzuschicken, gibt es zwei Möglichkeiten: Der öffentliche Umfrage-Link (Public Survey Link) und die Teilnahmeliste mit Survey Invitation. Um zu verhindern, dass Eure E-Mails als Spam klassifiziert werden und nicht ankommen, solltet Ihr zum Versand in beiden Fällen **immer eine DIPF-E-Mail-Adresse nutzen.** Beim Versand über Teilnahmeliste müsst Ihr dann möglicherweise eine andere als die voreingestellte E-Mail-Adresse verwenden. Falls Ihr keine DIPF-Adresse habt, aber am DIPF arbeitet (als Praktikant&ast;in, Hiwi oder Masterand&ast;in), bittet die Person, die für das Projekt verantwortlich ist, einen DIPF-E-Mail-Account für das Projekt einzurichten. In allen anderen Fällen wendet euch bitte an einen ✉️ [Admin](mailto:redcap@idea-frankfurt.eu).
+**Wichtiger Hinweis zum Versenden von Surveys:** Um Proband&ast;innen eine Online-Umfrage per E-Mail zuzuschicken, gibt es zwei Möglichkeiten: Den öffentlichen Umfrage-Link (Public Survey Link) und die Teilnahmeliste mit Survey Invitation. Um zu verhindern, dass Eure E-Mails als Spam klassifiziert werden und nicht ankommen, solltet Ihr zum Versand in beiden Fällen **immer eine DIPF-E-Mail-Adresse nutzen.** Beim Versand über Teilnahmeliste müsst Ihr dann möglicherweise eine andere als die voreingestellte E-Mail-Adresse verwenden. Falls Ihr keine DIPF-Adresse habt, aber am DIPF arbeitet (als Praktikant&ast;in, Hiwi oder Masterand&ast;in), bittet die Person, die für das Projekt verantwortlich ist, einen DIPF-E-Mail-Account für das Projekt einzurichten. In allen anderen Fällen wendet euch bitte an einen ✉️ [Admin](mailto:redcap@idea-frankfurt.eu).
 
 # 1. Survey als Teil eines Projektes
 
@@ -208,9 +208,8 @@ teilnehmenden Personen zu identifizieren. Dies können der Name oder andere Attr
 
 ##  2.2. Die Einladung von Versuchspersonen über einen öffentlich zugänglichen Link
 
-Der Link zu Eurem Survey ist zum kopieren unter dem Reiter „Public
-Survey Link“ unter dem Punkt „Manage survey participants“ verfügbar.
-Diesen könnt Ihr beliebig auf Hompages oder in E-Mails einbetten.
+Der Link zu Eurem Survey ist zum Kopieren im linken Menü unter "Survey Distribution Tools" verfügbar.
+Diesen könnt Ihr beliebig auf Homepages oder in E-Mails einbetten. Neben der Public Survey URL könnt Ihr auch einen QR-Code erstellen oder den Link zur Umfrage beliebig kürzen oder anpassen. Wir empfehlen, am besten einen Custom Survey Link zu erstellen. Ihr könnt dem Link z.B. den Namen Eures Projekts geben. 
 
 
 [[images/survey22.png]]
@@ -336,7 +335,7 @@ nicht gelöscht.
 
 [[images/survey19.png]]
 
-## 3.6. Fragebogenbearbeitung nach dem Speichern ermöglichen
+## 3.6. Bearbeitung des Fragebogens nach dem Speichern ermöglichen
 In den Survey Settings könnt Ihr "Save and Return Later" erlauben. 
 
 [[images/survey23.png]]
