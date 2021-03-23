@@ -29,6 +29,7 @@ dies über einen E-Mail-Verteiler (siehe Punkt 2.1) und/oder einen
 öffentlichen Link (Public Survey Link, siehe Punkt 2.2) machen. 
 Falls Ihr doch keinen Survey verwenden wollt oder es nur mal ausprobieren möchtet, könnt Ihr es jederzeit wieder deaktivieren. Hinweise dazu findet Ihr am Ende dieser Seite. Tipps zum ansprechenden Gestalten von Surveys haben wir auf einer [[extra Seite zusammengefasst|Surveys-gestalten]].
 
+**Wichtiger Hinweis zum Versenden von Surveys:** Um Proband&ast;innen ein Survey zuzuschicken, gibt es zwei Möglichkeiten: Der öffentliche Umfrage-Link (Public Survey Link) und die Teilnahmeliste mit Survey Invitation. Um zu verhindern, dass Eure E-Mails als Spam klassifiziert werden und nicht ankommen, solltet Ihr zum Versand in beiden Fällen **immer eine DIPF-E-Mail-Adresse nutzen.** Beim Versand über Teilnahmeliste müsst Ihr dann möglicherweise eine andere als die voreingestellte E-Mail-Adresse verwenden. Falls Ihr keine DIPF-Adresse habt, aber am DIPF arbeitet (als Praktikant&ast;in, Hiwi oder Masterand&ast;in), bittet die Person, die für das Projekt verantwortlich ist, einen DIPF-E-Mail-Account für das Projekt einzurichten. In allen anderen Fällen wendet euch bitte an einen Admin.
 
 # 1. Survey als Teil eines Projektes
 
