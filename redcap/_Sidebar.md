@@ -4,7 +4,7 @@
 - [[Startseite]]  
 - [[Dual Authentification]]   
 - [[Tipps für erfolgreiche Nutzung|Hinweise-für-neue-User]]   
-- [[Neu in REDCap|Neuerungen]]
+- [[Neue Features in REDCap|Neuerungen]]
  
 **Ein Projekt erstellen**  
 - [[Instrumente erstellen]]   
