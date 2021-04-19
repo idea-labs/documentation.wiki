@@ -1,10 +1,13 @@
 [[Home]] > [[REDCap]]
 
++
+- [[Neue Features in REDCap|Neuerungen]]  
+
 **Getting Started**  
 - [[Startseite]]  
 - [[Dual Authentification]]   
-- [[Tipps für erfolgreiche Nutzung|Hinweise-für-neue-User]]   
-- [[Neue Features in REDCap|Neuerungen]]
+- [[Tipps für erfolgreiche Nutzung|Hinweise-für-neue-User]]  
+ 
  
 **Ein Projekt erstellen**  
 - [[Instrumente erstellen]]   
