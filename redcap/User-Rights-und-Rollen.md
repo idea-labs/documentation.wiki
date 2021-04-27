@@ -3,7 +3,9 @@ Wenn man ein Projekt erstellt hat und es anderen REDCap-Nutzer/-innen zugänglic
 
 Man kann in unterschiedlichen Projekten unterschiedliche Rollen innehaben. Rollen lassen sich an die Erfordernisse des jeweiligen Projekts anpassen und auch nachträglich noch verändern. Beim Anlegen eines neuen Projekts sollte immer das IDeA/DIPF-Template gewählt werden, hier sind verschiedene Rollen voreingestellt. 
 
-#### Übersicht über die bereits voreingestellten Rollen  
+**Achtung:** Wenn Ihr selbst ein Projekt beantragt habt, fehlen Euch die Rechte  "Delete Records" und "Rename Records". Insbesondere die Möglichkeit, Records zu löschen, werdet Ihr früher oder später brauchen. Um diese Rechte zu bekommen könnt Ihr entweder Euch selbst die Rolle "Prinicipal Investigator" zuweisen oder Ihr bleibt ohne Rolle und gebt Euch über das Auswahlmenü die fehlenden Rechte. Beides ist am Ende dieser Seite beschrieben. Auch wenn Euch andere Rechte fehlen (insbesondere das Recht, Surveys nachträglich zu bearbeiten) könnt Ihr auf diesem Weg verändern.  
+
+### Übersicht über die bereits voreingestellten Rollen  
 Die am häufigsten verwendeten Rollen sind Principal Investigator und Research Assistant. 
  
 **- Principal Investigator:** Personen mit dieser Rolle sind hauptverantwortlich für das REDCap-Projekt, müssen jedoch nicht zwangsläufig das eigentliche Forschungsprojekt leiten. Diese Rolle hat die meisten Rechte, sie darf etwa User Rights vergeben, Daten exportieren und importieren oder Fälle löschen.
