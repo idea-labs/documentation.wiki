@@ -32,10 +32,12 @@ Das externe Modul lässt sich nicht zwischen Projekten verschieben. Wenn Ihr jed
 [[images/sprache4.png]]
 
 ## Hinweise
-**Einige wenige Meldungen lassen sich nicht übersetzen:**   
+Einige Meldungen lassen sich bisher nicht übersetzen, diese haben wir im Folgenden zusammengestellt. Solltet Ihr bei der Erstellung von Umfragen weitere Meldungen oder Buttons finden, die sich nicht übersetzen lassen, freuen wir uns über eine Mitteilung. Bitte nennt dabei den genauen Wortlaut der Meldung und den Kontext.
+
+### Folgende Meldungen lassen sich bisher nicht übersetzen   
 - Die Meldung "Close" in manchen Popup-Fenstern. Wenn Ihr auf Meldungen stoßt, in denen "Close" nicht übersetzt ist, dann liegt das daran, dass das momentan nicht möglich ist. 
 - Die Spezifizierung eines Datumsformats: D-M-Y u.ä.   
-- Die meisten Dialoge und Meldungen beim Datei-Upload
+- Die meisten Dialoge und Meldungen beim Datei-Upload (s.u.)
 - "Attachment" bei Variablen mit Dateien zum Download
 - Die Validierung bestimmter Zahlenformate: Der erste Teil "Erforderliches Format:" lässt sich übersetzen, nicht jedoch der zweite Teil.
 
@@ -43,5 +45,25 @@ Das externe Modul lässt sich nicht zwischen Projekten verschieben. Wenn Ihr jed
 
 Diese Meldung ist besonders schwierig, da sie auch keinen Hinweis darauf gibt, wenn als Dezimaltrennzeichen fälschlicherweise ein Komma statt eines Punkts verwendet wurde. Dieses Problem besteht allerdings nur, wenn ein bestimmtes Zahlenformat vorgegeben ist [(Validierung).](https://github.com/idea-labs/documentation/wiki/Anlegen-von-Variablen#validation)
 
-**"Survey Queue" im Online-Designer**  
+### Meldungen bei der Nutzung des Fields "File Upload"   
+Hier können im Laufe des Prozesses des Hochladens und insbesondere des Löschens von hochgeladenen Dateien eine Reihe von Meldungen nicht übersetzt werden. Die Meldungen werden im Folgenden im jeweiligen Kontext beschrieben:  
+
+**Wenn man auf „Hochladen" klickt, ohne eine Datei ausgewählt zu haben:**
+- ERROR (ist nicht eine der folgenden IDs: dataqueries_314, global_0, data_import_tool_41)
+- You must first choose a file to upload (ist nicht die ID messaging_180)
+
+**Nach dem Hochladen einer Datei erscheint kurzzeitig folgende Meldung:**
+- File was successfully uploaded
+
+**Wenn eine hochgeladene Datei gelöscht werden soll:**
+- Delete file
+- Are you sure you want to permanently remove this file?
+- Yes, delete it
+- Cancel
+
+**Nach dem Löschen der Datei erscheint kurz folgendes Dialogfenster:**
+- File deleted
+- The file „xy“ has been deleted.
+
+### "Survey Queue" im Online-Designer  
 Die Übersetzung von "Survey Queue" als "Ihre Umfragen", die notwendig ist, wenn die Befragten die Survey Queue sehen sollen, wird auch im Online Designer wirksam. 
