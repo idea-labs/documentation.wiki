@@ -1,6 +1,13 @@
 Wir listen hier auf, was seit dem letzten Update neu in REDCap ist und was es an zukünftigen Neuerungen gibt. Die Auswahl ist eher selektiv und danach gerichtet, was uns interessant erscheint. Es kann also gut sein, dass Ihr Neuerungen entdeckt, die hier nicht aufgelistet sind. Aber vielleicht ist auch in dieser Liste für Euch etwas dabei. Probiert es aus!
 
 ## Coming soon 
+### Version 11.0.0
+**New feature: Project Dashboards**  
+Project Dashboards are pages with dynamic content that can be added to a project. They can utilize special Smart Variables called Smart Functions, Smart Tables, and Smart Charts (described below) that can perform aggregate mathematical functions, display tables of descriptive statistics, and render various types of charts, respectively. User access privileges are customizable for each dashboard, and anyone with Project Design privileges can create and edit them. 🔗 [Example dashboard](https://redcap.link/dash1)
+
+**Setting project dashboards as “public”**: If enabled at the system-level, any project dashboard can be enabled as “public”, which means it can be accessed at a unique URL that does not require any authentication. Making a dashboard public is useful if you wish for people to view it without having to be REDCap users or log into REDCap. Public dashboards are simply standalone pages that can be viewed by anyone with a link to them. Users can opt to create a custom/short url (via the https://redcap.link service) for any project dashboard that is enabled as “public”.
+
+
 ### Version 10.9.3
 **Change:** The **@PREFILL action tag has been renamed to @SETVALUE**, which more accurately captures how it behaves. Some confusion had occurred regarding this action tag's behavior simply because of its name. This change to the name is backward compatible so that projects already using @PREFILL will still work with its legacy counterpart (i.e., @PREFILL and @SETVALUE will work equivalently), but @SETVALUE will be the preferred name going forward. The description of the @SETVALUE action tag in the Action Tags documentation notes this name change.  
 
