@@ -206,10 +206,10 @@ teilnehmenden Personen zu identifizieren. Dies können der Name oder andere Attr
 
 [[images/survey21.png]]
 
-##  2.2. Die Einladung von Versuchspersonen über einen öffentlich zugänglichen Link
+##  2.2. Versuchspersonen über einen öffentlichen Link einladen (Public Survey Link)
 
 Der Link zu Eurem Survey ist zum Kopieren im linken Menü unter "Survey Distribution Tools" verfügbar.
-Diesen könnt Ihr beliebig auf Homepages oder in E-Mails einbetten. Neben der Public Survey URL könnt Ihr auch einen QR-Code erstellen oder den Link zur Umfrage beliebig kürzen oder anpassen. Wir empfehlen, am besten einen Custom Survey Link zu erstellen. Ihr könnt dem Link z.B. den Namen Eures Projekts geben. 
+Diesen könnt Ihr beliebig auf Homepages oder in E-Mails einbetten. Neben der Public Survey URL könnt Ihr auch einen QR-Code erstellen oder den Link zur Umfrage beliebig kürzen oder anpassen. Wir empfehlen sehr, einen individualisierten Link zu erstellen, der nach Möglichkeit den Projektnamen enthält. Das macht Ihr über einen Klick auf "Custom Survey Link". 
 
 
 [[images/survey22.png]]
