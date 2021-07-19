@@ -15,14 +15,14 @@ Ein kleiner Teil des Testbestands ist noch nicht inventarisiert und damit noch n
 
 Da ein kleiner Teil des Testotheksbestands nur in jeweils einem der beiden Verzeichnisse aufgelistet ist, solltet Ihr momentan tatsächlich in beiden Verzeichnissen nachschauen, wenn Ihr etwas nicht gleich findet. Dies ist jedoch nur eine Übergangslösung, perspektivisch soll nur noch der Bibliothekskatalog genutzt werden. 
 
-Falls ein Test oder Trainingsmaterial nicht im Bestand vorhanden ist (oder nur eine veraltete Version), gibt es meist die Möglichkeit, das anzuschaffen. Wendet Euch dafür an [👤 Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde). 
+Falls ein Test oder Trainingsmaterial nicht im Bestand vorhanden ist (oder nur eine veraltete Version), gibt es meist die Möglichkeit, das anzuschaffen. Wendet Euch dafür an [✉️ Annett Wilde](mailto:annett.wilde@dipf.de). 
 
 ## Testhefte zur freien Verwendung ##
 Neben Tests zur Ausleihe gibt es auch **Testhefte**, die in anderen Projekten übrig geblieben sind und die gerne verwendet werden können (für Studien aber z.B. auch für Seminare). 
    
 **[📄 Aktuelle Übersicht über verfügbare Testhefte](https://cloud.dipf.de/s/orD3eR7yrwM17IM)**
 
-> Testhefte müssen nicht ausgeliehen (und auch nicht zurückgegeben) werden. Schreibt jedoch bitte eine E-Mail an [👤 Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde) mit Namen und Anzahl der entnommenen Testhefte, damit die Übersicht aktualisiert werden kann.  
+> Testhefte müssen nicht ausgeliehen (und auch nicht zurückgegeben) werden. Schreibt jedoch bitte eine E-Mail an [✉️ Annett Wilde](mailto:annett.wilde@dipf.de) mit Namen und Anzahl der entnommenen Testhefte, damit die Übersicht aktualisiert werden kann.  
 
 ## Links zum Thema Testen und Testverfahren: ##   
 - [🔗 Hogrefe-Testzentrale](https://www.testzentrale.de/)  
