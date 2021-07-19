@@ -1,11 +1,20 @@
-* Die Ausleihe funktioniert bis auf weiteres wie bisher über Eintrag in die ausliegende Liste. Bitte auch kurzzeitige Ausleihen immer eintragen! Bei der Ausleihe **unbedingt** Namen **und** Projekt angeben.  
-* Falls Hilfskräfte oder Praktikant*innen etwas für euch ausleihen sollen, stellt sie bitte einmal in der Bibliothek vor und sagt, dass sie für euch ausleihen. 
-* Es gibt keine Ausleihfrist, wenn jedoch jemand anderes einen Test haben möchte, würden wir Euch bitten, ihn zurückzugeben. Daneben wäre es sinnvoll, wenn Ihr ab und an überprüft, ob Ihr entliehene Materialien noch benötigt und sie gegebenenfalls zurückzugeben. 
-* Außerdem möchten wir Euch sehr ans Herz legen, **die Testothek immer zu informieren, wenn Ihr Tests an andere weitergebt** (einfach eine Mail an [👤 Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde) schicken).  
-* Wenn Ihr **Testhefte** verwenden möchtet, bitte Namen der Testhefte und Anzahl in die Ausleihliste eintragen, sodass wir unsere Übersicht aktualisieren können. Testhefte müssen natürlich nicht zurückgegeben werden. 
+## Ausleihe ##
 
-**Hinweis zum Testarchiv der Bibliothek:**  
-Im gleichen Raum mit der Testothek befindet sich auch das Testarchiv der Bibliothek. **Bitte leiht nur Tests mit unserer Signatur über die Testothek aus.** Sie stehen zum größten Teil in den Schränken eins bis fünf, nur einige wenige Koffer und Kisten stehen im Regal. Die Tests in den offenen Regalen gehören der Bibliothek und können ganz normal über die Bibliothek ausgeliehen werden. 
+Die Ausleihe aus dem Testotheksbestand erfolgt am Tresen der Bibliothek. 
+
+## Leihfristen ##
+Für **DIPF-Mitarbeiter*innen** gelten für die Testothek die gleichen Leihfristen wie für den restlichen Bestand der Bibliothek. Auch Tests müssen einmal pro Jahr in der Bibliothek vorgelegt werden. Für **IDeA-Mitglieder, die nicht am DIPF angestellt sind**, gilt eine Leihfrist von einem halben Jahr, die zweimal aktiv um 90 Tage verlängert werden kann. Die Bibliothek hat eine aktuelle Liste der IDeA-Mitglieder. 
+
+## Ausleihe durch Hilfskräfte ##
+Auch Hilfskräfte oder Praktikant&#42;innen können für Wissenschaftler&#42;innen aus dem Bestand der Testothek ausleihen. Wenn möglich, sollten alle, die für jemanden ausleihen, in der Bibliothek einmal vorgestellt werden oder es sollte die Bibliothek per E-Mail informiert werden (ausleihe@dipf.de). Bitte bei E-Mails die Testothek betreffend immer Annett Wilde mit in CC setzen.  
+
+## Vormerkungen ##  
+Entliehene Tests können vorgemerkt werden. Sie sollten dann zurückgegeben werden. Sollten die Tests nicht zurückgegeben werden können, weil sie aktuell benötigt werden, bitte einfach formlos eine E-Mail an Annett Wilde sowie an ausleihe@dipf.de schreiben. In Einzelfällen können  dann Vormerkungen auch wieder gelöscht werden. 
+
+Wie versuchen auf diese Weise einen Mittelweg zu finden, sodass einerseits Tests möglichst vielen zur Verfügung stehen, andererseits aber Projekte Tests auch solange behalten können, wie sie sie benötigen. 
+
+## "Alte" Ausleihen ##
+Materialien der Testothek, die ausgeliehen wurden, bevor die Testothek inventarisiert wurde, können ebenfalls ganz normal am Bibliothekstresen zurückgegeben werden. 
 
 
 
