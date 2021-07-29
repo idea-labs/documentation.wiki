@@ -1,15 +1,17 @@
 [[Home]] > [[REDCap]]
 
-+
+
 - [[Neue Features in REDCap|Neuerungen]]  
 
-**Getting Started**  
+**Getting Started**   
+
 - [[Startseite]]  
 - [[Dual Authentification]]   
 - [[Tipps für erfolgreiche Nutzung|Hinweise-für-neue-User]]  
  
  
 **Ein Projekt erstellen**  
+
 - [[Instrumente erstellen]]   
 - [[Sprache in Surveys]] 
 - [[Online Designer]]   
@@ -22,6 +24,7 @@
 - [[Development und Production|Development-and-Production]]   
 
 **Projekte durchführen**  
+
 - [[Surveys (Online-Fragebogen)|Surveys]]  
 - [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]  
 - [[Anonymität in Surveys|Anonymität]]    
