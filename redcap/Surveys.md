@@ -27,7 +27,7 @@ um Teilnehmende zu Eurem Projekt einzuladen.
 Wenn Ihr Personen zu Eurem Projekt einladen möchtet, könnt Ihr
 dies über einen E-Mail-Verteiler (siehe Punkt 2.1) und/oder einen
 öffentlichen Link (Public Survey Link, siehe Punkt 2.2) machen. 
-Falls Ihr doch keinen Survey verwenden wollt oder es nur mal ausprobieren möchtet, könnt Ihr es jederzeit wieder deaktivieren. Hinweise dazu findet Ihr am Ende dieser Seite. Tipps zum ansprechenden Gestalten von Surveys haben wir auf einer [[extra Seite zusammengefasst|Surveys-gestalten]].
+Falls Ihr doch keinen Survey verwenden wollt oder es nur mal ausprobieren möchtet, könnt Ihr es jederzeit wieder deaktivieren. Hinweise dazu findet Ihr am Ende dieser Seite. Tipps zum ansprechenden Gestalten von Surveys haben wir auf einer [[extra Seite zusammengefasst|Tipps-zur-Gestaltung-von-Online-Surveys]].
 
 **Wichtiger Hinweis zum Versenden von Surveys:** Um Proband&ast;innen eine Online-Umfrage per E-Mail zuzuschicken, gibt es zwei Möglichkeiten: Den öffentlichen Umfrage-Link (Public Survey Link) und die Teilnahmeliste mit Survey Invitation. Um zu verhindern, dass Eure E-Mails als Spam klassifiziert werden und nicht ankommen, solltet Ihr zum Versand in beiden Fällen **immer eine DIPF-E-Mail-Adresse nutzen.** Beim Versand über Teilnahmeliste müsst Ihr dann möglicherweise eine andere als die voreingestellte E-Mail-Adresse verwenden. Falls Ihr keine DIPF-Adresse habt, aber am DIPF arbeitet (als Praktikant&ast;in, Hiwi oder Masterand&ast;in), bittet die Person, die für das Projekt verantwortlich ist, einen DIPF-E-Mail-Account für das Projekt einzurichten. In allen anderen Fällen wendet euch bitte an einen ✉️ [Admin](mailto:redcap@idea-frankfurt.eu).
 
@@ -77,7 +77,7 @@ Stelle stehen.
 Survey-Einstellungen können mit E-Mail-Adressen der teilnehmenden Personen verknüpft werden. Die Einladungen mit dem Link zum Survey werden dann direkt an die
 E-Mail-Adressen verschickt, die von den teilnehmenden Personen angegeben worden
 sind. Die Angaben im Survey werden dann auch auch unter der
-dazugehörigen Record-ID gespeichert. Beachtet dazu jedoch die Hinweise zur [[Anonymität]] bei der Datenerfassung. 
+dazugehörigen Record-ID gespeichert. Beachtet dazu jedoch die Hinweise zur [[Anonymität|Anonymität-in-Surveys]] bei der Datenerfassung. 
 
 Sofern Ihr es noch nicht gemacht habt, legt (am besten im Instrument
 “Personal Information”) eine Variable an, unter der die E-Mail-Adresse
@@ -106,7 +106,7 @@ dennoch das Einladen und den Umgang mit Surveys zuvor üben.
 
 [[images/survey7.png]]
 
-<span style="color:red"> **Achtung**: </span>Das Problem bei dieser Vorgehensweise ist (darauf werdet Ihr auch von REDCap hingewiesen), dass Umfragen dann nicht mehr [[anonym|Anonymität]] sind. Ihr könnt es also nur dann verwenden, wenn die befragten Personen nicht anonym sein müssen. 
+<span style="color:red"> **Achtung**: </span>Das Problem bei dieser Vorgehensweise ist (darauf werdet Ihr auch von REDCap hingewiesen), dass Umfragen dann nicht mehr [[anonym|Anonymität-in-Surveys]] sind. Ihr könnt es also nur dann verwenden, wenn die befragten Personen nicht anonym sein müssen. 
 
 ## 1.3. Einladungen versenden (Production Modus)
 

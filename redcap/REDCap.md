@@ -11,7 +11,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - Als neue&ast;r Nutzer&ast;in einloggen   
 - [[Startseite]]  
 - [[Two-Step Authentication|Two-Step-Authentication]]  
-- [[Tipps für eine erfolgreiche Nutzung von REDCap|Hinweise-für-neue-User]] 
+- [[Tipps für eine erfolgreiche Nutzung von REDCap|Tipps-für-erfolgreiche-Nutzung]] 
  
 **Ein Projekt erstellen**  
 - Ein neues Projekt starten  
@@ -29,14 +29,14 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 
 **Projekte durchführen**  
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]   
-- [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]    
-- [[Anonymität in Surveys|Anonymität]]  
+- [[Tipps zur Gestaltung von Online-Surveys]]    
+- [[Anonymität in Surveys|Anonymität-in-Surveys]]  
 - [[Daten exportieren und importieren]]   
 -  Dateneingabe mit dem Data Entry Form  
 - [[Double Data Entry]]  
 - [[Reports erstellen]]  
 - [[Record Status Dashboard]] 
-- [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-umstrukturieren]]
+- [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-in-SPSS-nutzen]]
 
 **Links**  
 - [🔗 Hilfe und FAQs auf der REDCap-Seite](https://redcap.idea-frankfurt.eu/redcap/index.php?action=help) (Login notwendig)

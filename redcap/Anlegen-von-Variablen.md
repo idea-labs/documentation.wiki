@@ -27,7 +27,7 @@ Wir empfehlen, von Anfang an auf eine sinnvolle Benennung der Variablen zu achte
 Wir raten davon ab, das Feld "Enable auto naming of variables based upon its Field Label" anzuklicken. Dann würde das System automatisch Variablennamen vergeben, die jedoch nicht besonders aussagekräftig sind.
 
 ## Field Label  
-Das Feld "Field Label" sollte ebenfalls immer ausgefüllt werden. Einzige Ausnahme, in der Ihr das Feld "Field Label" nicht ausfüllt wäre, wenn Ihr eine leere Variable zur [[optischen Gestaltung des Fragebogens|Surveys-gestalten]] nutzt. 
+Das Feld "Field Label" sollte ebenfalls immer ausgefüllt werden. Einzige Ausnahme, in der Ihr das Feld "Field Label" nicht ausfüllt wäre, wenn Ihr eine leere Variable zur [[optischen Gestaltung des Fragebogens|Tipps-zur-Gestaltung-von-Online-Surveys]] nutzt. 
 Das Field Label entspricht einer Frage im Fragebogen ("Bitte tragen Sie Ihren Namen ein" oder "Wie ängstlich sind Sie?"). Im Gegensatz zu den Variablennamen gibt es hier keine Beschränkungen. In Fragebögen, die danach von Versuchspersonen bearbeitet werden sollen, ist eine klare und eindeutige Beschriftung der Variablen wichtig. Aber auch wenn die Daten später von Hilfskräften eingetragen oder aus einer Datei hochgeladen werden, ist ein aussagekräftiges und einzigartiges Field Label wichtig. Zum einen, damit in der Datenansicht die Variablen gut erkennbar sind (hier werden nur die Labels angezeigt) und zum anderen erhalten die Variablen im Codebuch durch die Field Labels eine aussagekräftige Beschreibung. Als Beispiel haben wir denselben Fragebogen einmal ohne und einmal mit Field Labels gestaltet sowie zum Fragebogen mit Field Label den entsprechenden Ausschnitt aus dem Codebook. 
 
 [[images/variables3.png]]
@@ -48,7 +48,7 @@ Wird das Feld "Required" angekreuzt, kann ein Fragebogen nur gespeichert werden,
 
 [[images/variables7.png]]
 
-Für die Ausfüllenden steht unter der Frage im Fragebogen in Rot "must provide value". In [Surveys kann dieser Text ausgeblendet](https://github.com/idea-labs/documentation/wiki/Surveys-gestalten#ausf%C3%BCllen-einer-variable-erzwingen) und (wenn gewünscht) durch einen deutschen Text ersetzt werden. Grundsätzlich solltet Ihr mit dieser Funktion "Required" zurückhaltend umgehen und sie nur einsetzen, wenn eine Auswertung des Fragebogens ohne diese Angabe nicht möglich ist. 
+Für die Ausfüllenden steht unter der Frage im Fragebogen in Rot "must provide value". In [Surveys kann dieser Text ausgeblendet](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#ausf%C3%BCllen-einer-variable-erzwingen) und (wenn gewünscht) durch einen deutschen Text ersetzt werden. Grundsätzlich solltet Ihr mit dieser Funktion "Required" zurückhaltend umgehen und sie nur einsetzen, wenn eine Auswertung des Fragebogens ohne diese Angabe nicht möglich ist. 
 
 ## Validation
 Unter dem Punkt Validation gibt es eine Reihe von Möglichkeiten, die die Umfrage-Teilnehmer&ast;innen dazu zwingen, bei der Eingabe auf ein bestimmtes Format zu achten (z.B. E-Mail-Adresse, Zahlen, Postleitzahl etc.). Weicht die Eingabe von diesem Format ab, erscheint eine Fehlermeldung. 

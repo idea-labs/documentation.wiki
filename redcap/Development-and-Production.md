@@ -37,11 +37,6 @@ Ansonsten muss erst ein Admin Eure Änderungen bestätigen.
 
 
 ## Hinweise zum Arbeiten im Production-Modus:  
-- Achtet bei nachträglichen Änderungen insbesondere darauf, ob die
-bearbeiteten Felder bei automatischen Berechnungen ([[Calculated Fields|Calculated-Fields]]) berücksichtigt werden.  
-- Variablennamen können im Production-Modus nicht geändert
-werden. Hier müsst Ihr das entsprechende Feld löschen und mit
-geänderter Variablenbezeichnung neu anlegen.  
-- Wenn Ihr im Production-Modus Surveys an erste Stelle setzen oder
-das initiale Survey entfernen möchtet, können Fehlermeldungen
-auftreten (siehe [[Surveys]]). 
+- Achtet bei nachträglichen Änderungen insbesondere darauf, ob die bearbeiteten Felder bei automatischen Berechnungen ([[Calculated Fields|Calculated-Fields]]) berücksichtigt werden.  
+- Variablennamen können im Production-Modus nicht geändert werden. Hier müsst Ihr das entsprechende Feld löschen und mit geänderter Variablenbezeichnung neu anlegen.  
+- Wenn Ihr im Production-Modus Surveys an erste Stelle setzen oder das initiale Survey entfernen möchtet, können Fehlermeldungen auftreten (siehe [[Surveys]]). 

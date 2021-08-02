@@ -7,7 +7,7 @@
 
 - [[Startseite]]  
 - [[Two-Step Authentication|Two-Step-Authentication]]   
-- [[Tipps für erfolgreiche Nutzung|Hinweise-für-neue-User]]  
+- [[Tipps für erfolgreiche Nutzung|Tipps-für-erfolgreiche-Nutzung]]  
  
  
 **Ein Projekt erstellen**  
@@ -26,12 +26,12 @@
 **Projekte durchführen**  
 
 - [[Surveys (Online-Fragebogen)|Surveys]]  
-- [[Tipps zur Gestaltung von Online-Surveys|Surveys-gestalten]]  
-- [[Anonymität in Surveys|Anonymität]]    
+- [[Tipps zur Gestaltung von Online-Surveys]]  
+- [[Anonymität in Surveys|Anonymität-in-Surveys]]    
 - [[Daten exportieren und importieren]]    
 -  [[Double Data Entry]]   
 -  [[Reports erstellen]]  
 - [[Record Status Dashboard]]   
-- [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-umstrukturieren]]
+- [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-in-SPSS-nutzen]]
 
 [🔍 Wiki-Suche](https://redcap.link/a5kq9kcq)
