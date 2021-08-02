@@ -4,7 +4,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 
 **Wichtiger Hinweis für Publikationen:** Wenn Ihr bei Eurer Datenerhebung mit REDCap arbeitet und daraus Publikationen entstehen, solltet Ihr REDCap in Eurer Publikation nennen. Auf der REDCap-Seite findet Ihr eine [🔗 Vorlage](https://projectredcap.org/resources/citations/) dazu, wie das aussehen kann. 
 
-**[[Neu in REDCap|Neuerungen]]**: Was ist neu seit dem letzten Update und welche Neuerungen sind geplant?
+**[[Neu in REDCap|Neue-Features-in-REDCap]]**: Was ist neu seit dem letzten Update und welche Neuerungen sind geplant?
 
 ## Themen   
 **Getting Started**  

@@ -1,7 +1,7 @@
 [[Home]] > [[REDCap]]
 
 
-- [[Neue Features in REDCap|Neuerungen]]  
+- [[Neue Features in REDCap]]  
 
 **Getting Started**   
 
