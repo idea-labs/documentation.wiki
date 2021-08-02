@@ -10,7 +10,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 **Getting Started**  
 - Als neue&ast;r Nutzer&ast;in einloggen   
 - [[Startseite]]  
-- [[Dual Authentification]]  
+- [[Two-Step Authentication|Two-Step-Authentication]]  
 - [[Tipps für eine erfolgreiche Nutzung von REDCap|Hinweise-für-neue-User]] 
  
 **Ein Projekt erstellen**  
