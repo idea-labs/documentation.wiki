@@ -11,7 +11,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - Als neue&ast;r Nutzer&ast;in einloggen   
 - [[Startseite]]  
 - [[Two-Step Authentication|Two-Step-Authentication]]  
-- [[Tipps für eine erfolgreiche Nutzung von REDCap|Tipps-für-erfolgreiche-Nutzung]] 
+- [[Tipps für eine erfolgreiche Nutzung von REDCap|Tipps-für-erfolgreiche-Nutzung]] 
  
 **Ein Projekt erstellen**  
 - Ein neues Projekt starten  
@@ -36,7 +36,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - [[Double Data Entry]]  
 - [[Reports erstellen]]  
 - [[Record Status Dashboard]] 
-- [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-in-SPSS-nutzen]]
+- [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-in-SPSS-nutzen]]
 
 **Links**  
 - [🔗 Hilfe und FAQs auf der REDCap-Seite](https://redcap.idea-frankfurt.eu/redcap/index.php?action=help) (Login notwendig)

@@ -7,7 +7,7 @@
 
 - [[Startseite]]  
 - [[Two-Step Authentication|Two-Step-Authentication]]   
-- [[Tipps für erfolgreiche Nutzung|Tipps-für-erfolgreiche-Nutzung]]  
+- [[Tipps für erfolgreiche Nutzung|Tipps-für-erfolgreiche-Nutzung]]  
  
  
 **Ein Projekt erstellen**  
@@ -32,6 +32,6 @@
 -  [[Double Data Entry]]   
 -  [[Reports erstellen]]  
 - [[Record Status Dashboard]]   
-- [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-in-SPSS-nutzen]]
+- [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-in-SPSS-nutzen]]
 
 [🔍 Wiki-Suche](https://redcap.link/a5kq9kcq)

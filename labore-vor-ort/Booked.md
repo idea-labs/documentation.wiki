@@ -10,7 +10,7 @@ Wir vergeben pro Projekt **einen** Booked-Account, Ihr könnt also den Accountna
 Folgendes bitten wir auf jeden Fall zu berücksichtigen:   
 - Bitte tragt wirklich **alle Testtermine** in den Laborräumen ein. Auch wenn sich sehr kurzfristig ein Termin ergibt oder ändert, tragt es bitte ein.  
 - Es ist sehr sinnvoll, wenn jede Person, die Termine vereinbart (egal ob Hilfskraft oder Projektleitung), diese auch selbst einträgt. So können auch kurzfristige Änderungen schnell eingetragen werden.   
-- Es sollte auf jeden Fall unter "Experimenter" der Name der Person, **die die Testung dann auch tatsächlich durchführt**, eingetragen werden. So können wir im Zweifelsfall (falls z.B. Versuchspersonen da sind, aber niemand vom Projekt) schnell die richtige Ansprechperson finden.   
+- Es sollte auf jeden Fall unter "Experimenter" der Name der Person, **die die Testung dann auch tatsächlich durchführt**, eingetragen werden. So können wir im Zweifelsfall (falls z.B. Versuchspersonen da sind, aber niemand vom Projekt) schnell die richtige Ansprechperson finden.   
 - Legt bitte für jede Testung einen eigenen Termin an, auch wenn Ihr mehrere Testungen nacheinander habt. 
 - Da in der Regel jedes Projekt einen eigenen Raum nutzt, ist es nicht notwendig Termine zu blocken. Falls es dennoch notwendig sein sollte, denkt daran nicht benötigte Termine so bald wie möglich wieder zu löschen. 
 - Bitte

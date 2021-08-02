@@ -15,7 +15,7 @@
 * Kaffeemaschine anschalten. Achtet darauf, dass in der Kaffeemaschine genügend Wasser ist! 
 * Weitere [[Hinweise|Betreuungsbereich]] zum Betreuungsbereich.
 
-**Begrüßung der Versuchspersonen**  
+**Begrüßung der Versuchspersonen**  
 * Die Eltern bzw. Versuchspersonen auf Getränke hinweisen.  
 
 

@@ -1,12 +1,12 @@
 Wenn Ihr Textfelder nach Excel exportiert, in denen Text steht, der durch Absätze getrennt ist (z.B. Literaturangaben), steht dieser Text in Excel in einer Zelle ohne Absätze. Wünschenswert wäre es aber, dass jeder Absatz in einer neuen Zelle steht. Dafür könnt Ihr folgendes machen: 
 
 1. Markiert die Zellen mit den Daten, die Ihr aufteilen wollt
-2. Geht auf den Reiter “Daten” und dort auf auf Schaltfläche “Text in Spalten”. 
+2. Geht auf den Reiter “Daten” und dort auf auf Schaltfläche “Text in Spalten”. 
 3. Wählt “Getrennt” aus und klickt auf “Weiter”.
-4. Bei "Trennzeichen" **nur** “Andere” auswählen. Das Dialogfeld dahinter anwählen und STRG+J drücken. Die Darstellung im Fenster darunter sollte sich daraufhin ändern, das Dialogfeld bleibt leer. 
-5. Wenn die Daten durch Leerzeilen getrennt sind, kann man mit “Aufeinanderfolgende Trennzeichen als ein Trennzeichen behandeln” verhindern, dass Excel leere Spalten einfügt. 
+4. Bei "Trennzeichen" **nur** “Andere” auswählen. Das Dialogfeld dahinter anwählen und STRG+J drücken. Die Darstellung im Fenster darunter sollte sich daraufhin ändern, das Dialogfeld bleibt leer. 
+5. Wenn die Daten durch Leerzeilen getrennt sind, kann man mit “Aufeinanderfolgende Trennzeichen als ein Trennzeichen behandeln” verhindern, dass Excel leere Spalten einfügt. 
 6. Auf “Weiter” klicken.
-7. Mittels “Zielbereich” auswählen, in welchen Bereich die neuen Daten übertragen werden sollen. Standardmäßig verschiebt Excel sie einfach nach rechts.
+7. Mittels “Zielbereich” auswählen, in welchen Bereich die neuen Daten übertragen werden sollen. Standardmäßig verschiebt Excel sie einfach nach rechts.
 
 **Hinweise:**  
 - Wenn es mit **STRG + J** nicht funktioniert, könnt Ihr alternativ **Alt drücken und 0010** in das Nummernfeld auf der Tastatur eintippen (nicht die Zahlenleiste über den Buchstaben benutzen).  
