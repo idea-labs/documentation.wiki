@@ -1,4 +1,4 @@
-Zur Erhöhung der Sicherheit verlangt Redcap nach dem Einloggen eine zweite Authentifizierung:  
+Zur Erhöhung der Sicherheit verlangt REDCap nach dem Einloggen eine zweite Authentifizierung:  
 
 [[images/dual1-640.png]]
 

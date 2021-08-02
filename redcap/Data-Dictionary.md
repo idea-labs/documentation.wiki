@@ -31,9 +31,9 @@ Um einen Eintrag im Data Dictionary vorzunehmen, werden mindestens vier Felder b
 ### Variable / Field Name  
 Als erstes muss der Variablenname eingegeben werden. Jeder Variablenname darf nur einmal im Projekt vergeben werden und darf nur aus Kleinbuchstaben, Zahlen und Unterstrichen bestehen. Der Variablenname wird zur eigenen Datenbearbeitung angelegt. Er wird nicht im Projekt dargestellt. 
 
-Wichtig ist, dass die erste Variable im Projekt die Record-ID sein muss. Sie muss als Textfeld formatiert sein, sodass entweder die Namen manuell eingegeben werden können oder Redcap eine automatische Nummerierung durchführen kann. Das "Field Label" (s.u.) kann hier jedoch beliebig festgelegt werden.
+Wichtig ist, dass die erste Variable im Projekt die Record-ID sein muss. Sie muss als Textfeld formatiert sein, sodass entweder die Namen manuell eingegeben werden können oder REDCap eine automatische Nummerierung durchführen kann. Das "Field Label" (s.u.) kann hier jedoch beliebig festgelegt werden.
 
-Variablennamen sollten im Nachhinein nur mit größter Vorsicht geändert werden um Datenverlust zu vermeiden. Wenn ein Variablenname im Data Dictionary geändert wird, wertet Redcap dies als **Löschen** der alten Variable und als Erstellen einer neuen. Dadurch werden die Daten, die unter der alten Variable gesammelt wurden, ebenfalls gelöscht. Deshalb ist es wichtig, in den [[Produktionsmodus|Development and Production]] zu wechseln, sobald echte Daten eingegeben werden. Das verhindert durch eine Zwischenüberprüfung, dass man durch Umbenennung einer Variable versehentlich Daten löscht.  
+Variablennamen sollten im Nachhinein nur mit größter Vorsicht geändert werden um Datenverlust zu vermeiden. Wenn ein Variablenname im Data Dictionary geändert wird, wertet REDCap dies als **Löschen** der alten Variable und als Erstellen einer neuen. Dadurch werden die Daten, die unter der alten Variable gesammelt wurden, ebenfalls gelöscht. Deshalb ist es wichtig, in den [[Produktionsmodus|Development and Production]] zu wechseln, sobald echte Daten eingegeben werden. Das verhindert durch eine Zwischenüberprüfung, dass man durch Umbenennung einer Variable versehentlich Daten löscht.  
 
 ### Form Name  
 Der "Form Name" ist das zweite benötigte Feld. Als Forms werden die Seiten bezeichnet, auf denen die Daten eingetragen werden, beispielsweise für Fragebögen oder Datenbanken. Es gelten die gleichen Zeichenbeschränkungen wie für Variablen. Die Reihenfolge der Form Names im Data Dictionary bestimmt die Reihenfolge, wie diese im Projekt angezeigt werden.
@@ -68,7 +68,7 @@ Alle anderen Felder sind optional auszufüllen, hier eine kurze Übersicht über
 * Mit "Field Notes" kann man unter dem Feld einen kleinen Text darstellen, beispielsweise um zusätzliche Erklärungen zu liefern.
 * Mittels "Text Validation" könnt Ihr vorgeben, dass der Text ein einem Feld ein bestimmtes Format haben soll. Zum Beispiel können hier numeric, integer oder date eingegeben werden. 
 * "Branching Logic" definiert unter welchen Umständen eine Frage angezeigt oder versteckt werden soll. Am einfachsten ist es auch hier, ein paar Beispiele für Branching Logic im Online Designer anzulegen und davon ausgehend im Data Dictionary weiterzuarbeiten.
-* Bei [[calculated Fields|Calculated-Fields]] ist darauf zu achten, dass Excelformeln von Redcap nicht erkannt werden. 
+* Bei [[calculated Fields|Calculated-Fields]] ist darauf zu achten, dass Excelformeln von REDCap nicht erkannt werden. 
 * Man kann ein Feld als benötigt festlegen, dafür einfach in der Spalte "Required Field?" ein "y" eingeben.
 
 ## Upload und Testen
@@ -76,5 +76,5 @@ Nachdem ihr das Data Dictionary bearbeitet habt, könnt Ihr es an der gleichen S
 
 [[images/datadictionary4.png]]
 
-Redcap überprüft dann das Data Dictionary auf Fehler und gibt eine Zusammenfassung aller Änderungen aus, die ihr nochmal bestätigen müsst. Erst dann werden die Änderungen aktiviert. Ihr solltet nach dem Hochladen unbedingt testen, ob alle bearbeiteten Instrumente und Felder so funktionieren wie gedacht. Das geht am einfachsten, indem man einen Survey in einem extra Fenster geöffnet hat und den nach Änderungen aktualisiert. 
+REDCap überprüft dann das Data Dictionary auf Fehler und gibt eine Zusammenfassung aller Änderungen aus, die ihr nochmal bestätigen müsst. Erst dann werden die Änderungen aktiviert. Ihr solltet nach dem Hochladen unbedingt testen, ob alle bearbeiteten Instrumente und Felder so funktionieren wie gedacht. Das geht am einfachsten, indem man einen Survey in einem extra Fenster geöffnet hat und den nach Änderungen aktualisiert. 
 

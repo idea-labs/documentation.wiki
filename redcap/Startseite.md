@@ -1,4 +1,4 @@
-Wenn Ihr Euch auf Redcap eingeloggt habt, erscheint folgende Startseite ("Home" im Menü ganz oben):
+Wenn Ihr Euch auf REDCap eingeloggt habt, erscheint folgende Startseite ("Home" im Menü ganz oben):
 
 [[images/Startseite.png]]
 

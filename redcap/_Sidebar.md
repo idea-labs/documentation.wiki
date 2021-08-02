@@ -16,7 +16,7 @@
 - [[Sprache in Surveys]] 
 - [[Online Designer]]   
 - [[Data Dictionary]]    
-- [[Redcap im Ethikantrag]]  
+- [[REDCap im Ethikantrag]]  
 - [[User Rights und Rollen]]      
 - [[Variablen|Anlegen-von-Variablen]]    
 - [[Calculated Fields]]  
