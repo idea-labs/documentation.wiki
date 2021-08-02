@@ -30,7 +30,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 **Projekte durchführen**  
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]   
 - [[Tipps zur Gestaltung von Online-Surveys]]    
-- [[Anonymität in Surveys|Anonymität-in-Surveys]]  
+- [[Anonymität in Surveys|Anonymität-in-Surveys]]  
 - [[Daten exportieren und importieren]]   
 -  Dateneingabe mit dem Data Entry Form  
 - [[Double Data Entry]]  

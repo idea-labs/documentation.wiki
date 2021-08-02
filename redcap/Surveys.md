@@ -77,7 +77,7 @@ Stelle stehen.
 Survey-Einstellungen können mit E-Mail-Adressen der teilnehmenden Personen verknüpft werden. Die Einladungen mit dem Link zum Survey werden dann direkt an die
 E-Mail-Adressen verschickt, die von den teilnehmenden Personen angegeben worden
 sind. Die Angaben im Survey werden dann auch auch unter der
-dazugehörigen Record-ID gespeichert. Beachtet dazu jedoch die Hinweise zur [[Anonymität|Anonymität-in-Surveys]] bei der Datenerfassung. 
+dazugehörigen Record-ID gespeichert. Beachtet dazu jedoch die Hinweise zur [[Anonymität|Anonymität-in-Surveys]] bei der Datenerfassung. 
 
 Sofern Ihr es noch nicht gemacht habt, legt (am besten im Instrument
 “Personal Information”) eine Variable an, unter der die E-Mail-Adresse
@@ -106,7 +106,7 @@ dennoch das Einladen und den Umgang mit Surveys zuvor üben.
 
 [[images/survey7.png]]
 
-<span style="color:red"> **Achtung**: </span>Das Problem bei dieser Vorgehensweise ist (darauf werdet Ihr auch von REDCap hingewiesen), dass Umfragen dann nicht mehr [[anonym|Anonymität-in-Surveys]] sind. Ihr könnt es also nur dann verwenden, wenn die befragten Personen nicht anonym sein müssen. 
+<span style="color:red"> **Achtung**: </span>Das Problem bei dieser Vorgehensweise ist (darauf werdet Ihr auch von REDCap hingewiesen), dass Umfragen dann nicht mehr [[anonym|Anonymität-in-Surveys]] sind. Ihr könnt es also nur dann verwenden, wenn die befragten Personen nicht anonym sein müssen. 
 
 ## 1.3. Einladungen versenden (Production Modus)
 

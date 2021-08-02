@@ -27,7 +27,7 @@
 
 - [[Surveys (Online-Fragebogen)|Surveys]]  
 - [[Tipps zur Gestaltung von Online-Surveys]]  
-- [[Anonymität in Surveys|Anonymität-in-Surveys]]    
+- [[Anonymität in Surveys|Anonymität-in-Surveys]]    
 - [[Daten exportieren und importieren]]    
 -  [[Double Data Entry]]   
 -  [[Reports erstellen]]  

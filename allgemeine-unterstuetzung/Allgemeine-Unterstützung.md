@@ -1,6 +1,6 @@
 # Geräte und Equipment
 ### Ausleihe von Equipment  
-Ihr könnt bei uns [[Equipment für Testungen|Equipment-für-Testungen]] ausleihen (z.B. Lautsprecher, Stoppuhren, Computerzubehör oder Koffer). Auch Laptops oder Tablets können wir, soweit vorhanden, verleihen. Sprecht dafür [👤 Filip Marinkovic](http://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic) an. 
+Ihr könnt bei uns [[Equipment für Testungen|Equipment-für-Testungen]] ausleihen (z.B. Lautsprecher, Stoppuhren, Computerzubehör oder Koffer). Auch Laptops oder Tablets können wir, soweit vorhanden, verleihen. Sprecht dafür [👤 Filip Marinkovic](http://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic) an. 
 
 ### EEG, MRT & Eyetracking
 Ein EEG-System sowie Eyetracker können wir zur Nutzung vor Ort zur Verfügung stellen. Die MRT-Scanner befinden sich am [🔗 BIC](https://www.uni-frankfurt.de/50884672/Brain_Imaging_Center) der Goethe-Universität. Vor Ort am DIPF findet Ihr einen nachgebauten Scanner, mit dem Ihr vor der eigentlich Testung mit den Kindern unter realistischen Bedingungen üben könnt.   
