@@ -1,6 +1,18 @@
 Wir listen hier auf, was seit dem letzten Update neu in REDCap ist und was es an zukünftigen Neuerungen gibt. Die Auswahl ist eher selektiv und danach gerichtet, was uns interessant erscheint. Es kann also gut sein, dass Ihr Neuerungen entdeckt, die hier nicht aufgelistet sind. Aber vielleicht ist auch in dieser Liste für Euch etwas dabei. Probiert es aus!
 
 ## Coming soon 
+### Version 11.3.0
+**New action tag: @RICHTEXT** - Adds the rich text editor toolbar to a Notes field to allow users/participants to control the appearance (via styling and formatting) of the text they are entering into the field. **Ausprobieren, wie das dann in Reports bzw. beim Export aussieht.**  
+
+**New features:** New drop-down options on the User Rights page to allow users to perform the tasks listed below using a CSV file in the user interface.  
+* Upload users and their privileges
+* Download users and their privileges
+* Upload user roles and their privileges
+* Download user roles and their privileges
+* Upload user role assignments
+* Download user role assignments  
+
+**Change:** If new instruments are created in a project while in production status, all users and user roles will no longer automatically get full "View & Edit" rights to that instrument for their Data Viewing Rights but instead will receive "No Access (Hidden)" rights by default for new instruments. When in development status, the instrument-level rights still defaults to "View & Edit" for new instruments. This change helps improve security when a project is in production to ensure that users do not accidentally gain access to data that they should not see if new instruments are still being added to the project.  
 
 ### Version 11.2.6
 
