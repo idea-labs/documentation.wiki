@@ -17,8 +17,8 @@ Zum Erstellen eines Projekts, das MyCap verwenden soll, bitte an einen Admin wen
 * Ihr solltet darauf achten, dass nur Variablentypen verwendet werden, die auch von MyCap unterstützt werden (mit Updates können neue Variablen hinzukommen).     
 * Unter Help in MyCap findet man eine Übersicht aller möglichen Variablentypen und was zu beachten ist.   
 * Hinweise für spezielle Variablen (erst mit den jeweiligen Annotations funktionieren sie richtig):  
-             Foto hochladen: Annotation @MC-FIELD-FILE-IMAGECAPTURE  
-    Slider: mit den Annotations @MC-FIELD-SLIDER-BASIC=0:10:1 und @MC-FIELD-SLIDER-CONTINUOUS=0:100:0 kann man die Endpunkte einer Sliderskala festlegen (default: 0 bis 100) und ob die Abstufung in Schritten (1) oder kontinuierlich (0) erfolgen soll.
+             Foto hochladen: Annotation `@MC-FIELD-FILE-IMAGECAPTURE`  
+    Slider: mit den Annotations `@MC-FIELD-SLIDER-BASIC=0:10:1` und `@MC-FIELD-SLIDER-CONTINUOUS=0:100:0` kann man die Endpunkte einer Sliderskala festlegen (default: 0 bis 100) und ob die Abstufung in Schritten (1) oder kontinuierlich (0) erfolgen soll.
 
 
 **Mit MyCap arbeiten**
