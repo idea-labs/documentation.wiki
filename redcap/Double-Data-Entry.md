@@ -1,7 +1,7 @@
 Double Data Entry (DDE) heißt, dass Daten, die manuell eingegeben wurden (z.B. aus Fragebögen und Tests) von zwei Personen unabhängig voneinander für ein und dieselbe Versuchsperson eingegeben werden. Danach erfolgt eine Vergleich der eingegeben Daten, um Fehler bei der Eingabe aufzuspüren. Zwar verfügt REDCap über eine DDE-Funktion, die aktiviert werden kann; diese hat jedoch einige Nachteile. Deshalb stellen wir euch neben dem Double-Data-Entry-Module in REDCap noch zwei weitere Wege vor, auf denen man Daten vergleichen kann. Wir empfehlen sehr, eine der Varianten des Double Data Entry zu verwenden, sobald Daten manuell eingegeben werden:   
 [[1. Double Data Entry-Module in REDCap|Double-Data-Entry-Module-in-REDCap]]  
 [[2. Data Access Groups|Data-Access-Groups]]  
-[[3. Vergleich in Libre Office|Double-Data-Entry-Abgleich-mit-LibreOffice]]
+[[3. Vergleich in LibreOffice|Double-Data-Entry-Abgleich-mit-LibreOffice]]
 
 Im Folgenden geben wir einen Überblick über die drei Verfahren zum DDE und beschreiben die Vor- und Nachteile. Welches der Verfahren Ihr letztlich einsetzt, hängt von den Anforderungen des jeweiligen Projekts, aber auch von eigenen Vorlieben ab. Noch eine Bitte: Da alle drei Verfahren von uns noch nicht in großem Umfang oder noch gar nicht für reale Projekte genutzt wurden, freuen wir uns über Feedback (zu Funktionalität, Problemen oder auch Abläufen, die Ihr neu entwickelt habt). 
 ## Double Data Entry-Module in REDCap   
@@ -29,7 +29,7 @@ Data Access Groups (DAG) wurden nicht für DDE entwickelt, können aber dafür g
 * Records müssen einzeln ausgewählt und verglichen werden.  
 
 
-## Vergleich in Libre Office
+## Vergleich in LibreOffice
 ### Vorgehen  
 Es werden zwei Projekte angelegt, die jeweils die Instrumente enthalten, für die ein Vergleich erfolgen soll. Es werden in beiden Projekten Daten eingegeben, danach werden die Daten nach LibreOffice exportiert und dort mittels Funktionen in LibreOffice verglichen. Einer der beiden Datensätze wird korrigiert und am Ende wieder in das Haupt-Projekt importiert. 
 

@@ -5,7 +5,7 @@ Die Daten werden im CSV-Format exportiert. Falls Ihr Daten auch wieder importier
 
 ### Trennzeichen (Delimiter) in Excel und Libre-Office 
 Wenn Ihr mit Excel arbeitet, muss sowohl beim Export als auch beim Import von Daten als Trennzeichen (Delimiter) für die CSV-Datei **"Semikolon"** eingestellt werden. Wie das geht, haben wir in der Anleitung weiter unten beschrieben. Wird eine exportierte Datei nicht richtig angezeigt oder erhaltet Ihr beim Import einer Datei eine Fehlermeldung, liegt das in den meisten Fällen daran, dass versehentlich ein anderes Trennzeichen (z.B. Komma) eingestellt wurde.   
-Wenn Ihr diese Probleme vermeiden wollt, empfehlen wir, **statt Excel die frei verfügbaren Software [🔗 Libre Office](https://de.libreoffice.org)** zu benutzen. Dort müsst Ihr die voreingestellten Trennzeichen nicht verändern, es passiert aber auch nichts, wenn Ihr versehentlich etwas anderes einstellt. 
+Wenn Ihr diese Probleme vermeiden wollt, empfehlen wir, **statt Excel die frei verfügbaren Software [🔗 LibreOffice](https://de.libreoffice.org)** zu benutzen. Dort müsst Ihr die voreingestellten Trennzeichen nicht verändern, es passiert aber auch nichts, wenn Ihr versehentlich etwas anderes einstellt. 
 
 ## 2. Daten exportieren
 REDCap bietet die Möglichkeit, die erhobenen Daten zu exportieren, um

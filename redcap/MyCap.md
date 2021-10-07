@@ -15,12 +15,12 @@ Das ist noch keine vollständige Anleitung, sondern es sind nur erste Hinweise z
 Zum Erstellen eines Projekts, das MyCap verwenden soll, bitte an einen Admin wenden. Wir erstellen das Projekt für Euch. In das Projekt können dann bereits vorhandene Instrumente, Versuchspersonen sowie User aus anderen Projekten importiert werden. Solltet Ihr aus irgendeinem Grund doch ein bereits vorhandenes Projekt verwenden, ist es wichtig, **dass dort zu keiner Zeit Längsschnitt aktiviert wurde oder gar aktiviert ist**. Im IDeA-Template ist z.B. Längsschnitt voreingestellt, die meisten Projekte wurden mit dem IDeA-Template erstellt. Deshalb besser für MyCap immer ein neues Projekt starten, für das wir das MyCap-Template verwenden. 
 
 ## Instrumente erstellen   
-* Instrumente aus anderen Projekten können ganz einfach als [[ZIP-Datei importiert werden.|https://github.com/idea-labs/documentation/wiki/Daten-exportieren-und-importieren#4-instrumente-als-zip-herunterladen-und-zwischen-projekten-verschieben]]  
+* Instrumente aus anderen Projekten können ganz einfach als [[ZIP-Datei importiert werden|https://github.com/idea-labs/documentation/wiki/Daten-exportieren-und-importieren#4-instrumente-als-zip-herunterladen-und-zwischen-projekten-verschieben]].
 * Ihr solltet darauf achten, dass nur Variablentypen verwendet werden, die auch von MyCap unterstützt werden (mit Updates können neue Variablen hinzukommen).     
 * Unter Help in MyCap findet man eine Übersicht aller möglichen Variablentypen und was zu beachten ist.   
 * Hinweise für spezielle Variablen (erst mit den jeweiligen Annotations funktionieren sie richtig):  
-* **Foto hochladen:** Annotation `@MC-FIELD-FILE-IMAGECAPTURE`  
-* **Slider:** mit den Annotations `@MC-FIELD-SLIDER-BASIC=0:10:1` und `@MC-FIELD-SLIDER-CONTINUOUS=0:100:0` kann man die Endpunkte einer Sliderskala festlegen (default: 0 bis 100) und ob die Abstufung in Schritten (1) oder kontinuierlich (0) erfolgen soll.
+	* **Foto hochladen:** Annotation `@MC-FIELD-FILE-IMAGECAPTURE`  
+	* **Slider:** mit den Annotations `@MC-FIELD-SLIDER-BASIC=0:10:1` und `@MC-FIELD-SLIDER-CONTINUOUS=0:100:0` kann man die Endpunkte einer Sliderskala festlegen (default: 0 bis 100) und ob die Abstufung in Schritten (1) oder kontinuierlich (0) erfolgen soll.
 
 
 ## Mit MyCap arbeiten
@@ -52,4 +52,4 @@ Zum Erstellen eines Projekts, das MyCap verwenden soll, bitte an einen Admin wen
 * Wenn etwas nicht funktioniert, gibt es keine Fehlermeldung, sodass man nicht weiß, wo das Problem liegt.   
 * Es gibt keine Vorschau, Veränderungen lassen sich nur in der App überprüfen.   
 * Antworten auf Messages sieht man nur wenn man auf Participant klickt.  
-* Versuchspersonen müssen nach dem ausfüllen des Fragebogens auf "Next" klicken, erst dann wird der Fragebogen abgeschickt.  
+* Versuchspersonen müssen nach dem ausfüllen des Fragebogens auf "Next" klicken, erst dann wird der Fragebogen abgeschickt. 
