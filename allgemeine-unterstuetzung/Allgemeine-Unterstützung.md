@@ -20,9 +20,19 @@ Auf der IDeA-Website gibt es eine [🔗 Übersicht aller Grundschulen](https://w
 &emsp;
 # Unterstützung beim Erstellen von Experimenten
 
-### Unterstützung beim Erstellen oder der Suche nach experimentellen Stimuli
-In Experimenten zur Erforschung von Sprachverarbeitung oder des Lesens wird häufig mit Stimuli gearbeitet, deren Eigenschaften auf mehreren Ebenen quantifizierbar sein müssen. Zum Beispiel kann es notwendig sein, für Aufgaben, bei denen Bilder von Gegenständen benannt werden sollen, auf standardisierte Items zurückzugreifen. Somit läßt sich auf Item-Ebene dafür kontrollieren, welche Gegenstände besonders leicht und schnell benannt werden können. In der [[Linksammlung auf dieser Seite|Experimentelle-Stimuli]] werden nach und nach Links zu bestehenden Stimulus-Datenbanken eingestellt. 
+### Experimentelle Stimuli
+In Experimenten zur Erforschung von Sprachverarbeitung oder des Lesens wird häufig mit Stimuli gearbeitet, deren Eigenschaften auf mehreren Ebenen quantifizierbar sein müssen. Zum Beispiel kann es notwendig sein, für Aufgaben, bei denen Bilder von Gegenständen benannt werden sollen, auf standardisierte Items zurückzugreifen. Somit läßt sich auf Item-Ebene dafür kontrollieren, welche Gegenstände besonders leicht und schnell benannt werden können. In unserer [[Linksammlung|Experimentelle-Stimuli]] findet ihr eine stetig wachsende Aufstellung bestehender Stimulus-Datenbanken (für z.B. Bilder, Wörter usw.).
 
 
 ### Lab Streaming Layer
 Sollen in einem Versuchsaufbau die Daten aus unterschiedlichen Quellen synchron erfasst werden (z.B., EEG, Tastatureingaben, Sprachaufzeichnungen), lässt sich dies derzeit am elegantesten mit dem Netzwerkprotokoll Lab Streaming Layer realsieren. Solltet ihr dazu Unterstützung benötigen, meldet euch bei [👤 Sebastian Korinth](http://www.idea-frankfurt.eu/de/mitarbeiter/korinth) oder informiert euch schon einmal auf der folgenden [[Seite|LSL-Dokumentation]]. 
+
+
+### PsychoPy
+Die meisten der von uns betreuten Projekte nutzen inzwischen PsychoPy für die Präsentation von Experimenten. Wenn ihr auch vorhabt, Experimente mit PsychoPy durchzuführen, meldet euch hierfür am besten bei [👤 Björn Rump](http://www.idea-frankfurt.eu/de/mitarbeiter/rump). Wir haben z.B. ein Paradigmen-Template, bei dem die Datenspeicherung noch etwas robuster und eleganter erfolgt, als PsychoPy das normalerweise selber macht.
+
+&emsp;
+# Unterstützung beim Transformieren von Daten
+Wenn ihr Daten habt, die ihr auf bestimmte Art transformieren müsst, was händisch relativ viel Aufwand wäre und ihr auch nicht wisst, wie ihr das gut automatisiert machen könntet, dann sprecht hierfür [👤 Sebastian Korinth](http://www.idea-frankfurt.eu/de/mitarbeiter/korinth) und [👤 Björn Rump](http://www.idea-frankfurt.eu/de/mitarbeiter/rump) an.
+
+Eine Anleitung zum einfachen Zusammenfügen vieler einzelner Datenfiles (z.B. von PsychoPy) zu einer Gesamtdatei findet ihr [[hier|Einzelne-Datenfiles-zu-einer-Gesamtdatei-zusammenfügen]].
