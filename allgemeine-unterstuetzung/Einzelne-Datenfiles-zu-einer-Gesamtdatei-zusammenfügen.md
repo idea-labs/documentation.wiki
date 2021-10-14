@@ -53,12 +53,12 @@ In dieser neu erstellten Gesamtdatei `MERGED.csv` sind die einzelnen CSV-Dateien
 
 ## Weitere Hinweise
 
-Die experimentellen Rohdaten, um die es auf dieser Wikiseite geht, sind in den meisten Fällen in einem Format, bei dem jede Zeile einem Trial einer Versuchsperson entspricht (dieses nennt man meist das "Long-Format"). Für statistische Auswertungen benötigt man die Daten jedoch manchmal in einem Format, bei dem alle Daten einer Versuchsperson in der selben Zeile sind und jede Zeile einer separaten Versuchsperson entspricht (dieses nennt man meist das "Wide-Format"):
+Die experimentellen Rohdaten, um die es auf dieser Wikiseite geht, sind in den meisten Fällen in einem Format, bei dem jede Zeile einem Trial einer Versuchsperson entspricht (dieses nennt man meist das "Long-Format"). Für statistische Auswertungen benötigt man die Daten jedoch manchmal in einem Format, bei dem alle Daten einer Versuchsperson in der selben Zeile sind und jede Zeile einer separaten Versuchsperson entspricht (dieses nennt man meist das "Wide-Format"). Hier sind zwei mögliche Arten, wie man diese Konvertierung vornehmen kann:
 
 - Auf der Wikiseite [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-in-SPSS-nutzen]] ist am Beispiel von REDCap-Längsschnittdaten beschrieben, wie man mit SPSS Daten vom Long-Format in das Wide-Format konvertieren kann.
 
 - Ein anderer Weg, die Daten vom Long-Format in das Wide-Format zu konvertieren, ist mittels einer Pivot Table in Excel oder LibreOffice. Dieses ist insbesondere hilfreich, wenn man nicht sämtliche Rohwerte im Wide-Format haben möchte, sondern nur die Zellmittelwerte der verschiedenen Versuchsbedingungskombinationen aller Versuchspersonen (z.B. für eine ANOVA).
 
-- {Link zu einfachem R-Guide, das nicht das Installieren separater Packages erfordert}
+<!-- To do: Sebastian fügt hier eventuell noch einen Link auf ein R-Guide ein, mit dem man das ebenfalls gut machen kann. -->
 
 Wenn ihr zu irgendetwas auf dieser Wikiseite Fragen habt, wendet euch einfach an [👤 Björn Rump](http://www.idea-frankfurt.eu/de/mitarbeiter/rump).
