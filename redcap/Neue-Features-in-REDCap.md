@@ -128,5 +128,3 @@ Field Embedding is the ultimate way to customize surveys and data collection ins
 Improvement: **New PDF customization to hide the Record ID from the PDF header**. In the "PDF Customizations" section of the "Additional Customizations" dialog on the Project Setup page, users may set this option to display or hide the record name in the top header of every PDF page when downloading a PDF with data for a record. This is a project-level setting, so setting it applies to all PDFs generated for records in the project.
 
 Improvement/change: **The sending of a survey confirmation email now gets logged on the project Logging page** when a confirmation email has been set to send to a survey participant after having completed a survey, in which the logged event will note the record name, the To address, the From address, the email subject, and whether or not the email contained attachments (including the PDF of the participant's survey responses).
-
-
