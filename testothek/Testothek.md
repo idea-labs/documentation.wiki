@@ -7,11 +7,7 @@ Die Suche im Bestand der Testothek erfolgt über den Katalog der Bibliothek:
 
 **[🔗 Zum Katalolg der FFB](https://ffb.dipf.de)** 
 
-Ein kleiner Teil des Testbestands ist noch nicht inventarisiert und damit noch nicht über den Bibliothekskatalog auffindbar. Deshalb könnt Ihr auch weiterhin unsere Suchseite nutzen: 
-
-**[🔗 Die Testothek auf Shinyapps](https://idea-labs.shinyapps.io/idea_testothek/)**
-
-> Bitte die Suchseite immer schließen, sobald Ihr fertig seid, da unser Zeitkontingent für die Nutzung der Seite begrenzt ist!
+Ein kleiner Teil des Testbestands ist noch nicht inventarisiert und damit noch nicht über den Bibliothekskatalog auffindbar. Wenn Ihr einen REDCap-Account habt, findet Ihr dort auch das Testotheksverzeichnis und könnt dort recherchieren. Ansonsten wendet Euch an Annett Wilde. 
 
 Da ein kleiner Teil des Testotheksbestands nur in jeweils einem der beiden Verzeichnisse aufgelistet ist, solltet Ihr momentan tatsächlich in beiden Verzeichnissen nachschauen, wenn Ihr etwas nicht gleich findet. Dies ist jedoch nur eine Übergangslösung, perspektivisch soll nur noch der Bibliothekskatalog genutzt werden. 
 
