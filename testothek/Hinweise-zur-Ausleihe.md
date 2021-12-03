@@ -2,7 +2,7 @@
 
 Die Ausleihe und Rückgabe von Material aus dem Testotheksbestand erfolgt am Tresen der Bibliothek. Materialien der Testothek, die ausgeliehen wurden, bevor die Testothek inventarisiert wurde, werden ebenfalls am  Bibliothekstresen zurückgegeben. 
 
-> Bitte die Tests nicht selbstständig zurück in die Schränke räumen, da sie sonst nicht ordentlich zurückgebucht werden!
+> Bitte die Tests nicht selbstständig zurück in die Schränke räumen, da sie sonst nicht ordentlich zurückgebucht werden können!
 
 ## Leihfristen ##
 Für **DIPF-Mitarbeiter*innen** gelten für die Testothek die gleichen Leihfristen wie für den restlichen Bestand der Bibliothek. Auch Tests müssen einmal pro Jahr in der Bibliothek vorgelegt werden. Für **IDeA-Mitglieder, die nicht am DIPF angestellt sind**, gilt eine Leihfrist von einem halben Jahr, die zweimal aktiv um 90 Tage verlängert werden kann. Die Bibliothek hat eine aktuelle Liste der IDeA-Mitglieder. 
