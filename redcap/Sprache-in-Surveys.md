@@ -24,12 +24,24 @@ Um eine Meldung bearbeiten zu können, benötigt Ihr die ID dieser Meldung (z.B.
  
 Wichtig ist, jede Übersetzung auch auszuprobieren, da sie im Kontext des Surveys möglicherweise anders wirkt als im Language Editor. Zudem bestehen Meldungen häufig aus mehreren IDs, hier solltet Ihr überprüfen, ob auch alles zusammenpasst. 
 
-Für die Überprüfung könnt Ihr z.B. in einem extra Fenster den jeweiligen Survey öffnen (am schnellsten geht das über "Open Public Survey"). Nach einer Änderung müsst Ihr die Seite mit dem Survey nur jedesmal aktualisieren und könnt die Übersetzung so direkt sehen. 
+Für die Überprüfung könnt Ihr z.B. in einem extra Fenster den jeweiligen Survey öffnen (am schnellsten geht das über "Open Public Survey"). Nach einer Änderung müsst Ihr die Seite mit dem Survey nur jedesmal aktualisieren und könnt die Übersetzung so direkt sehen.  
 
-Das externe Modul lässt sich nicht zwischen Projekten verschieben. Wenn Ihr jedoch das Projekt, in dem Ihr mit dem Modul Übersetzungen vorgenommen habt, kopiert, wird auch das externe Modul mitsamt den Übersetzungen in das neue Projekt kopiert. Wichtig: Beim Kopieren darauf achten, dass unter "Also copy the following
+### Das Modul mit Übersetzungen in ein anderes Projekt verschieben
+
+Wollt Ihr ein externes Modul, in dem Ihr bereits Übersetzungen vorgenommen habt, in einem anderen Projekt verwenden, gibt es zwei Möglichkeiten: 
+
+#### 1. Das Projekt mit dem Modul kopieren
+Wenn Ihr das Projekt, in dem Ihr mit dem Modul Übersetzungen vorgenommen habt, kopiert, wird auch das externe Modul mitsamt den Übersetzungen in das neue Projekt kopiert. Wichtig: Beim Kopieren darauf achten, dass unter "Also copy the following
 (optional)" "All settings for External Modules" angeklickt ist.
 
 [[images/sprache4.png]]
+
+#### 2. Das Modul im alten Projekt exportieren und im neuen Projekt importieren
+
+Geht dafür jeweils auf den Link zu den externen Modulen. Dort findet Ihr über der Liste der aktivierten Module die Links zum Exportieren und Importieren. 
+
+[[images/sprache6.png]]
+
 
 ## Hinweise
 Einige Meldungen lassen sich bisher nicht übersetzen, diese haben wir im Folgenden zusammengestellt. Solltet Ihr bei der Erstellung von Umfragen weitere Meldungen oder Buttons finden, die sich nicht übersetzen lassen, freuen wir uns über eine Mitteilung. Bitte nennt dabei den genauen Wortlaut der Meldung und den Kontext.
