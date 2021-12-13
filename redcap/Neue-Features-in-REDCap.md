@@ -21,7 +21,7 @@ Form Display Logic is an advanced feature that provides a way to use conditional
 **Note:** The conditional logic will be evaluated only when the survey page or data entry form initially loads; thus the action tag conditions will not be evaluated in real time as data is entered on the page.
 
 ### Version 11.3.0
-**New action tag: @RICHTEXT** - Adds the rich text editor toolbar to a Notes field to allow users/participants to control the appearance (via styling and formatting) of the text they are entering into the field. **Ausprobieren, wie das dann in Reports bzw. beim Export aussieht.**  
+**New action tag: @RICHTEXT** - Adds the rich text editor toolbar to a Notes field to allow users/participants to control the appearance (via styling and formatting) of the text they are entering into the field. **Formatierung lässt sich nicht exportieren**  
 
 **New features:** New drop-down options on the User Rights page to allow users to perform the tasks listed below using a CSV file in the user interface.  
 * Upload users and their privileges
