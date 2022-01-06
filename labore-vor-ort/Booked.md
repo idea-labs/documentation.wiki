@@ -34,7 +34,7 @@ Navigiert wird in Booked über die Reiter „Übersicht“, „Mein Benutzerkont
 Unter dem Reiter „Übersicht“ findet Ihr einen Überblick zu allen
 anstehenden und buchbaren Terminen.
 
-### 3. Mein Benutzerkontop
+### 3. Mein Benutzerkonto
 
 Unter „Mein Benutzerkonto“ könnt Ihr Änderungen an Eurem Benutzerkonto vornehmen, so
 zum Beispiel:
