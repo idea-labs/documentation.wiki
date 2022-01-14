@@ -15,7 +15,7 @@ Neben den allgemeinen Funktionsweisen von REDCap, die dazu dienen, Datenschutz s
   
 Wenn Daten nicht anonym gespeichert werden, haben die Personen ein Recht auf Löschung ihrer Daten. Sollte dieser Fall eintreten, ist es wichtig, dass nicht nur der Record der Person gelöscht wird, sondern die Daten auch an allen anderen Stellen im Projekt gelöscht werden. Das betrifft in REDCap alle gespeicherten Export-Dateien und Logging-Informationen sowie Daten in allen außerhalb von REDCap gespeicherten Dateien. Alle Export-Dateien werden automatisch nach sieben Tagen gelöscht. Beim Löschen eines Records könnt Ihr anklicken, ob auch die dazugehörigen Logging-Informationen gelöscht werden sollen:
 
-[[images/datenschutz1.png]]
+[[images/datenschutz1-640.png]]
 
 Das Häkchen sollte hier nur gesetzt werden, wenn ein Record tatsächlich aufgrund des ausdrücklichen Wunsches einer Versuchsperson gelöscht werden soll. Ansonsten solltet Ihr das Feld nicht anklicken, damit beim versehentlichen Löschen eines Records keine Daten verloren gehen. Bei der Löschung mehrerer Records mit Mass-Delete werden dazugehörigen Logging-Informationen **nicht** gelöscht. 
 
@@ -24,6 +24,6 @@ Das Häkchen sollte hier nur gesetzt werden, wenn ein Record tatsächlich aufgru
 Ihr könnt auf Surveyseiten einen Footer hinzufügen, mit dem ein Fenster aufgehen, in dem beliebige Informationen und eben auch Informationen zum Datenschutz angezeigt werden können: 
 
 
-[[images/datenschutz2-640.png]]
+[[images/datenschutz2.png]]
 
 Der Link "Hinweise zum Datenschutz" (oder beliebiger anderer Text) ist dann auf jeder Survey-Seite zu sehen. Der Text im Fenster kann nur von einem Admin in den Project Settings eines Projekts eingegeben werden. Wenn Ihr also diese Möglichkeit nutzen wollt (gerne auch für andere Hinweise als zum Datenschutz), schickt uns einfach den exakten Text. Links müssen im HTML-Format eingefügt werden (&lt;a href="Link"&gt;Link-Text&lt;/a&gt;).
