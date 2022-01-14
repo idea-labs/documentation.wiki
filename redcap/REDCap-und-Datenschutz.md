@@ -1,5 +1,3 @@
-Test
-
 Wenn Ihr in für Eure Erhebung REDCap nutzen wollt, könnt ihr von uns erstellte Textbausteine für den Ethikantrag sowie die Erklärung zum Datenschutz nutzen. Darin beschreiben wir u.a.:   
 - wie REDCap funktioniert  
 - wie die Daten aufbewahrt und gesichert werden  
