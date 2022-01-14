@@ -15,7 +15,7 @@ Neben den allgemeinen Funktionsweisen von REDCap, die dazu dienen, Datenschutz s
   
 Wenn Daten nicht anonym gespeichert werden, haben die Personen ein Recht auf Löschung ihrer Daten. Sollte dieser Fall eintreten, ist es wichtig, dass nicht nur der Record der Person gelöscht wird, sondern die Daten auch an allen anderen Stellen im Projekt gelöscht werden. Das betrifft in REDCap alle gespeicherten Export-Dateien und Logging-Informationen und außerhalb von REDCap alle sonstigen gespeicherten Dateien des Projekts. Alle Export-Dateien in REDCap werden automatisch nach sieben Tagen gelöscht. Sollen die Daten einer Person gelöscht werden, könnt Ihr anklicken, ob mit dem Record auch die dazugehörigen Logging-Informationen gelöscht werden sollen:
 
-[[images/datenschutz1-640.png]]
+[[images/datenschutz1.png]]
 
 Das Löschen der Logging-Informationen ist nur notwendig, wenn ein Record tatsächlich aufgrund des ausdrücklichen Wunsches einer Versuchsperson gelöscht werden soll. Ansonsten solltet Ihr die Logging-Informationen nicht löschen, damit beim versehentlichen Löschen eines Records keine Daten verloren gehen. Bei der Löschung mehrerer Records mit Mass-Delete werden die dazugehörigen Logging-Informationen **nicht** gelöscht. 
 
