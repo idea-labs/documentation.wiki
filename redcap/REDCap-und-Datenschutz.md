@@ -21,9 +21,9 @@ Das Löschen der Logging-Informationen ist nur notwendig, wenn ein Record tatsä
 
 ### Einrichten eines Footers auf Survey-Seiten mit Hinweisen zum Datenschutz
 
-Ihr könnt auf Surveyseiten einen Footer hinzufügen (im Beispiel "Hinweise zum Datenschutz"). Beim Klick auf den Footer öffnet sich ein Fenster, in dem beliebige Informationen und eben auch Informationen zum Datenschutz angezeigt werden können: 
+Ihr könnt auf Surveyseiten einen Footer hinzufügen (im Beispiel "Datenschutzerklärung"). Beim Klick auf den Footer öffnet sich ein Fenster, in dem beliebige Informationen und eben auch Informationen zum Datenschutz angezeigt werden können: 
 
 
 [[images/datenschutz2.png]]
 
-Der Link "Hinweise zum Datenschutz" (oder beliebiger anderer Text) ist dann auf jeder Survey-Seite zu sehen. Der Text im Fenster kann nur von einem Admin in den Project Settings eines Projekts eingegeben werden. Wenn Ihr also diese Möglichkeit nutzen wollt (gerne auch für andere Hinweise als zum Datenschutz), schickt uns einfach den exakten Text. Links müssen im HTML-Format eingefügt werden (&lt;a href="Link"&gt;Link-Text&lt;/a&gt;).
+Der Footer "Datenschutzerklärung" (oder beliebiger anderer Text) ist dann auf jeder Survey-Seite zu sehen. Der Text im Fenster kann nur von einem Admin eingegeben werden. Wenn Ihr also diese Möglichkeit nutzen wollt (gerne auch für andere Hinweise als zum Datenschutz), schickt uns einfach den exakten Text. Links müssen im HTML-Format eingefügt werden (&lt;a href="Link"&gt;Link-Text&lt;/a&gt;).
