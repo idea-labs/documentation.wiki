@@ -19,7 +19,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - [[Instrumente erstellen]]
 - [[Online Designer]]
 - [[Data Dictionary]]   
-- [[REDCap im Ethikantrag]]  
+- [[REDCap und Datenschutz]]  
 - [[User Rights und Rollen]]   
 - [[Anlegen von Variablen]]   
 - [[Calculated Fields]]   
