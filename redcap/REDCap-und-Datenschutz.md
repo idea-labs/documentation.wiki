@@ -24,6 +24,6 @@ Das Häkchen sollte hier nur gesetzt werden, wenn ein Record tatsächlich aufgru
 Ihr könnt auf Surveyseiten einen Footer hinzufügen, mit dem ein Fenster aufgehen, in dem beliebige Informationen und eben auch Informationen zum Datenschutz angezeigt werden können: 
 
 
-[[images/datenschutz2-640.png]]
+[[images/datenschutz2-320.png]]
 
 Der Link "Hinweise zum Datenschutz" (oder beliebiger anderer Text) ist dann auf jeder Survey-Seite zu sehen. Der Text im Fenster kann nur von einem Admin in den Project Settings eines Projekts eingegeben werden. Wenn Ihr also diese Möglichkeit nutzen wollt (gerne auch für andere Hinweise als zum Datenschutz), schickt uns einfach den exakten Text. Links müssen im HTML-Format eingefügt werden (&lt;a href="Link"&gt;Link-Text&lt;/a&gt;).
