@@ -5,14 +5,14 @@ Bei der Verwendung von Descriptive Fields solltet Ihr Rich Text Editor anklicken
 
 Die folgenden Beispiele zeigen Ausschnitte aus Fragebögen mit Field Embedding jeweils im Survey / Data Entry Form und im Online Designer.  
 
-### Beispiel 1: Gruppierung von Variablen 1   
+### Beispiel 1: Gruppierung von Variablen     
 #### Fragebogen:    
 [[images/fieldembedding1.png]]
 
 #### Online-Designer    
 [[images/fieldembedding2.jpg]]
 
-### Beispiel 2: Gruppierung von Variablen 2     
+### Beispiel 2: Gruppierung von Variablen       
 #### Fragebogen:     
 [[images/fieldembedding6.png]]
 
