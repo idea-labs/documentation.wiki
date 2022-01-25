@@ -5,17 +5,23 @@ Bei der Verwendung von Descriptive Fields solltet Ihr Rich Text Editor anklicken
 
 Die folgenden Beispiele zeigen Ausschnitte aus Fragebögen mit Field Embedding jeweils im Survey / Data Entry Form und im Online Designer.  
 
-###Anordnung von Variablen in einer Tabelle  
-Fragebogen:   
+### Anordnung von Variablen in einer Tabelle  
+#### Fragebogen:   
 [[images/fieldembedding1.png]]
 
+<<<<<<< HEAD
 
 Online-Designer   
 [[images/fieldembedding2.jpg]]
+=======
+#### Online-Designer   
+[[images/fieldembedding2.png]]  
+[[images/fieldembedding3.png]]
+>>>>>>> 27504de9ceaf637647ef059f86462fa19fa439cf
 
 ### Antwortalternative mit eingebetteter Variable  
-Fragebogen
+#### Fragebogen
 [[images/fieldembedding4.png]]
 
-Online-Designer
+#### Online-Designer
 [[images/fieldembedding5.jpg]]
