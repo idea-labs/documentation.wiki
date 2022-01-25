@@ -17,7 +17,7 @@ Die folgenden Beispiele zeigen Ausschnitte aus Fragebögen mit Field Embedding j
 [[images/fieldembedding6.png]]
 
 #### Online-Designer     
-[[images/fieldembedding7.jpg]]
+[[images/fieldembedding7.png]]
 
 
 ### Beispiel 3: Antwortalternative mit eingebetteter Variable  
