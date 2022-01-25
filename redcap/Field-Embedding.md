@@ -11,8 +11,7 @@ Fragebogen:
 
 
 Online-Designer   
-[[images/fieldembedding2.png]]
-[[images/fieldembedding3.png]]
+[[images/fieldembedding2.jpg]]
 
 ### Antwortalternative mit eingebetteter Variable  
 Fragebogen
