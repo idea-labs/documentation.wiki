@@ -9,15 +9,8 @@ Die folgenden Beispiele zeigen Ausschnitte aus Fragebögen mit Field Embedding j
 #### Fragebogen:   
 [[images/fieldembedding1.png]]
 
-<<<<<<< HEAD
-
-Online-Designer   
-[[images/fieldembedding2.jpg]]
-=======
 #### Online-Designer   
-[[images/fieldembedding2.png]]  
-[[images/fieldembedding3.png]]
->>>>>>> 27504de9ceaf637647ef059f86462fa19fa439cf
+[[images/fieldembedding2.jpg]]
 
 ### Antwortalternative mit eingebetteter Variable  
 #### Fragebogen
