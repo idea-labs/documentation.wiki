@@ -7,7 +7,7 @@ Bei der Verwendung von Descriptive Fields solltet Ihr Rich Text Editor anklicken
 
 Field Embedding funktioniert nur innerhalb eines Instruments. In einem Survey mit mehreren Seiten muss die einzubettende Variable auf der gleichen Seite sein wie das Feld, in dem sie eingebettet wird. 
 
-Die folgenden Beispiele zeigen Ausschnitte aus Fragebögen mit Field Embedding.
+Die folgenden Beispiele zeigen Ausschnitte aus Fragebögen mit Field Embedding. Für weitere Beispiele und Ideen gibt es ein REDCap-Projekt zu Field Embedding. Ihr könnt Euch gern zu diesem Projekt hinzufügen lassen (schickt eine Mail an einen [✉️ Admin](mailto:redcap@idea-frankfurt.eu)) und dort Sachen ausprobieren und auch für Eure eigenen Projekte übernehmen. 
 
 ### Beispiel 1: Gruppierung von Variablen     
 #### Fragebogen:    
