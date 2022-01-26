@@ -8,32 +8,30 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 
 ## Themen   
 **Getting Started**  
-- Als neue&ast;r Nutzer&ast;in einloggen   
 - [[Startseite]]  
 - [[Two-Step Authentication|Two-Step-Authentication]]  
 - [[Tipps für eine erfolgreiche Nutzung von REDCap|Tipps-für-erfolgreiche-Nutzung]] 
  
 **Ein Projekt erstellen**  
-- Ein neues Projekt starten  
 - [[Sprache in Surveys]]
-- [[Instrumente erstellen]]
+- [[Instrumente erstellen]]  
+- [[Anlegen von Variablen]] 
 - [[Online Designer]]
 - [[Data Dictionary]]   
 - [[REDCap und Datenschutz]]  
 - [[User Rights und Rollen]]   
-- [[Anlegen von Variablen]]   
-- [[Calculated Fields]]   
-- [[Field Embedding]]
-- [[Eine Längsschnittstudie einrichten]]  
-- Teilnehmer per Mail zu einer Befragung einladen  
+- [[Eine Längsschnittstudie einrichten]]   
 - [[Status des Projekts: Development und Production|Development-and-Production]]  
 
-**Projekte durchführen**  
+**Gestaltung von Fragebögen und Surveys** 
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]   
-- [[Tipps zur Gestaltung von Online-Surveys]]    
+- [[Calculated Fields]]   
+- [[Field Embedding]]  
+- [[Tipps zur Gestaltung von Online-Surveys]]   
+
+**Projekte durchführen**  
 - [[Anonymität in Surveys|Anonymität-in-Surveys]]  
 - [[Daten exportieren und importieren]]   
--  Dateneingabe mit dem Data Entry Form  
 - [[Double Data Entry]]  
 - [[Reports erstellen]]  
 - [[Record Status Dashboard]] 
