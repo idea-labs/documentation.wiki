@@ -23,6 +23,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - [[User Rights und Rollen]]   
 - [[Anlegen von Variablen]]   
 - [[Calculated Fields]]   
+- [[Field Embedding]]
 - [[Eine Längsschnittstudie einrichten]]  
 - Teilnehmer per Mail zu einer Befragung einladen  
 - [[Status des Projekts: Development und Production|Development-and-Production]]  
