@@ -3,6 +3,8 @@ Double Data Entry (DDE) heißt, dass Daten, die manuell eingegeben wurden (z.B. 
 [[2. Data Access Groups|Data-Access-Groups]]  
 [[3. Vergleich in LibreOffice|Double-Data-Entry-Abgleich-mit-LibreOffice]]
 
+**Neu:** Seit kurzem ist es wieder möglich, dass Plugin für Double Data Entry zu verwenden. Das ist bei weitem der komfortabelste Weg, um eingegebene Daten zu vergleichen. Hier werden werden wie beim Vergleich mit Libre Office zwei Projekte erstellt, in die Personen unabhängig voneinander Daten eingeben. Die beiden Projekte können dann jedoch direkt in REDCap verglichen werden und Eingabefehler können direkt korrigiert werden. Meldet Euch bei einem [✉️ Admin](mailto:redcap@idea-frankfurt.eu), wenn Ihr diese Variante verwenden wollt (auch möglich, wenn Ihr schon zwei Projekte für den Vergleich in LibreOffice erstellt habt).
+
 Im Folgenden geben wir einen Überblick über die drei Verfahren zum DDE und beschreiben die Vor- und Nachteile. Welches der Verfahren Ihr letztlich einsetzt, hängt von den Anforderungen des jeweiligen Projekts, aber auch von eigenen Vorlieben ab. Noch eine Bitte: Da alle drei Verfahren von uns noch nicht in großem Umfang oder noch gar nicht für reale Projekte genutzt wurden, freuen wir uns über Feedback (zu Funktionalität, Problemen oder auch Abläufen, die Ihr neu entwickelt habt). 
 
 ## [[Double Data Entry-Module in REDCap|Double-Data-Entry-Module-in-REDCap]]    
