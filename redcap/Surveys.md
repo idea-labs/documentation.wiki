@@ -70,12 +70,6 @@ nicht das erste Instrument in der Liste sein. Wenn Ihr ein Survey
 hingegen als Einladung verwendet, muss das Survey an erster
 Stelle stehen.  
 
-
-
-
-
-
-
 ## 1.2. Survey Settings  
 
 Sobald Ihr “Enable” angeklickt habt, gelangt Ihr zu den “Survey
@@ -95,8 +89,9 @@ der “List of Instruments” im Online Designer.
 
 [[images/survey4.png]]
 
+Änderungen an den Survey Settings und der Survey Queue können jederzeit vorgenommen werden, auch wenn das Projekt bereits im Production Modus ist. 
 
-Änderungen an den Survey Setting s und der Survey Queue können jederzeit vorgenommen werden, auch wenn das Projekt bereit s im Production mMoudus ist. #1.2. E-Mail-Feld zuweisen (Development-Modus)
+## 1.2. E-Mail-Feld zuweisen (Development-Modus)
 
 Survey-Einstellungen können mit E-Mail-Adressen der teilnehmenden Personen verknüpft werden. Die Einladungen mit dem Link zum Survey werden dann direkt an die
 E-Mail-Adressen verschickt, die von den teilnehmenden Personen angegeben worden
