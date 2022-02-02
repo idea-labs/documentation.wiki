@@ -33,21 +33,50 @@ Falls Ihr doch keinen Survey verwenden wollt oder es nur mal ausprobieren möcht
 
 # 1. Survey als Teil eines Projektes
 
-## 1.1. Survey aktivieren (Development-Modus)
+## 1.1. Survey aktivieren
 
-Aktiviert im Project Setup unter dem Punkt “Main project settings” das
-Feld “Use survey in this project?”
+Surveys können an verschiedenen Stellen im Projekt aktiviert werden. 
 
+### Aktivierung im Project Setup
+
+Hier muss einmal grundsätzlich eingestellt werden, dass im Project Surveys verwendet werden können. Aktiviert im Project Setup unter dem Punkt “Main project settings” das
+Feld “Use survey in this project?”. Die Verwendung von Surveys ist im IDeA-Template bereits voreingestellt.   
 
 [[images/survey1.png]]
 
+### Aktivierung im Online Designer
 Die Aktivierung der Survey Settings öffnet im Online Designer weitere
 Auswahlmöglichkeiten. Zudem könnt Ihr dort Instrumente als Surveys
 auswählen. Aktiviert das Instrument, das Ihr als Online-Survey verwenden
 möchtet, über den “Enable”-Button.
-
+So kann für jedes einzelne Instrument eingestellt werden ob es als Online-Survey aktiviert werden soll.   
 
 [[images/survey2.png]]
+
+### Aktivierung in der Survey Queue 
+
+Wenn Ihr den Link zu einer Umfrage verschickt, wird automatisch nur der erste Survey angezeigt. Alle nachfolgenden Surveys **müssen** zusätzlich in der Survey Queue ("Ihre Umfragen") aktiviert werden, damit sie angezeigt werden. Der Button "Ihre Umfragen" rechts oben im Online Designer führt Euch zur Survey Queue.  
+
+[[images/survey25.png]]
+
+Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst. * Alle anderen Surveys müssen in der Survey Queue aktiviert werden. Sollen die Instrumente einfach in der Reihenfolge angezeigt werden, in der sie im Online Designer stehen, 
+
+
+
+
+**Hinweise:** Wenn Ihr ein Survey als Teil einer Studie verwendet, und es
+werden die Records vor dem Versenden des Surveys angelegt, darf dieses
+nicht das erste Instrument in der Liste sein. Wenn Ihr ein Survey
+hingegen als Einladung verwendet, muss das Survey an erster
+Stelle stehen.  
+
+
+
+
+
+
+
+## 1.2. Survey Settings  
 
 Sobald Ihr “Enable” angeklickt habt, gelangt Ihr zu den “Survey
 Settings”. Hier können alle formalen Details des Surveys wie Titel,
@@ -66,13 +95,8 @@ der “List of Instruments” im Online Designer.
 
 [[images/survey4.png]]
 
-**Hinweis:** Wenn Ihr ein Survey als Teil einer Studie verwendet, und es
-werden die Records vor dem Versenden des Surveys angelegt, darf dieses
-nicht das erste Instrument in der Liste sein. Wenn Ihr ein Survey
-hingegen als Einladung verwendet, muss das Survey an erster
-Stelle stehen.
 
-## 1.2. E-Mail-Feld zuweisen (Development-Modus)
+Änderungen an den Survey Setting s und der Survey Queue können jederzeit vorgenommen werden, auch wenn das Projekt bereit s im Production mMoudus ist. #1.2. E-Mail-Feld zuweisen (Development-Modus)
 
 Survey-Einstellungen können mit E-Mail-Adressen der teilnehmenden Personen verknüpft werden. Die Einladungen mit dem Link zum Survey werden dann direkt an die
 E-Mail-Adressen verschickt, die von den teilnehmenden Personen angegeben worden
