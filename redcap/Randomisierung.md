@@ -22,14 +22,14 @@ Ein Problem bei diesem Vorgehen ist, dass die Branching Logic nur auf Basis der 
 Sobald also mehr als eine Variable randomisiert werden soll, ist es in den meisten Fällen besser, die Survey Queue zu verwenden, die nicht davon beeinflusst wird, ob Personen alle Variablen bearbeiten. 
 
 ### Randomisierung mittels Survey Queue
-**Wichtig** Bei einer Randomisierung von Instrumenten mittels Survey Queue muss die Hilfsvariable in einem extra Instrument stehen. Dieser sollte am besten nicht als Survey aktiviert werden, so besteht gar nicht die Möglichkeit, dass er versehentlich für die Versuchspersonen sichtbar wird. 
+**Wichtig:** Bei einer Randomisierung von Instrumenten mittels Survey Queue muss die Hilfsvariable in einem extra Instrument stehen. Dieses sollte am besten nicht als Survey aktiviert werden, so besteht gar nicht die Möglichkeit, dass es versehentlich für die Versuchspersonen sichtbar wird. 
 
 Richtet die Instrumente für Eure Erhebung ein, die zu randomisierenden und die, die für alle gleich sind. Soll Versuchspersonen beispielsweise einer von drei Stimuli präsentiert werden, legt Ihr für jeden Stimulus ein extra Instrument an (Beispiel 1). Sollen Variablen oder Variablenblöcke in unterschiedlicher Reihenfolge präsentiert werden, legt ihr für jede Variable bzw. jeden Variablenblock ein extra Instrument an. Die Reihenfolge wird dann über die Survey Queue variiert (Beispiel 2). 
 
 Danach aktiviert Ihr im Online Designer jedes Instrument als Survey. Wenn Ihr oben im Projekt auf "Ihre Umfragen" geht, wird Euch die Survey Queue angezeigt. Mittels Conditional Logic legt Ihr fest, wann welcher Survey angezeigt wird. Probiert es so lange aus, bis es wirklich exakt so funktioniert, wie Ihr es haben wollt.
 
 **Hinweise zur Survey Queue**   
-* Lasst Euch die Survey Queue anzeigen, solange Ihr den Ablauf testet. Sie wird euch am Ende angezeigt und Ihr könnt sehen, ob alles funktioniert wie geplant. Erst wenn alles funktioniert, blendet Ihr die Anzeige der Survey Queue aus.   
+* Lasst Euch die Survey Queue anzeigen, solange Ihr den Ablauf testet. Sie wird euch am Ende der Umfrage angezeigt und Ihr könnt sehen, ob alles funktioniert wie geplant. Erst wenn alles funktioniert, blendet Ihr die Anzeige der Survey Queue aus.   
 * Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst.  
 * Alle nachfolgenden Surveys müssen hingegen in der Survey Queue aktiviert werden. Für diese legt Ihr fest, wann und unter welcher Bedingung sie erscheinen sollen. Dabei ist das Muster immer: Wenn der erste Survey bearbeitet ist UND unter conditional logic die Hilfsvariable einen bestimmten Wert aufweist. Soll die Reihenfolge variiert werden, muss unter conditional logic noch festgelegt werden, welche Surveys bereits ausgefüllt sein müssen. 
 
