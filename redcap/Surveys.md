@@ -39,30 +39,24 @@ Surveys können an verschiedenen Stellen im Projekt aktiviert werden.
 
 ### Aktivierung im Project Setup
 
-Hier muss einmal grundsätzlich eingestellt werden, dass im Project Surveys verwendet werden können. Aktiviert im Project Setup unter dem Punkt “Main project settings” das
-Feld “Use survey in this project?”. Die Verwendung von Surveys ist im IDeA-Template bereits voreingestellt.   
+Hier muss einmal grundsätzlich eingestellt werden, dass im Projekt Surveys verwendet werden können. Aktiviert im Project Setup unter dem Punkt “Main project settings” das
+Feld “Use survey in this project?”. Im IDeA-Template sind Surveys bereits aktiviert.   
 
 [[images/survey1.png]]
 
-### Aktivierung im Online Designer
-Die Aktivierung der Survey Settings öffnet im Online Designer weitere
-Auswahlmöglichkeiten. Zudem könnt Ihr dort Instrumente als Surveys
-auswählen. Aktiviert das Instrument, das Ihr als Online-Survey verwenden
-möchtet, über den “Enable”-Button.
-So kann für jedes einzelne Instrument eingestellt werden ob es als Online-Survey aktiviert werden soll.   
+### Aktivierung im Online Designer  
+Im Online-Designer könnt Ihr die Instrumente, die ihr als Survey verwenden
+möchtet, über den “Enable”-Button aktivieren. Aktiviert nur die Instrumente als Survey, die Ihr auch wirklich als Survey verwenden wollt. So stellt Ihr sicher, dass Versuchspersonen nicht versehentlich Instrumente sehen, die nur für interne Zwecke angelegt sind.   
 
 [[images/survey2.png]]
 
 ### Aktivierung in der Survey Queue 
 
-Wenn Ihr den Link zu einer Umfrage verschickt, wird automatisch nur der erste Survey angezeigt. Alle nachfolgenden Surveys **müssen** zusätzlich in der Survey Queue ("Ihre Umfragen") aktiviert werden, damit sie angezeigt werden. Der Button "Ihre Umfragen" rechts oben im Online Designer führt Euch zur Survey Queue.  
+Sind mehrere Instrumente als Survey aktiviert, wird bei der Versendung über den Public Survey Link (Link) nur der erste Survey automatisch angezeigt. Alle nachfolgenden Surveys müssen zusätzlich in der Survey Queue ("Ihre Umfragen") aktiviert werden, damit sie angezeigt werden. Der Button "Ihre Umfragen" rechts oben im Online Designer führt Euch zur Survey Queue.  
 
 [[images/survey25.png]]
 
-Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst. * Alle anderen Surveys müssen in der Survey Queue aktiviert werden. Sollen die Instrumente einfach in der Reihenfolge angezeigt werden, in der sie im Online Designer stehen, 
-
-
-
+Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst. Für alle weiteren Instrumente könnt Ihr in der Survey Queue festlegen, in welcher Reihenfolge und unter welchen Voraussetzungen sie angezeigt werden sollen. 
 
 **Hinweise:** Wenn Ihr ein Survey als Teil einer Studie verwendet, und es
 werden die Records vor dem Versenden des Surveys angelegt, darf dieses
