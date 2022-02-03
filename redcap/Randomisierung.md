@@ -34,4 +34,6 @@ Danach aktiviert Ihr im Online Designer jedes Instrument als Survey. Wenn Ihr ob
 * Alle nachfolgenden Surveys müssen hingegen in der Survey Queue aktiviert werden. Für diese legt Ihr fest, wann und unter welcher Bedingung sie erscheinen sollen. Dabei ist das Muster immer: Wenn der erste Survey bearbeitet ist UND unter conditional logic die Hilfsvariable einen bestimmten Wert aufweist. Soll die Reihenfolge variiert werden, muss unter conditional logic noch festgelegt werden, welche Surveys bereits ausgefüllt sein müssen. 
 
 ## Beispiel 1: Zuweisen zu unterschiedlichen Bedingungen
+In diesem Beispiel sollen die Versuchspersonen zufällig eines von drei Bildern sehen, Fragen beantworten, die spezifisch für ihr Bild sind und danach einen Fragebogen bearbeiten, der für alle gleich ist. 
+
 ## Beispiel 2: Präsentieren von Variablen in unterschiedlicher Reihenfolge
