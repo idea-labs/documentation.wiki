@@ -91,7 +91,7 @@ der “List of Instruments” im Online Designer.
 
 Änderungen an den Survey Settings und der Survey Queue können jederzeit vorgenommen werden, auch wenn das Projekt bereits im Production Modus ist. 
 
-## 1.2. E-Mail-Feld zuweisen (Development-Modus)
+## 1.3. E-Mail-Feld zuweisen (Development-Modus)
 
 Survey-Einstellungen können mit E-Mail-Adressen der teilnehmenden Personen verknüpft werden. Die Einladungen mit dem Link zum Survey werden dann direkt an die
 E-Mail-Adressen verschickt, die von den teilnehmenden Personen angegeben worden
@@ -127,7 +127,7 @@ dennoch das Einladen und den Umgang mit Surveys zuvor üben.
 
 <span style="color:red"> **Achtung**: </span>Das Problem bei dieser Vorgehensweise ist (darauf werdet Ihr auch von REDCap hingewiesen), dass Umfragen dann nicht mehr [[anonym|Anonymität-in-Surveys]] sind. Ihr könnt es also nur dann verwenden, wenn die befragten Personen nicht anonym sein müssen. 
 
-## 1.3. Einladungen versenden (Production Modus)
+## 1.4. Einladungen versenden (Production Modus)
 
 Im folgenden Schritt wird erklärt, wie Personen zum Online-Survey
 eingeladen werden und wie Teilnehmende verwaltet werden. Das Einladen zu einem
@@ -168,7 +168,7 @@ Survey gesendet werden soll.
 Sobald Ihr mit allen Einstellungen einverstanden seid, klickt unten
 rechts auf “Send Invitations”.   
 
-##  1.4. Verwaltung teilnehmender Personen (Production Modus)
+##  1.5. Verwaltung teilnehmender Personen (Production Modus)
 
 Die Verwaltung der am Survey teilnehmenden Personen könnt Ihr unter dem Punkt “Manage
 Survey Participants” vornehmen. Aufgeführt sind dort alle Personen aus
