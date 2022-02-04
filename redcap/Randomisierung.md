@@ -37,10 +37,10 @@ Danach aktiviert Ihr im Online Designer jedes Instrument als Survey. Wenn Ihr ob
 In diesem Beispiel sollen die Versuchspersonen zuerst zufällig eines von drei Bildern sehen, danach Fragen beantworten, die spezifisch für ihr Bild sind und als letztes einen Fragebogen bearbeiten, der für alle gleich ist. 
 
 **Instrumente im Online Designer**   
-[[images/randomisierung1.png]]
+[[images/randomisation1.png]]
 
 **Survey Queue**  
-[[images/randomisierung2.jpg]]  
+[[images/randomisation2.jpg]]  
 
 Das Instrument "Erster Survey" ist in der Survey Queue nicht aktiviert, es startet automatisch. Das Instrument Randomisierung ist im Online Designer nicht aktiviert und erscheint somit gar nicht in der Survey Queue. Für die Instrumente "Bild 1...", "Bild 2..." und "Bild 3..." wird über Conditional Logic festgelegt, in welchem Fall sie erscheinen sollen. Das Instrument "Allgemeine Fragen" schließlich wird wieder für alle angezeigt, nachdem sie eines der drei Bilder gesehen haben. 
 
