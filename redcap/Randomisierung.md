@@ -29,8 +29,8 @@ Richtet die Instrumente für Eure Erhebung ein, die zu randomisierenden und die,
 Danach aktiviert Ihr im Online Designer jedes Instrument als Survey. Wenn Ihr oben im Projekt auf "Ihre Umfragen" geht, wird Euch die Survey Queue angezeigt. Mittels Conditional Logic legt Ihr fest, wann welcher Survey angezeigt wird. Probiert es so lange aus, bis es wirklich exakt so funktioniert, wie Ihr es haben wollt.
 
 **Hinweise zur Survey Queue**   
-* Lasst Euch die Survey Queue anzeigen, solange Ihr den Ablauf testet. Sie wird euch am Ende der Umfrage angezeigt und Ihr könnt sehen, ob alles funktioniert wie geplant. Erst wenn alles funktioniert, blendet Ihr die Anzeige der Survey Queue aus.   
-* Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst.  
+* Lasst Euch die Survey Queue anzeigen, solange Ihr den Ablauf testet. Sie wird euch am Ende der Umfrage angezeigt und Ihr könnt sehen, ob alles funktioniert wie geplant. Erst wenn alles funktioniert, blendet Ihr die Anzeige der Survey Queue aus. Sobald Ihr die "Hide Survey Queue" akiviert, wird automatisch Autostart aktiviert und die Fragebögen erscheinen so wie von Euch vorgegeben.     
+* Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich müsst Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen.  
 * Alle nachfolgenden Surveys müssen hingegen in der Survey Queue aktiviert werden. Für diese legt Ihr fest, wann und unter welcher Bedingung sie erscheinen sollen. Dabei ist das Muster immer: Wenn der erste Survey bearbeitet ist UND unter conditional logic die Hilfsvariable einen bestimmten Wert aufweist. Soll die Reihenfolge variiert werden, muss unter conditional logic noch festgelegt werden, welche Surveys bereits ausgefüllt sein müssen. 
 
 ## Beispiel 1: Zuweisen zu unterschiedlichen Bedingungen
@@ -40,6 +40,8 @@ In diesem Beispiel sollen die Versuchspersonen zuerst zufällig eines von drei B
 [[images/randomisierung1.png]]
 
 **Survey Queue**  
-[[images/randomisierung2.png]]
+[[images/randomisierung2.png]]  
+
+Der erste Survey ist in der Survey Queue nicht aktiviert, er erscheint automatisch. Das Instrument Randomisierung ist im Online Designer nicht aktiviert und erscheint somit gar nicht in der Survey Queue. Für die Befragten folgt als nächstes eines der drei Bilder je nachdem ob ihre Variable "random" den Wert Eins, Zwei oder Drei aufweist. 
 
 ## Beispiel 2: Präsentieren von Variablen in unterschiedlicher Reihenfolge
