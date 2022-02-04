@@ -40,8 +40,8 @@ In diesem Beispiel sollen die Versuchspersonen zuerst zufällig eines von drei B
 [[images/randomisierung1.png]]
 
 **Survey Queue**  
-[[images/randomisierung2.png]]  
+[[images/randomisierung2.jpg]]  
 
-Der erste Survey ist in der Survey Queue nicht aktiviert, er erscheint automatisch. Das Instrument Randomisierung ist im Online Designer nicht aktiviert und erscheint somit gar nicht in der Survey Queue. Für die Befragten folgt als nächstes eines der drei Bilder je nachdem ob ihre Variable "random" den Wert Eins, Zwei oder Drei aufweist. 
+Das Instrument "Erster Survey" ist in der Survey Queue nicht aktiviert, es startet automatisch. Das Instrument Randomisierung ist im Online Designer nicht aktiviert und erscheint somit gar nicht in der Survey Queue. Für die Instrumente "Bild 1...", "Bild 2..." und "Bild 3..." wird über Conditional Logic festgelegt, in welchem Fall sie erscheinen sollen. Das Instrument "Allgemeine Fragen" schließlich wird wieder für alle angezeigt, nachdem sie eines der drei Bilder gesehen haben. 
 
 ## Beispiel 2: Präsentieren von Variablen in unterschiedlicher Reihenfolge
