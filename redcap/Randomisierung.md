@@ -50,8 +50,45 @@ Das Instrument "Erster Survey" ist in der Survey Queue nicht aktiviert, es start
 ## Beispiel 2: Präsentieren von Variablen in unterschiedlicher Reihenfolge
 Beim zweiten Beispiel werden die gleichen Instrumente verwendet wie beim ersten Beispiel. Allerdings sollen diesmal alle Versuchspersonen alle Bilder sehen, jedoch in unterschiedlicher Reihenfolge. Bei drei Bildern sind insgesamt sechs Reihenfolgen (Bedingungen) möglich. Die Formel für "random" wird entsprechend angepasst: 
 
-`([record_id] - rounddown(([record_id]/6),0)*6)+1`
+`([record_id] - rounddown(([record_id]/6),0)*6)+1`  
 
-Die Survey Queue sieht damit folgendermaßen aus: 
+Jeder Bedingung ist eine bestimmte Reihenfolge zugeordnet
+
+| Random | Record ID | An 1. Stelle | An 2. Stelle | An 3. Stelle |
+| :----: | :-------: | :----------: | :----------: | :----------: |
+|   2    |     1, 7,...     |    Bild 1    |    Bild 2    |    Bild 3    |
+|   3    |     2, 8,...     |    Bild 2    |    Bild 1    |    Bild 3    |
+|   4    |     3, 9,...     |    Bild 1    |    Bild 3    |    Bild 2    |
+|   5    |     4, 10,...     |    Bild 3    |    Bild 2    |    Bild 1    |
+|   6    |     5, 11...     |    Bild 2    |    Bild 3    |    Bild 1    |
+|   1    |     6, 12...     |    Bild 3    |    Bild 1    |    Bild 2    |
+
+In der Survey Queue muss dann für jedes Instrument festgelegt werden, wann es erscheint, je nachdem zu welcher der sechs Reihenfolgen eine Person zugeordnet wurde: 
+
+**Conditional Logic für Instrument "Bild 1":**  
+([random] = 2) OR  
+([random] = 3 AND [form_2_complete] = '2') OR  
+([random] = 4) OR  
+([random] = 5 AND [form_2_complete] = '2') OR  
+([random] = 6 AND [form_3_complete] = '2') OR  
+([random] = 1 AND [form_3_complete] = '2')  
+  
+**Conditional Logic für Instrument "Bild 2":**  
+([random] = 2 AND [form_1_complete] = '2') OR  
+([random] = 3) OR  
+([random] = 4 AND [form_3_complete] = '2') OR  
+([random] = 5 AND [form_3_complete] = '2') OR  
+([random] = 6) OR  
+([random] = 1 AND [form_1_complete] = '2')  
+
+**Conditional Logic für Instrument "Bild 3":**  
+([random] = 2 AND [form_2_complete] = '2') OR  
+([random] = 3 AND [form_1_complete] = '2') OR  
+([random] = 4 AND [form_1_complete] = '2') OR  
+([random] = 5) OR   
+([random] = 6 AND [form_2_complete] = '2') OR  
+([random] = 1)  
+  
+ 
 
 [[images/randomisation3.jpg]] 
