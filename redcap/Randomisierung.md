@@ -36,4 +36,10 @@ Danach aktiviert Ihr im Online Designer jedes Instrument als Survey. Wenn Ihr ob
 ## Beispiel 1: Zuweisen zu unterschiedlichen Bedingungen
 In diesem Beispiel sollen die Versuchspersonen zufällig eines von drei Bildern sehen, Fragen beantworten, die spezifisch für ihr Bild sind und danach einen Fragebogen bearbeiten, der für alle gleich ist. 
 
+**Instrumente im Online Designer** 
+[[images/randomisierung1.png]]
+
+**Survey Queue**
+[[images/randomisierung2.png]]
+
 ## Beispiel 2: Präsentieren von Variablen in unterschiedlicher Reihenfolge
