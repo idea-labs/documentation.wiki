@@ -34,14 +34,24 @@ Danach aktiviert Ihr im Online Designer jedes Instrument als Survey. Wenn Ihr ob
 * Alle nachfolgenden Surveys müssen hingegen in der Survey Queue aktiviert werden. Für diese legt Ihr fest, wann und unter welcher Bedingung sie erscheinen sollen. Dabei ist das Muster immer: Wenn der erste Survey bearbeitet ist UND unter conditional logic die Hilfsvariable einen bestimmten Wert aufweist. Soll die Reihenfolge variiert werden, muss unter conditional logic noch festgelegt werden, welche Surveys bereits ausgefüllt sein müssen. 
 
 ## Beispiel 1: Zuweisen zu unterschiedlichen Bedingungen
-In diesem Beispiel sollen die Versuchspersonen zuerst zufällig eines von drei Bildern sehen, danach Fragen beantworten, die spezifisch für ihr Bild sind und als letztes einen Fragebogen bearbeiten, der für alle gleich ist. 
+In diesem Beispiel sollen die Versuchspersonen zuerst zufällig eines von drei Bildern sehen, danach Fragen beantworten, die spezifisch für ihr Bild sind und als letztes einen Fragebogen bearbeiten, der für alle gleich ist. Die Gleichung für die Variable Random lautet: 
 
-**Instrumente im Online Designer**   
+`([record_id] - rounddown(([record_id]/3),0)*3)+1`
+
+**Online Designer**  
+Im Online Designer werden die folgenden Instrumente angelegt: 
 [[images/randomisation1.png]]
 
 **Survey Queue**  
-[[images/randomisation2.jpg]]  
-
 Das Instrument "Erster Survey" ist in der Survey Queue nicht aktiviert, es startet automatisch. Das Instrument Randomisierung ist im Online Designer nicht aktiviert und erscheint somit gar nicht in der Survey Queue. Für die Instrumente "Bild 1...", "Bild 2..." und "Bild 3..." wird über Conditional Logic festgelegt, in welchem Fall sie erscheinen sollen. Das Instrument "Allgemeine Fragen" schließlich wird wieder für alle angezeigt, nachdem sie eines der drei Bilder gesehen haben. 
 
+[[images/randomisation2.jpg]] 
+
 ## Beispiel 2: Präsentieren von Variablen in unterschiedlicher Reihenfolge
+Beim zweiten Beispiel werden die gleichen Instrumente verwendet wie beim ersten Beispiel. Allerdings sollen diesmal alle Versuchspersonen alle Bilder sehen, jedoch in unterschiedlicher Reihenfolge. Bei drei Bildern sind insgesamt sechs Reihenfolgen (Bedingungen) möglich. Die Formel für "random" wird entsprechend angepasst: 
+
+`([record_id] - rounddown(([record_id]/6),0)*6)+1`
+
+Die Survey Queue sieht damit folgendermaßen aus: 
+
+[[images/randomisation3.jpg]] 
