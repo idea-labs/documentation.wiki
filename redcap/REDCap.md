@@ -27,7 +27,8 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]   
 - [[Calculated Fields]]   
 - [[Field Embedding]]  
-- [[Tipps zur Gestaltung von Online-Surveys]]   
+- [[Tipps zur Gestaltung von Online-Surveys]]  
+- [[Randomisierung]] 
 
 **Projekte durchführen**  
 - [[Anonymität in Surveys|Anonymität-in-Surveys]]  
