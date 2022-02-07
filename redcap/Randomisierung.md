@@ -67,26 +67,26 @@ In der Survey Queue muss dann für jedes Instrument festgelegt werden, wann es e
 
 **Conditional Logic für Instrument "Bild 1":**  
 ([random] = 2) OR  
-([random] = 3 AND [form_2_complete] = '2') OR  
+([random] = 3 AND [bild_2_complete] = '2') OR  
 ([random] = 4) OR  
-([random] = 5 AND [form_2_complete] = '2') OR  
-([random] = 6 AND [form_3_complete] = '2') OR  
-([random] = 1 AND [form_3_complete] = '2')  
+([random] = 5 AND [bild_2_complete] = '2') OR  
+([random] = 6 AND [bild_3_complete] = '2') OR  
+([random] = 1 AND [bild_3_complete] = '2')  
   
 **Conditional Logic für Instrument "Bild 2":**  
-([random] = 2 AND [form_1_complete] = '2') OR  
+([random] = 2 AND [bild_1_complete] = '2') OR  
 ([random] = 3) OR  
-([random] = 4 AND [form_3_complete] = '2') OR  
-([random] = 5 AND [form_3_complete] = '2') OR  
+([random] = 4 AND [bild_3_complete] = '2') OR  
+([random] = 5 AND [bild_3_complete] = '2') OR  
 ([random] = 6) OR  
-([random] = 1 AND [form_1_complete] = '2')  
+([random] = 1 AND [bild_1_complete] = '2')  
 
 **Conditional Logic für Instrument "Bild 3":**  
-([random] = 2 AND [form_2_complete] = '2') OR  
-([random] = 3 AND [form_1_complete] = '2') OR  
-([random] = 4 AND [form_1_complete] = '2') OR  
+([random] = 2 AND [bild_2_complete] = '2') OR  
+([random] = 3 AND [bild_1_complete] = '2') OR  
+([random] = 4 AND [bild_1_complete] = '2') OR  
 ([random] = 5) OR   
-([random] = 6 AND [form_2_complete] = '2') OR  
+([random] = 6 AND [bild_2_complete] = '2') OR  
 ([random] = 1)  
   
  
