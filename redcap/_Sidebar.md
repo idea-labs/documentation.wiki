@@ -12,22 +12,27 @@
  
 **Ein Projekt erstellen**  
 
-- [[Instrumente erstellen]]   
 - [[Sprache in Surveys]] 
+- [[Instrumente erstellen]]  
+- [[Anlegen von Variablen]]  
 - [[Online Designer]]   
 - [[Data Dictionary]]    
 - [[REDCap und Datenschutz]]  
-- [[User Rights und Rollen]]      
-- [[Variablen|Anlegen-von-Variablen]]    
-- [[Calculated Fields]]  
-- [[Field Embedding]]  
+- [[User Rights und Rollen]]         
 - [[Längsschnittstudie|Eine-Längsschnittstudie-einrichten]]          
-- [[Development und Production|Development-and-Production]]   
+- [[Development und Production|Development-and-Production]]  
+ 
+
+**Gestaltung von Fragebögen und Surveys**  
+ 
+- [[Surveys (Online-Fragebogen)|Surveys]] 
+-  [[Calculated Fields]]  
+-  [[Field Embedding]]   
+-  [[Tipps zur Gestaltung von Online-Surveys]]  
+-  [[Randomisierung]]  
 
 **Projekte durchführen**  
 
-- [[Surveys (Online-Fragebogen)|Surveys]]  
-- [[Tipps zur Gestaltung von Online-Surveys]]  
 - [[Anonymität in Surveys|Anonymität-in-Surveys]]    
 - [[Daten exportieren und importieren]]    
 -  [[Double Data Entry]]   
