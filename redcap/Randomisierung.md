@@ -17,7 +17,7 @@ Im Beispiel steht die Zahl sechs für sechs verschiedene Bedingungen, die random
 
 Die Hilfsvariable muss immer in einem anderen Instrument als die Record-ID stehen. Wenn Ihr das Instrument nicht weiter verwendet, sollte es im Online-Designer nicht als Survey aktiviert sein. Verwendet Ihr das Instrument, muss die Variable mit dem Actiontag &commat;HIDDEN-SURVEY in der Umfrage verborgen werden. Danach ist die Randomisierung ganz normale Branching Logic. Je nachdem welche Zahl mit der Hilfsvariable generiert wird, bestimmt Ihr, welche Variable erscheint. Nachfolgende Variablen können dann wiederum über Branching Logic sichtbar gemacht oder verborgen werden. 
 
-Ein Problem bei diesem Vorgehen ist, dass die Branching Logic nur auf Basis der Hilfsvariable zuverlässig funktioniert. Bei allen nachfolgenden Variablen besteht das Problem, dass die Versuchspersonen die vorherigen Variablen nicht ausfüllen und damit die Branching Logic nicht mehr funktioniert. Ihr könnt das Ausfüllen der Variablen erzwingen, das ist aber wieder mit anderen [Problemen](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#ausf%C3%BCllen-einer-variable-erzwingen) verbunden. 
+Ein Problem bei diesem Vorgehen ist, dass die Branching Logic nur auf Basis der Hilfsvariable zuverlässig funktioniert. Bei allen nachfolgenden Variablen besteht die Gefahr, dass die Versuchspersonen die vorherigen Variablen nicht ausfüllen und damit die Branching Logic nicht mehr funktioniert. Ihr könnt das Ausfüllen der Variablen erzwingen, das ist aber wieder mit anderen [Problemen](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#ausf%C3%BCllen-einer-variable-erzwingen) verbunden. 
 
 Sobald also mehr als eine Variable randomisiert werden soll, ist es in den meisten Fällen besser, die Survey Queue zu verwenden, die nicht davon beeinflusst wird, ob Personen alle Variablen bearbeiten. 
 
@@ -38,11 +38,11 @@ In diesem Beispiel sollen die Versuchspersonen zuerst zufällig eines von drei B
 
 `([record_id] - rounddown(([record_id]/3),0)*3)+1`
 
-**Online Designer**  
-Im Online Designer werden die folgenden Instrumente angelegt: 
+**Online Designer Beispiel 1**  
+Im Online Designer werden die folgenden Instrumente angelegt:   
 [[images/randomisation1.png]]
 
-**Survey Queue**  
+**Survey Queue Beispiel 1**  
 Das Instrument "Erster Survey" ist in der Survey Queue nicht aktiviert, es startet automatisch. Das Instrument Randomisierung ist im Online Designer nicht aktiviert und erscheint somit gar nicht in der Survey Queue. Für die Instrumente "Bild 1...", "Bild 2..." und "Bild 3..." wird über Conditional Logic festgelegt, in welchem Fall sie erscheinen sollen. Das Instrument "Allgemeine Fragen" schließlich wird wieder für alle angezeigt, nachdem sie eines der drei Bilder gesehen haben. 
 
 [[images/randomisation2.jpg]] 
@@ -62,6 +62,9 @@ Jeder Bedingung ist eine bestimmte Reihenfolge zugeordnet
 |   5    |     4, 10,...     |    Bild 3    |    Bild 2    |    Bild 1    |
 |   6    |     5, 11...     |    Bild 2    |    Bild 3    |    Bild 1    |
 |   1    |     6, 12...     |    Bild 3    |    Bild 1    |    Bild 2    |
+
+
+**Survey Queue Beispiel 2**   
 
 In der Survey Queue muss dann für jedes Instrument festgelegt werden, wann es erscheint, je nachdem zu welcher der sechs Reihenfolgen eine Person zugeordnet wurde: 
 
@@ -90,5 +93,4 @@ In der Survey Queue muss dann für jedes Instrument festgelegt werden, wann es e
 ([random] = 1)  
   
  
-**Survey Queue für Instrument "Bild 1"**  
 [[images/randomisation3.png]] 
