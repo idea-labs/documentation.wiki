@@ -91,4 +91,4 @@ In der Survey Queue muss dann für jedes Instrument festgelegt werden, wann es e
   
  
 **Survey Queue für Instrument "Bild 1"**  
-[[images/randomisation3.jpg]] 
+[[images/randomisation3.png]] 
