@@ -90,5 +90,5 @@ In der Survey Queue muss dann für jedes Instrument festgelegt werden, wann es e
 ([random] = 1)  
   
  
-
+**Survey Queue für Instrument "Bild 1"**
 [[images/randomisation3.jpg]] 
