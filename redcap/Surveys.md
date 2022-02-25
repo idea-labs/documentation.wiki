@@ -31,6 +31,8 @@ Falls Ihr doch keinen Survey verwenden wollt oder es nur mal ausprobieren möcht
 
 **Wichtiger Hinweis zum Versenden von Surveys:** Um Proband&ast;innen eine Online-Umfrage per E-Mail zuzuschicken, gibt es zwei Möglichkeiten: Den öffentlichen Umfrage-Link (Public Survey Link) und die Teilnahmeliste mit Survey Invitation. Um zu verhindern, dass Eure E-Mails als Spam klassifiziert werden und nicht ankommen, solltet Ihr zum Versand in beiden Fällen **immer eine DIPF-E-Mail-Adresse nutzen.** Beim Versand über Teilnahmeliste müsst Ihr dann möglicherweise eine andere als die voreingestellte E-Mail-Adresse verwenden. Falls Ihr keine DIPF-Adresse habt, aber am DIPF arbeitet (als Praktikant&ast;in, Hiwi oder Masterand&ast;in), bittet die Person, die für das Projekt verantwortlich ist, einen DIPF-E-Mail-Account für das Projekt einzurichten. In allen anderen Fällen wendet euch bitte an einen ✉️ [Admin](mailto:redcap@idea-frankfurt.eu).
 
+Es gilt: Survey = Instrument, wobei nicht jedes Instrument einer Studie als Survey aktiviert sein muss. Ein Projekt, dass aus mehreren Instrumenten besteht, die als Survey freigeschaltet sind, besteht also auch aus mehreren Surveys. Das ist aber eine rein technische Unterscheidung. Für die Versuchspersonen bilden auch mehrere Surveys/Instrumente einen zusammenhängenden Online-Fragebogen. 
+
 # 1. Survey als Teil eines Projektes
 
 ## 1.1. Survey aktivieren
