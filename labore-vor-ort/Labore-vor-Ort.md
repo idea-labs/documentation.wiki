@@ -1,7 +1,7 @@
 
 Hier findet Ihr alle möglichen Informationen rund um die IDeA-Labore, die Nutzung der Testräume und zum Betreuungsbereich.  
 
-Hinweise zu **Dokumenten in Nextcloud**(📄): Ihr könnt die Dokumente gern herunterladen und  für Eure Zwecke anpassen.   
+Die Dokumente in Nextcloud (das sind die Links mit 📄-Icon) könnt ihr gerne herunterladen und für Eure Zwecke anpassen.   
 
 
 **Allgemeines:**  
