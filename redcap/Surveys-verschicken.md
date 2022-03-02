@@ -1,4 +1,4 @@
-Mit REDCap könnt Ihr Projekte komplett oder teilweise online durchführen. Dabei erstellt jeder ausgefüllte Online-Fragebogen automatisch einen neuen Record, mit denen Ihr anschließend arbeiten könnt.  
+Mit REDCap könnt Ihr Projekte komplett oder teilweise online durchführen. Dabei erstellt jeder ausgefüllte Online-Fragebogen automatisch einen neuen Record. 
 Um Personen zu einer Online Befragung einzuladen, gibt es im wesentlichen zwei Wege: den **Public Survey Link** und die **Participant List**. Der Public Survey Link ist der einfachste Weg, der z.B. auch verwendet werden kann, wenn die Teilnehmenden nicht bekannt sind. Dabei wird ein Link oder QR-Code erstellt, der per E-Mail verschickt oder auf einer Website verlinkt werden kann. Mittels Participant List wird hingegen ein E-Mail-Verteiler erstellt über den jeder Person ein persönlicher Survey-Link zugeschickt wird.   
 
 
@@ -14,6 +14,8 @@ Um Personen zu einer Online Befragung einzuladen, gibt es im wesentlichen zwei W
 
 Zum Public Survey Link und zur Participant List gelangt Ihr in der linken Spalte unter **"Survey Distribution Tools"**. Dort findet Ihr auch weitere Möglichkeiten Versuchsteilnehmer*innen einzuladen und zu verwalten. Wir haben auf [[dieser Seite|Anonymität-in-Surveys]] zusammengefasst, inwieweit die mit den verschiedenen Einladungsmethoden erhobenen Daten anonym sind.  
 
+[[images/survey8.png]]
+
 **Hinweis zu Online-Befragungen, die aus mehreren Surveys bestehen**  
 Enthält Euer Projekt mehrere Surveys muss immer als erstes von jeder Person der **Initial Survey** ausgefüllt werden. Mit diesem Initial Survey wird die individuelle Record-ID für jede Person erstellt. Es sind Situationen denkbar, in denen Personen mit unterschiedlichen Surveys beginnen sollen (weil unterschiedliche Instrumente ausgefüllt werden sollen, bei [[Randomisierung]] oder Personen erst später zu einer Erhebung dazukommen). Dennoch müssen alle als erstes Instrument das gleiche Initial Survey ausfüllen. Erst danach können unterschiedliche Instrumente bearbeitet werden. 
 
@@ -25,8 +27,7 @@ Durch die Verwendung der Survey Queue (Link) fällt den Versuchspersonen gar nic
 # Erstellen eines Public Survey Links 
 Beim Klick auf Survey Distribution Tools landet Ihr immer im ersten Reiter "Public Survey Link". Hier gibt es vielfältige Möglichkeiten, zu Eurem Online Survey zu gelangen. Die wichtigsten Möglichkeiten sind im folgenden kurz erklärt.
 
-[[images/surveydistribution.png]]
- (alt Survey22)
+
 
 ## Open public Survey
 
