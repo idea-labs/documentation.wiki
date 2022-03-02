@@ -146,6 +146,23 @@ im Interface “Step 2: Conditions” des Online-Designers definiert werden.
 Instrument gespeichert, also “save” angeklickt wird. Der
 Speicherungsprozess dauert in diesem Fall etwas länger (ca.30 Sekunden).
 
+## Erneute Bearbeitung von gespeicherten Surveys durch Teilnehmende
+In den Survey Settings könnt Ihr "Save and Return Later" erlauben. 
+
+[[images/survey23.png]]
+
+ - Damit kann die Bearbeitung des Fragebogens unterbrochen und später fortgesetzt werden. Die Versuchspersonen können den Link zu ihrem Fragebogen speichern oder ihn sich per E-Mail zuschicken lassen.  
+- Personen können einen bereits ausgefüllten Fragebogen später überarbeiten. Das ist weniger für Forschungszwecke sondern eher für organisatorische Zwecke hilfreich. Personen in einem Verteiler oder eine Gruppe können so z.B. persönlichen Angaben überprüfen und gegebenenfalls ändern. In diesem Fall würdet Ihr einfach in regelmäßigen Abständen den Link zum Fragebogen erneut zuschicken. Ihr solltet dann über ein externes Modul das "Save and Return Later"-Feld verbergen, da es nicht benötigt wird. Dafür geht Ihr unter "Applications" auf "Externale Module" und klickt auf das grüne Feld "Enable a Module".
+
+[[images/survey24.png]]
+
+In der Liste der verfügbaren Module sucht Ihr nach "Hide Save & Return Button" und klickt auf "Request Activation". Sobald das Modul von einem Admin für Euer Projekt freigeben wurde, kommt es in Surveys zur Anwendung, Ihr müsst nichts weiter machen. 
+
+Bei Verwendung dieses Moduls darf die Funktion "Save and Return Later" **nicht** in Verbindung mit einem Return-Code verwendet werden, da bei Deaktivierung des Save-and-Return-Later-Buttons die Teilnehmenden keinen Return-Code erhalten.
+
+Zu beachten ist, dass der Link zum Fragebogen, den Ihr in gewissen Abständen verschickt, den Zugriff auf personalisierte Daten ermöglicht, sobald der Fragebogen das erste Mal ausgefüllt wurde. Deshalb sollte sichergestellt werden, dass jede Person ihren eigenen Link erhält (funktioniert bei der Verwendung der Zusendung über REDCap automatisch) und diesen Link nicht an Dritte weitergibt.
+
+
 
 
 
