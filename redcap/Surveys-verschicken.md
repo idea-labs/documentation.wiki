@@ -51,18 +51,12 @@ In diesem Fenster könnt Ihr die E-Mail-Adressen eingeben. Jede E-Mail-Adresse m
 [[images/survey12.png]]
 
 
-[[images/survey21.png]]
-
-
-[[images/survey8.png]]
-
 Ihr könnt dann jeweils einen Survey auswählen, für den eine Einladung verschickt werden soll. Soll zu mehreren Surveys (Instrumenten) auf einmal eingeladen werden, könnt Ihr das in der Survey Queue (Link) einrichten. Ihr müsst in der Participant List dann nur den ersten Survey auswählen. **Wichtig:** Teilnehmende müssen als erstes den Initial Survey ausfüllen. Ist das noch nicht geschehen, tauchen sie in der Teilnehmer*innen-Liste bei allen anderen Surveys nicht auf. 
 
-In der rechten Spalte seht Ihr für jede E-Mail-Adresse verschiedene Angaben zum Status der Umfrage (Einladung verschickt oder geplant, Umfrage ausgefüllt etc.). Außerdem findet hier hier auch den Link, mit dem Ihr direkt zum Survey der jeweiligen Person gelangt - allerdings nur, solange die Person die Umfrage noch nicht bearbeitet hat. Danach ist der Link zur Sicherung der Anonymität nicht mehr zugänglich. 
+In der rechten Spalte seht Ihr für jede E-Mail-Adresse verschiedene Angaben zum Status der Umfrage (Einladung verschickt oder geplant, Umfrage ausgefüllt etc.). Außerdem findet hier hier auch den Link, mit dem Ihr direkt zum Survey der jeweiligen Person gelangt - allerdings nur, solange die Person die Umfrage noch nicht bearbeitet hat. Danach ist der Link nicht mehr zugänglich, um Anonymität zu gewährleisten. 
 
-Ihr könnt über den individuellen Link den Initial Survey von Personen auch selbst auszufüllen (natürlich nur, sofern der Initial Survey keine relevanten Informationen, insbesondere keine Zustimmung zum Datenschutz, enthält). Auf diese Weise könnt Ihr dann auch Personen, die den Initial Survey nicht bearbeitet haben, weitere Survey-Einladungen schicken. 
+Ihr könnt über den individuellen Link den Initial Survey von Personen auch selbst ausfüllen (natürlich nur, sofern der Initial Survey keine relevanten Informationen, insbesondere keine Zustimmung zum Datenschutz, enthält). Auf diese Weise könnt Ihr dann auch Personen, die den Initial Survey nicht bearbeitet haben, weitere Survey-Einladungen schicken. 
 
-[[images/survey9.png]]
 
 
 ## Compose Survey Invitations
@@ -117,9 +111,6 @@ customizations” die Auswahl “Designate an email field for communications (in
 [[images/survey6.png]]
 
 Im neuen Fenster werden dann alle Variablen angezeigt, die die Validation "E-Mail" haben und Ihr könnt die entsprechende Variable auswählen. Der Text im Fenster weist noch einmal darauf hin, dass Records, in denen eine E-Mail-Adresse gespeichert ist, nie anonym sein können. 
-
-
-[[images/survey7.png]]
 
 
 
