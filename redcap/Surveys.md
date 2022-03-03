@@ -1,19 +1,17 @@
 
-REDCap bietet die Option, Online-Umfragen (Surveys)
-zu erstellen und per E-Mail oder öffentlichem Link an Versuchspersonen zu
-verschicken. Ihr könnt den Survey als einziges Instrument anlegen und
-damit Euer Projekt komplett online durchführen, es ist aber auch
-möglich, einen Survey als Teil Eures Projektes zu verschicken oder
-um Teilnehmende zu Eurem Projekt einzuladen.
+Eine der zentralen Funktionen von REDCap ist es, Online-Fragebögen zu erstellen und an Versuchspersonen zu
+verschicken. Projekte können sowohl komplett online durchgeführt werden, es ist aber auch möglich, nur Teile als Surveys zu verschicken und andere Instrumente mit dem Data Entry Form auszufüllen. Zum Sprachgebrauch im Folgenden: Die Basis eines Projekts bilden die Instrumente. Diese können als Survey freigeschaltet sein und damit zur Online-Bearbeitung zur Verfügung stehen. Sind sie nicht als Survey freigeschaltet, können Daten nur über das Data Entry Form eingegeben werden. Das wäre z.B. der Fall, wenn Versuchspersonen Fragebogen in Papierform ausfüllen und die Daten später in REDCap eingegeben werden. Enthält ein Projekt mehrere Instrumente, muss für jedes Instrument entschieden werden, ob es als Survey freigeschaltet wird oder nicht. Ein Projekt, dass aus mehreren Instrumenten besteht, die alle als Survey freigeschaltet sind, besteht also auch aus mehreren Surveys. Das ist aber eine rein technische Unterscheidung. Für die Versuchspersonen können auch mehrere Surveys als ein zusammenhängender Online-Fragebogen dargestellt werden. 
+
+Hier einige Beispiele zur Verwendung von Surveys in Projekten: 
 
 -   **Surveys als Teil eines Projekts:** Records von teilnehmenden Personen sind
     bereits angelegt und persönliche Informationen wie Name und E-Mail-Adresse 
     sind vorhanden. Der Großteil der Daten wird von der Testleitung
     persönlich eingetragen; Ihr möchtet aber über den Online-Survey
-    noch zusätzliche Daten sammeln, bei denen eine Testleiterin oder ein Testleiter nicht zugegen sein muss (z.B. eine Evaluation, Einverständniserklärung).
+    noch zusätzliche Daten sammeln, bei denen keine Versuchsleitung zugegen ist (z.B. eine Evaluation oder Einverständniserklärung) oder die Surveys zur Terminabsprache nutzen.
 
--   **(Nur) Online-Survey:** Eurer Projekt besteht nur aus EINEM
-    Instrument, das alle erforderlichen Variablen enthält. Ihr ladet
+-   **Reines Online-Survey:** Eurer Projekt besteht aus einem oder mehreren
+    Instrumenten, das alle erforderlichen Variablen enthält. Ihr ladet
     Versuchspersonen über einen öffentlichen Link oder einen E-Mail-Verteiler
     ein und diese füllen alle Fragen online aus. Das weitere Sammeln
     von Daten (online oder persönlich) ist nicht vorgesehen.
@@ -31,7 +29,7 @@ Falls Ihr doch keinen Survey verwenden wollt oder es nur mal ausprobieren möcht
 
 **Wichtiger Hinweis zum Versenden von Surveys:** Um Proband&ast;innen eine Online-Umfrage per E-Mail zuzuschicken, gibt es zwei Möglichkeiten: Den öffentlichen Umfrage-Link (Public Survey Link) und die Teilnahmeliste mit Survey Invitation. Um zu verhindern, dass Eure E-Mails als Spam klassifiziert werden und nicht ankommen, solltet Ihr zum Versand in beiden Fällen **immer eine DIPF-E-Mail-Adresse nutzen.** Beim Versand über Teilnahmeliste müsst Ihr dann möglicherweise eine andere als die voreingestellte E-Mail-Adresse verwenden. Falls Ihr keine DIPF-Adresse habt, aber am DIPF arbeitet (als Praktikant&ast;in, Hiwi oder Masterand&ast;in), bittet die Person, die für das Projekt verantwortlich ist, einen DIPF-E-Mail-Account für das Projekt einzurichten. In allen anderen Fällen wendet euch bitte an einen ✉️ [Admin](mailto:redcap@idea-frankfurt.eu).
 
-Es gilt: Survey = Instrument, wobei nicht jedes Instrument einer Studie als Survey aktiviert sein muss. Ein Projekt, dass aus mehreren Instrumenten besteht, die als Survey freigeschaltet sind, besteht also auch aus mehreren Surveys. Das ist aber eine rein technische Unterscheidung. Für die Versuchspersonen bilden auch mehrere Surveys/Instrumente einen zusammenhängenden Online-Fragebogen. 
+
 
 # 1. Survey als Teil eines Projektes
 
