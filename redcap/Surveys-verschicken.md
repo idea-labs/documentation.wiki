@@ -1,6 +1,4 @@
-Mit REDCap könnt Ihr Projekte komplett oder teilweise online durchführen. Dabei erstellt jeder ausgefüllte Online-Fragebogen automatisch einen neuen Record. 
-Um Personen zu einer Online Befragung einzuladen, gibt es im wesentlichen zwei Wege: den **Public Survey Link** und die **Participant List**. Der Public Survey Link ist der einfachste Weg, der z.B. auch verwendet werden kann, wenn die Teilnehmenden nicht bekannt sind. Dabei wird ein Link oder QR-Code erstellt, der per E-Mail verschickt oder auf einer Website verlinkt werden kann. Mittels Participant List wird hingegen ein E-Mail-Verteiler erstellt über den jeder Person ein persönlicher Survey-Link zugeschickt wird.   
-
+Um Personen zu einer Online-Befragung einzuladen, gibt es im wesentlichen zwei Wege: den **Public Survey Link** und die **Participant List**. Der Public Survey Link ist der einfachste Weg, der z.B. auch verwendet werden kann, wenn die Teilnehmenden nicht bekannt sind. Dabei wird ein Link oder QR-Code erstellt, der per E-Mail verschickt oder auf einer Website verlinkt werden kann. Mittels Participant List wird hingegen ein E-Mail-Verteiler erstellt über den jeder Person ein persönlicher Survey-Link zugeschickt wird. 
 
 **Vorteile Public Survey Link:**   
 - Teilnehmende und E-Mail-Adressen müssen nicht bekannt sein  
