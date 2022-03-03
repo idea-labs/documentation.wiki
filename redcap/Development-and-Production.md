@@ -35,10 +35,8 @@ Sofern Änderungen keine Auswirkungen auf bereits eingegebene Daten haben könne
 
 Ansonsten muss erst ein Admin Eure Änderungen bestätigen.  
 
-**Hinweis zu Änderungen:** Wenn Ihr Variablen oder Antwortmöglichkeiten löschen möchtet, für die bereits Antworten vorliegen, ist es besser mit Actiontags (z.B. HIDDEN-SURVEY, HIDDEN-FORM oder HIDECHOICE)zu arbeiten. Auf diese Weise werden Variablen oder Antwortmöglichkeiten in Surveys und Data Entry Forms ausgeblendet, bereits vorhandene Antworten gehen aber nicht verloren. 
-
-
 ## Hinweise zum Arbeiten im Production-Modus:  
+- Wenn Ihr Variablen oder Antwortmöglichkeiten löschen möchtet, für die bereits Antworten vorliegen, ist es besser mit Actiontags (z.B. HIDDEN-SURVEY, HIDDEN-FORM oder HIDECHOICE) zu arbeiten. Auf diese Weise werden Variablen oder Antwortmöglichkeiten in Surveys und Data Entry Forms ausgeblendet, bereits vorhandene Antworten gehen aber nicht verloren.  
 - Achtet bei nachträglichen Änderungen insbesondere darauf, ob die bearbeiteten Felder bei automatischen Berechnungen ([[Calculated Fields|Calculated-Fields]]) berücksichtigt werden.  
 - Variablennamen können im Production-Modus nicht geändert werden. Hier müsst Ihr das entsprechende Feld löschen und mit geänderter Variablenbezeichnung neu anlegen.  
 - Wenn Ihr im Production-Modus Surveys an erste Stelle setzen oder das initiale Survey entfernen möchtet, können Fehlermeldungen auftreten (siehe [[Surveys]]). 
