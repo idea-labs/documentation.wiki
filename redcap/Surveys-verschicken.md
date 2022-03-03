@@ -155,7 +155,7 @@ Manchmal kann es notwendig sein, dass Teilnehmende einen bereits gespeicherten S
  - Die Bearbeitung des Fragebogens kann unterbrochen und später fortgesetzt werden. Das ist möglicherweise bei langen Surveys hilfreich. Die Versuchspersonen können den Link zu ihrem Fragebogen speichern oder ihn sich per E-Mail zuschicken lassen.  
 - Personen können einen vor beliebig langer Zeit ausgefüllten Fragebogen später überarbeiten. Das ist vor allem für organisatorische Zwecke hilfreich. Teilnehmende können so z.B. regelmäßig ihre persönlichen Angaben überprüfen und gegebenenfalls ändern. In diesem Fall würdet Ihr einfach in regelmäßigen Abständen den Link zum Fragebogen erneut zuschicken. 
 
-Im zweiten Fall ist es sinnvoll, über das "Save and Return Later"-Feld zu verbergen, da die Teilnehmenden ihren Link ja sowieso immer wieder zugeschickt bekommen. Dafür gibt es ein externes Modul, das leicht zu aktivieren ist. Ihr geht unter "Applications" auf "Externale Module"(Link) und klickt auf das grüne Feld "Enable a Module".
+Im zweiten Fall ist es sinnvoll, das "Save and Return Later"-Feld zu verbergen, da die Teilnehmenden ihren Link ja sowieso immer wieder zugeschickt bekommen. Dafür gibt es ein externes Modul, das leicht zu aktivieren ist. Ihr geht unter "Applications" auf "Externale Module"(Link) und klickt auf das grüne Feld "Enable a Module".
 
 [[images/survey24.png]]
 
