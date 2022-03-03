@@ -35,6 +35,8 @@ Sofern Änderungen keine Auswirkungen auf bereits eingegebene Daten haben könne
 
 Ansonsten muss erst ein Admin Eure Änderungen bestätigen.  
 
+**Hinweis zu Änderungen:** Wenn Ihr Variablen oder Antwortmöglichkeiten löschen möchtet, für die bereits Antworten vorliegen, ist es besser mit Actiontags (z.B. HIDDEN-SURVEY, HIDDEN-FORM oder HIDECHOICE)zu arbeiten. Auf diese Weise werden Variablen oder Antwortmöglichkeiten in Surveys und Data Entry Forms ausgeblendet, bereits vorhandene Antworten gehen aber nicht verloren. 
+
 
 ## Hinweise zum Arbeiten im Production-Modus:  
 - Achtet bei nachträglichen Änderungen insbesondere darauf, ob die bearbeiteten Felder bei automatischen Berechnungen ([[Calculated Fields|Calculated-Fields]]) berücksichtigt werden.  
