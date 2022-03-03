@@ -43,7 +43,7 @@ Das sind zwei Möglichkeiten, Teilnehmenden Zugang zum Survey zu geben, ohne ein
 Hier findet Ihr einen Link im HTML-Format zur Eurer Umfrage, den Ihr z.B. auf einer Webseite einbetten könnt. 
 
 # Teilnahme-Link versenden über Participant List
-Unter dem Reiter "Participant List" habt Ihr die Möglichkeit, E-Mail-Adressen einzugeben und so jeder Person einen persönlichen Link zuzuschicken. Auf diese Weise kann jeder Fragebogen von jeder Person nur einmal ausgefüllt werden (Ausnahme: Verwendung des "Save-and-Return-Later"-Buttons, s.u.). Die Befragung ist ebenfalls anonym, da Ihr zwar sehen könnt, wer bereits teilgenommen hat, aber nicht, welche Record-ID zu welcher E-Mail-Adresse gehört. Bei einer kleinen Teilnehmerzahl (kleine Stichprobe oder zu Beginn einer Erhebung) kann dennoch die Anonymität gefährdet sein, insbesondere wenn in der Befragung weitere persönliche Merkmal erfasst werden (z.B. Geschlecht, Alter, Wohnort). Allerdings gibt es manchmal (z.B. in Längsschnittstudien) keine andere Möglichkeit als mit Participant List zu arbeiten. 
+Unter dem Reiter "Participant List" habt Ihr die Möglichkeit, E-Mail-Adressen einzugeben und so jeder Person einen persönlichen Link zuzuschicken. Auf diese Weise kann jeder Fragebogen von jeder Person nur einmal ausgefüllt werden. Die Befragung ist ebenfalls anonym, da Ihr zwar sehen könnt, wer bereits teilgenommen hat, aber nicht, welche Record-ID zu welcher E-Mail-Adresse gehört. Bei einer kleinen Zahl von Teilnehmenden (kleine Stichprobe oder zu Beginn einer Erhebung) kann dennoch die Anonymität gefährdet sein, insbesondere wenn in der Befragung weitere persönliche Merkmal erfasst werden (z.B. Geschlecht, Alter, Wohnort). Allerdings gibt es manchmal (z.B. in Längsschnittstudien) keine andere Möglichkeit als mit Participant List zu arbeiten. 
 
 ## Add Participants
 In diesem Fenster könnt Ihr die E-Mail-Adressen eingeben. Jede E-Mail-Adresse muss in einer neuen Zeile stehen. Große Mengen an E-Mail-Adressen können auch hineinkopiert werden, z.B. aus einer Excel-Liste. 
@@ -87,7 +87,7 @@ rechts auf “Send Invitations”. Auch wenn die E-Mail für einen späteren Zei
 # Hinweise zu Online-Surveys  
 ## Ein E-Mail-Feld zuweisen
 
-In einem Survey können E-Mail-Adressen gespeichert werden (durch die Versuchsperson oder die Versuchsleitung eingegeben). Die Participant List kann dann mit diesen E-Mail-Adressen verknüpft werden. Die Einladungen mit dem Link zum Survey werden dann direkt an die
+E-Mail-Adressen können auch direkt in einem Record gespeichert werden (durch die Versuchsperson oder die Versuchsleitung eingegeben). Die Participant List kann dann mit diesen E-Mail-Adressen verknüpft werden. Die Einladungen mit dem Link zum Survey werden dann direkt an die
 E-Mail-Adressen verschickt, die von den teilnehmenden Personen angegeben worden
 sind. 
 
@@ -147,20 +147,23 @@ Instrument gespeichert, also “save” angeklickt wird. Der
 Speicherungsprozess dauert in diesem Fall etwas länger (ca.30 Sekunden).
 
 ## Erneute Bearbeitung von gespeicherten Surveys durch Teilnehmende
-In den Survey Settings könnt Ihr "Save and Return Later" erlauben. 
+Manchmal kann es notwendig sein, dass Teilnehmende einen bereits gespeicherten Survey später weiter oder erneut bearbeiten. Das lässt sich mit der Funktion **"Save and Return Later"** in den Survey Settings (Link) ermöglichen. Damit es überhaupt möglich ist, Teilnehmenden einen bereits ausgefüllten Survey erneut zuzuschicken, **muss** diese Funktion aktiviert werden und das Häkchen muss bei "Allow respondents to return and modify completed responses" gesetzt werden. Es ist jedoch möglich, diese Funktion auch erst zu aktivieren, wenn der Survey bereits bearbeitet wurde. 
 
-[[images/survey23.png]]
+[[images/survey23.png]]  
 
- - Damit kann die Bearbeitung des Fragebogens unterbrochen und später fortgesetzt werden. Die Versuchspersonen können den Link zu ihrem Fragebogen speichern oder ihn sich per E-Mail zuschicken lassen.  
-- Personen können einen bereits ausgefüllten Fragebogen später überarbeiten. Das ist weniger für Forschungszwecke sondern eher für organisatorische Zwecke hilfreich. Personen in einem Verteiler oder eine Gruppe können so z.B. persönlichen Angaben überprüfen und gegebenenfalls ändern. In diesem Fall würdet Ihr einfach in regelmäßigen Abständen den Link zum Fragebogen erneut zuschicken. Ihr solltet dann über ein externes Modul das "Save and Return Later"-Feld verbergen, da es nicht benötigt wird. Dafür geht Ihr unter "Applications" auf "Externale Module" und klickt auf das grüne Feld "Enable a Module".
+**Einsatzmöglichkeiten**
+ - Die Bearbeitung des Fragebogens kann unterbrochen und später fortgesetzt werden. Das ist möglicherweise bei langen Surveys hilfreich. Die Versuchspersonen können den Link zu ihrem Fragebogen speichern oder ihn sich per E-Mail zuschicken lassen.  
+- Personen können einen vor beliebig langer Zeit ausgefüllten Fragebogen später überarbeiten. Das ist vor allem für organisatorische Zwecke hilfreich. Teilnehmende können so z.B. regelmäßig ihre persönlichen Angaben überprüfen und gegebenenfalls ändern. In diesem Fall würdet Ihr einfach in regelmäßigen Abständen den Link zum Fragebogen erneut zuschicken. 
+
+Im zweiten Fall ist es sinnvoll, über das "Save and Return Later"-Feld zu verbergen, da die Teilnehmenden ihren Link ja sowieso immer wieder zugeschickt bekommen. Dafür gibt es ein externes Modul, das leicht zu aktivieren ist. Ihr geht unter "Applications" auf "Externale Module"(Link) und klickt auf das grüne Feld "Enable a Module".
 
 [[images/survey24.png]]
 
 In der Liste der verfügbaren Module sucht Ihr nach "Hide Save & Return Button" und klickt auf "Request Activation". Sobald das Modul von einem Admin für Euer Projekt freigeben wurde, kommt es in Surveys zur Anwendung, Ihr müsst nichts weiter machen. 
 
-Bei Verwendung dieses Moduls darf die Funktion "Save and Return Later" **nicht** in Verbindung mit einem Return-Code verwendet werden, da bei Deaktivierung des Save-and-Return-Later-Buttons die Teilnehmenden keinen Return-Code erhalten.
+**Wichtig:** Bei Verwendung dieses Moduls darf die Funktion "Save and Return Later" **nicht** in Verbindung mit einem Return-Code verwendet werden, da bei Deaktivierung des Save-and-Return-Later-Buttons die Teilnehmenden keinen Return-Code erhalten.
 
-Zu beachten ist, dass der Link zum Fragebogen, den Ihr in gewissen Abständen verschickt, den Zugriff auf personalisierte Daten ermöglicht, sobald der Fragebogen das erste Mal ausgefüllt wurde. Deshalb sollte sichergestellt werden, dass jede Person ihren eigenen Link erhält (funktioniert bei der Verwendung der Zusendung über REDCap automatisch) und diesen Link nicht an Dritte weitergibt.
+Zu beachten ist weiterhin, dass der Link zum Fragebogen, den Ihr in gewissen Abständen verschickt, den Zugriff auf personalisierte Daten ermöglicht, sobald der Fragebogen das erste Mal ausgefüllt wurde. Deshalb sollte sichergestellt werden, dass jede Person ihren eigenen Link erhält (erfolgt bei der Zusendung über REDCap automatisch) und diesen Link nicht an Dritte weitergibt. Letztlich müsst Ihr aber selbst entscheiden, wie kritisch die Informationen des Surveys sind. 
 
 
 
