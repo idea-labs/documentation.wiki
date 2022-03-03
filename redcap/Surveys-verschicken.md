@@ -65,7 +65,7 @@ Ihr könnt über den individuellen Link den Initial Survey von Personen auch sel
 
 [[images/survey10.png]]
 
-### Einstellungen für die E-Mail (linke Seite)
+**1. Einstellungen für die E-Mail (linke Seite)**  
 Auf der linken Seite des E-Mail-Fensters sind die Grundeinstellungen
 aufgeführt, die den Inhalt der E-Mail betreffen. Folgende Einstellungen sind möglich:   
 - Zeitpunkt festlegen: Einladungen können sofort oder zu einem festgelegten späteren Zeitpunkt verschickt werden.   
@@ -73,12 +73,12 @@ aufgeführt, die den Inhalt der E-Mail betreffen. Folgende Einstellungen sind m�
 - E-Mail: Ihr könnt eine Absende-Adresse auswählen, entweder ein User des Projekts oder eine weitere, mit Eurem Account assoziierte E-Mail-Adresse. Desweiteren könnt Ihr den Titel und natürlich den Text der Einladungs-E-Mail festlegen. Die Links zum Fragebogen sollten so übernommen werden.   
 
 
-### Auswahl Teilnehmende (rechte Seite)
+**2. Auswahl Teilnehmende (rechte Seite)**  
 Auf der rechten Seite ist
 die Teilnahmeliste dargestellt. Dort könnt Ihr auswählen, an wen das
 Survey gesendet werden soll. Sollten Teilnehmende in der Liste nicht aufgeführt werden, liegt das daran, dass Ihr einen Survey **nach** dem Initial Survey ausgewählt habt, die Person den Initial Survey aber noch nicht ausgefüllt hat. In diesem Fall müsst Ihr die Einladungsmail für diese Personen extra für den Initial Survey erstellen und in der Survey Queue zusätzlich den entsprechenden Survey aktivieren, der eigentlich ausgefüllt werden soll. 
 
-### Einladungs-E-Mail versenden
+**3. Einladungs-E-Mail versenden**  
 Sobald Ihr mit allen Einstellungen einverstanden seid, klickt unten
 rechts auf “Send Invitations”. Auch wenn die E-Mail für einen späteren Zeitpunkt terminiert ist, klickt Ihr auf "Send". E-Mails, die zu einem späteren Zeitpunkt versendet werden sollen, werden im "Survey Invitation Log" (auf der Seite Survey Distribution Tools) angezeigt und können dort auch vor dem Versenden wieder gelöscht werden. 
 
@@ -95,7 +95,7 @@ Auf diese Weise könnt Ihr z.B. eine längsschnittliche Studie mit einem Public 
 
 Es empfiehlt sich, alle personenbezogenen Daten, die nur für die Erhebungsphase genutzt werden, in einem extra Instrument zu speichern. Damit die E-Mail-Adresse aus dem Fragebogen mit der Participant List verknüpft werden kann, sind die folgenden zwei Einstellungen notwendig: 
 
-### Beim Anlegen der Variable
+**1. Beim Anlegen der Variable**  
 
 Sofern Ihr es noch nicht gemacht habt, legt Ihr eine Variable an, unter der die E-Mail-Adresse
 der Versuchsperson gespeichert wird. Aktiviert dann auf der rechten Seite unter "Validation" das Feld “E-Mail”.
@@ -103,7 +103,7 @@ der Versuchsperson gespeichert wird. Aktiviert dann auf der rechten Seite unter 
 
 [[images/survey5.png]]
 
-### Aktivierung der E-Mail-Variable im Project Setup
+**2. Aktivierung der E-Mail-Variable im Project Setup**  
 Aktiviert im Project Setup unter dem Punkt “Enable optional modules and
 customizations” die Auswahl “Designate an email field for communications (including survey invitations and alerts)”.
 
@@ -163,7 +163,7 @@ In der Liste der verfügbaren Module sucht Ihr nach "Hide Save & Return Button" 
 
 **Wichtig:** Bei Verwendung dieses Moduls darf die Funktion "Save and Return Later" **nicht** in Verbindung mit einem Return-Code verwendet werden, da bei Deaktivierung des Save-and-Return-Later-Buttons die Teilnehmenden keinen Return-Code erhalten.
 
-Zu beachten ist weiterhin, dass der Link zum Fragebogen, den Ihr in gewissen Abständen verschickt, den Zugriff auf personalisierte Daten ermöglicht, sobald der Fragebogen das erste Mal ausgefüllt wurde. Deshalb sollte sichergestellt werden, dass jede Person ihren eigenen Link erhält (erfolgt bei der Zusendung über REDCap automatisch) und diesen Link nicht an Dritte weitergibt. Letztlich müsst Ihr aber selbst entscheiden, wie kritisch die Informationen des Surveys sind. 
+Zu beachten ist weiterhin, dass der Link zum Fragebogen, den Ihr in gewissen Abständen verschickt, den Zugriff auf Daten ermöglicht, die beim ersten Mal eingegeben wurden. Deshalb sollte sichergestellt werden, dass jede Person ihren eigenen Link erhält (erfolgt bei der Zusendung über REDCap automatisch) und diesen Link nicht an Dritte weitergibt. Letztlich müsst Ihr aber selbst entscheiden, wie kritisch die Informationen des Surveys sind. 
 
 
 
