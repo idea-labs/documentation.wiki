@@ -21,7 +21,7 @@ Enthält Euer Projekt mehrere Surveys muss immer als erstes von jeder Person der
 
 Im Initial Survey können Informationen geteilt und abfragt werden, die für alle gleich sind (z.B. Zustimmung zum Datenschutz). Ihr könntet auch einen Initial Survey erstellen, der für die Studie nicht relevant ist und in dem auch keine Fragen bearbeitet werden. Wichtig ist nur, dass der Initial Survey von allen Versuchspersonen **abgeschickt** wird.  
 
-Durch die Verwendung der Survey Queue (Link) fällt den Versuchspersonen gar nicht auf, dass sie mehrere Surveys (und darunter den Initial Survey) bearbeiten, für ist es eine Befragung in einem Stück. Euch muss jedoch die Unterscheidung von Initial Survey und weiteren Surveys bewusst sein, sobald Ihr mehrere Instrumente verwendet. 
+Durch die Verwendung der Survey Queue (Link) fällt den Versuchspersonen gar nicht auf, dass sie mehrere Surveys bearbeiten. Für Euch ist jedoch die Unterscheidung von Initial Survey und weiteren Surveys bewusst wichtig. 
 
 
 # Erstellen eines Public Survey Links 
