@@ -1,19 +1,17 @@
-Im Folgenden findet Ihr ein paar Tipps, die Euch dabei helfen sollen, Online-Befragungen (Surveys) ansprechend und übersichtlich zu
-gestalten. Wir haben bereits beschrieben, wie Ihr [[Surveys einrichten und Instrumente als Surveys auswählen|Surveys]] könnt.   
-
-Noch eine Bitte in eigener Sache: Da es in REDCap immer wieder Neuerungen für die Gestaltung von Surveys gibt oder Projekte auf kreative Ideen kommen, freuen wir uns an dieser Stelle ganz besonders, wenn Ihr uns auf veraltete Tipps oder neue Möglichkeiten zur Gestaltung hinweist. 
+Im Folgenden findet Ihr ein paar Tipps, die Euch dabei helfen sollen, Online-Surveys ansprechend und übersichtlich zu
+gestalten. Schaut auch immer mal wieder bei den Neuerungen in REDCap vorbei, denn auch die Gestaltungsmöglichkeiten von Surveys entwickeln sich weiter.   
 
 ## 1. Allgemeine Hinweise 
 
-### Ein oder mehrere Instrumente in einem Projekt verwenden? ###
+### Ein oder mehrere Instrumente in einem Projekt verwenden?  
 Es ist beim Anlegen eines Surveys nicht zwingend notwendig, für jeden Fragebogen ein eigenes Instrument einzurichten. Es können auch alle Fragebögen in **einem** Instrument untergebracht werden. Die Zugehörigkeit zu einem Fragebogen/Testverfahren sollte jedoch auf jeden Fall im Variablennamen erkennbar sein. Je nachdem was man möchte (z.B. Sollen Personen zu vorherigen Instrumenten zurückkehren können?) kann es sinnvoll sein mit einem oder mit mehreren Instrumenten zu arbeiten. Die Zuordnung von Variablen zu Instrumenten lässt sich jederzeit über das [[Data Dictionary]] einfach ändern. Im folgenden die Vor- und Nachteile der Aufteilung auf ein oder mehrere Instrumente: 
 
 **Die gesamte Online-Befragung besteht aus einem Instrument:**  
-* Teilnehmende können mittels der Funktionen „Next Page/Previous Page“ die Option bekommen, auf vorherige Teile des Surveys zuzugreifen und ggf. Informationen zu ändern oder zu ergänzen.   
+* Teilnehmende können mittels der Funktionen „Next Page/Previous Page“ die Option bekommen, auf vorherige Variablen zuzugreifen und  Informationen zu ändern oder zu ergänzen.   
 * Die Zugriffsrechte einer Rolle (d.h. bestimmter Personen die das Projekt verwalten) gelten für den gesamten Survey.  
-* Einzelne Abschnitte (Fragebögen) können nicht unterschiedlich dargestellt werden.  
+* Einzelne Abschnitte (Fragebögen) können nicht (aus Versehen) unterschiedlich dargestellt werden.  
 
-**Die gesamte Online-Befragung besteht aus mehreren Instrumenten:**     
+**Die gesamte Online-Befragung besteht aus mehreren Surveys:**     
 * Teilnehmende können nicht zu vorherigen Fragebögen zurückkehren. 
 * Einzelne Abschnitte des Survey können unterschiedlich gestaltet werden.  
 * Die Zugriffsrechte einer Rolle können für einzelne Instrumente individuell festgelegt werden.  
@@ -22,27 +20,52 @@ Es ist beim Anlegen eines Surveys nicht zwingend notwendig, für jeden Frageboge
 ### Auf Tablets und Smartphones testen  
 Testet die Darstellung Eures Fragebogens unbedingt auch auf Smartphones und Tablets, bevor Ihr den Fragebogen für Teilnehmende verfügbar macht.  
 
+## Die Survey Settings  
+Im Online Designer findet Ihr in der Spalte "Survey-related options" das Feld Survey Settings für jedes Instrument, das als Survey aktiviert ist. Ist der Button nicht vorhanden, wurde das Instrument noch nicht in als Survey aktiviert. Die Survey Settings bieten vielfältige Gestaltungsmöglichkeiten für den Survey, die wichtigsten werden im folgenden erläutert. ***Wichtig:*** Denkt ans Speichern, wenn Ihr Änderungen in den Survey Settings vorgenommen habt. 
 
-## 2. Hinweise zur konkreten Gestaltung
+### Basic Survey Options
+Hier könnt Ihr den Titel des Surveys eintragen, so wie er den Teilnehmenden angezeigt werden soll. Voreingestellt wird der Instrument-Name als Titel verwendet. 
+Im Feld "Survey Instructions" könnt Ihr einen Text eingeben, der den Teilnehmenden zu Beginn des Surveys angezeigt wird. Es gibt vielfältige Formatierungsmöglichkeiten, es können Links eingebaut oder Piping verwendet werden. Besteht Eurer Survey aus mehreren Seiten, wird dieser Text nur auf der ersten Seite angezeigt. Gibt es also Text, der immer angezeigt werden soll, müsst Ihr den als Variable (descriptiv field) an den jeweiligen Stellen einfügen. 
 
-### Gestaltung von einzelnen Variablen   
-Ihr könnt Instrumente auf Variablenebene gestalten sowie dem gesamten Instrument ein Design zuweisen. **[[Variablen|Anlegen-von-Variablen]]** lassen sich durch Anklicken von "Use Rich Text Editor" vielfältig gestalten. Sinnvoll ist, dass die Gestaltungsmöglichkeiten hier eher sparsam eingesetzt werden, damit der Fragebogen nicht zu chaotisch wird.    
+### Survey Design Options
+Hier könnt Ihr dem gesamten Survey ein Layout zuzuweisen. Ihr könnt Schriftfarbe, Schriftgröße, Ansicht der Auswahlbuttons und ähnliches festlegen. Ihr könnt z.B. wählen zwischen standard und enhanced radios and checkboxes. Der Unterschied zwischen beiden ist groß, probiert aus, was Euch besser gefällt. Bei den Schrift- und Hintergrundfarben und Schriftarten könnt Ihr aus bereits vorhandenen Themen auswählen oder mit einem Klick auf "Customize" Euch das Layout komplett selbst erstellen und auch als Thema speichern, das Ihr für andere Surveys übernehmen könnt. Die Default-Einstellung sind IDeA-Blautöne. 
 
+Das gewählte Design gilt für alle Variablen und den Survey-Text, überschreibt aber NICHT Formatierungen die für einzelne Variablen erstellt wurden. Ein für ein Instrument erstelltes Design kann auch innerhalb eines Projekts für andere Instrumente übernommen werden. 
 
-### Gestaltung des kompletten Surveys
-Um dem **gesamten Instrument** ein Layout zuzuweisen, gibt es im Online Designer unter "Survey Settings" die Spalte "Survey Design Options". Hier könnt ihr Schriftfarbe, Schriftgröße, Ansicht der Auswahlbuttons und ähnliches festlegen. Dieses Design gilt für alle Variablen und den Survey-Text, überschreibt aber NICHT Formatierungen die für einzelne Variablen erstellt wurden. Ein für ein Instrument erstelltes Design kann auch innerhalb eines Projekts für andere Instrumente übernommen werden. 
+Ihr könnt hier auch ein Logo einfügen, dass dann mit oder statt des Survey-Titels gezeigt werden soll.  
 
-
-### Abschnitte festlegen  
+**Abschnitte festlegen**   
 
 Über das Feld „Beginn New Section" könnt Ihr neue Absätze in Euren
 Survey einbauen. 
 
 [[images/editsurvey1.png]]
 
+### Survey Customizations  
+
+**Arbeiten mit „Auto-Numbering"**  
+
+„Auto-Numbering" funktioniert nur bei sehr einfachen Surveys. Sobald mit
+Branching-Logik gearbeitet wird, ist die Nummerierung nicht mehr
+korrekt. Auto-Numbering sollte deshalb nur genutzt werden, wenn keine Branching Logik verwendet wird. 
+**Arbeiten mit „Auto-Numbering"**  
+
+**Eine oder mehrere Seiten**
+
 In den Survey Settings könnt Ihr einstellen, ob der gesamte Survey auf einer Seite angezeigt oder pro Abschnitt eine neue Seite angezeigt wird: 
 
 [[images/editsurvey2.png]]
+
+### Survey Access  
+### Survey Termination Options  
+
+
+## 3. Hinweise zur konkreten Gestaltung
+
+### Gestaltung von einzelnen Variablen   
+Ihr könnt Instrumente auf Variablenebene gestalten sowie dem gesamten Instrument ein Design zuweisen. **[[Variablen|Anlegen-von-Variablen]]** lassen sich durch Anklicken von "Use Rich Text Editor" vielfältig gestalten. Sinnvoll ist, dass die Gestaltungsmöglichkeiten hier eher sparsam eingesetzt werden, damit der Fragebogen nicht zu chaotisch wird.    
+
+### Field Embedding verwenden  
 
 ### „Descriptive Text"-Felder ohne Inhalt oder mit leere Zeilen einfügen
 
@@ -100,11 +123,6 @@ sehr textintensiv, wirkt die Matrix sehr gequetscht. Zieht an der Stelle
 in Erwägung, die Matrix aufzulösen und in Multiple-Choice-Fragen
 aufzuteilen, bei der jede Frage Ihren eigenen Abschnitt bekommt.
 
-### Arbeiten mit „Auto-Numbering"  
-
-„Auto-Numbering" funktioniert nur bei sehr einfachen Surveys. Sobald mit
-Branching-Logik gearbeitet wird, ist die Nummerierung nicht mehr
-korrekt. Auto-Numbering sollte deshalb nur genutzt werden, wenn keine Branching Logik verwendet wird. 
 
 ### Ausfüllen einer Variable erzwingen  
 Wenn Ihr eine Variable erstellt, könnt ihr einstellen, dass diese ausgefüllt werden **muss**, indem Ihr bei "Required" "Yes" anklickt. 
@@ -121,15 +139,13 @@ Wird sie nicht ausgefüllt, erscheint folgender Text:
 
 
 
-Wenn Ihr die Required-Funktion benutzt, besteht die Möglichkeit, die Warnung "Must Provide Value" im Survey auszublenden und durch einen deutschen Text (z.B. "Feld darf nicht leer sein" oder "Feld muss ausgefüllt werden") zu ersetzen. Dafür öffnet man die Survey Settings im Online Designer, hier findet man unter "Survey Customizations" die entsprechende Einstellung: 
+Wenn Ihr die Required-Funktion benutzt, besteht die Möglichkeit, die Warnung "Pflichtfeld" im Survey auszublenden und durch einen anderen Text (z.B. "Feld darf nicht leer sein" oder "Feld muss ausgefüllt werden") zu ersetzen. Dafür öffnet man die Survey Settings im Online Designer, hier findet man unter "Survey Customizations" die entsprechende Einstellung: 
 
 [[images/editsurvey14.png]]
 
-Wenn man hier "No" einstellt, wird der Text nicht mehr angezeigt. Den deutschen Text kann man direkt in der Variable z.B. in der „Field note“ im Online Designer eintragen, sodass die Proband&ast;innen trotzdem darauf hingewiesen werden, dass diese Variable ausgefüllt werden muss. 
+Wenn man hier "No" einstellt, wird der Text nicht mehr angezeigt. Den alternativen Text kann man direkt in der Variable z.B. in der „Field note“ im Online Designer eintragen, sodass die Proband&ast;innen trotzdem darauf hingewiesen werden, dass diese Variable ausgefüllt werden muss. 
 
-**Achtung:** Die Warnung auf Englisch bei Nichtausfüllen (s.o.) erscheint jedoch weiterhin, sobald jemand versucht, den Fragebogen abzuschicken ohne diese Variable ausgefüllt zu haben. 
-
-Zum Schluss noch ein Hinweis zur Verwendung dieser Funktion: Ihr solltet dieses Feature nur vorsichtig einsetzen, und zwar nur dann, wenn die Variable wirklich ausgefüllt werden **muss**, weil ansonsten der Fragebogen nicht sinnvoll bearbeitet werden kann. Ansonsten ist es eher kontraproduktiv, aus zwei Gründen: Zum einen kann es bei den Proband&ast;innen Reaktanz auslösen, zum Ausfüllen einer Variable quasi "gezwungen" zu werden und die weitere Bearbeitung des Fragebogens gefährden. Zum anderen erscheint beim Nichtausfüllen eine voreingestellte Warnung auf Englisch, die unter Umständen dann wieder extra erklärt werden muss oder die Teilnehmenden verwirrt.
+Zum Schluss noch ein Hinweis zur Verwendung dieser Funktion: Ihr solltet dieses Feature nur vorsichtig einsetzen, und zwar nur dann, wenn die Variable wirklich ausgefüllt werden **muss**, weil ansonsten der Fragebogen nicht sinnvoll bearbeitet werden kann. Ansonsten ist es eher kontraproduktiv, denn es kann bei den Proband&ast;innen Reaktanz auslösen, wenn sie zum Ausfüllen einer Variable quasi "gezwungen" werden und die weitere Bearbeitung des Fragebogens gefährden. 
 
 
 
