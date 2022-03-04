@@ -1,5 +1,5 @@
 
-Eine der zentralen Funktionen von REDCap ist die Durchführung von Online-Studien. Projekte können sowohl komplett als auch teilweise online durchgeführt werden. Zum Sprachgebrauch im Folgenden: Die Basis eines Projekts bilden die Instrumente. Diese können als Survey freigeschaltet werden und damit zur Online-Bearbeitung zur Verfügung stehen. Sind sie nicht als Survey freigeschaltet, können Daten nur über das Data Entry Form eingegeben werden. Das wäre z.B. der Fall, wenn Versuchspersonen Fragebogen in Papierform ausfüllen und die Daten später in REDCap eingegeben werden. Enthält ein Projekt mehrere Instrumente, muss für jedes Instrument entschieden werden, ob es als Survey freigeschaltet wird oder nicht. Ein Projekt, dass aus mehreren Instrumenten besteht, die alle als Survey freigeschaltet sind, besteht also auch aus mehreren Surveys. Das ist aber eine rein technische Unterscheidung. Für die Versuchspersonen können auch mehrere Surveys als ein zusammenhängender Online-Fragebogen dargestellt werden. 
+Eine zentrale Funktion von REDCap ist die Durchführung von Online-Studien. Projekte können sowohl komplett als auch teilweise online durchgeführt werden. Instrumente können als Survey freigeschaltet werden und damit zur Online-Bearbeitung zur Verfügung stehen. Sind sie nicht als Survey freigeschaltet, können Daten nur über das Data Entry Form eingegeben werden. Ein Beispiel dafür wäre, wenn Versuchspersonen Fragebogen in Papierform ausfüllen und die Daten später in REDCap eingegeben werden. Enthält ein Projekt mehrere Instrumente, muss für jedes Instrument entschieden werden, ob es als Survey freigeschaltet wird oder nicht. Ein Projekt, dass aus mehreren Instrumenten besteht, die als Survey freigeschaltet sind, besteht damit auch aus mehreren Surveys. Das ist aber eine rein technische Unterscheidung für die Erstellung des Fragebogens. Teilnehmende sehen später einen zusammenhängenden Online-Fragebogen. 
 
 Hier einige Beispiele zur Verwendung von Surveys in Projekten: 
 
@@ -10,20 +10,21 @@ Hier einige Beispiele zur Verwendung von Surveys in Projekten:
     noch zusätzliche Daten sammeln, bei denen keine Versuchsleitung zugegen ist (z.B. eine Evaluation oder Einverständniserklärung) oder die Surveys zur Terminabsprache nutzen.
 
 -   **Reines Online-Survey:** Eurer Projekt besteht aus einem oder mehreren
-    Instrumenten, das alle erforderlichen Variablen enthält. Ihr ladet
-    Versuchspersonen über einen öffentlichen Link oder einen E-Mail-Verteiler
-    ein und diese füllen alle Fragen online aus. Das weitere Sammeln
-    von Daten (online oder persönlich) ist nicht vorgesehen.
+    Instrumenten, die als Survey freigeschaltet sind. Ihr ladet
+    Versuchspersonen über einen Link oder einen E-Mail-Verteiler
+    ein und diese bearbeiten alles online. Das weitere Sammeln
+    von Daten (online oder persönlich) ist nicht vorgesehen. Ein Online-Survey kann auch genutzt werden (insbesondere bei Kindern), um gemeinsam mit der Versuchsperson Daten einzugeben. 
 
 -   **Surveys als Einladung zu einen
     Projekt (Initial Survey):** Es liegen noch keine Records (und persönliche
     Informationen) vor, sondern Versuchspersonen werden erst über einen Link
-    oder eine E-Mail eingeladen. In einem zweiten Schritt sammelt Ihr dann
-    persönlich Daten.
+    oder eine E-Mail eingeladen. In einem zweiten Schritt erhebt Ihr dann
+weitere Daten.
 
-Ergänzende Themen:   
+Auf dieser Seite erläutern wir, wie Ihr Surveys überhaupt aktivieren könnt und wie Ihr Surveys pausieren, beenden und de-aktivieren könnt. Auf weiteren Seiten haben wir Hinweise und Tipps zu den folgenden Themen zusammengestellt: 
+
 [[Sprache in Surveys]]  
-Survey Queue  
+die Survey Queue  
 [[Zu Surveys einladen|Surveys-verschicken]]: Public Survey Link, Participant List  
 [[Tipps zur Gestaltung von Online Surveys]]: Survey Settings, Hinweise zu Abbruch, wenn bestimmte Kriterien (Einverständnis Datenschutz) nicht erfüllt sind  
 [[Randomisierung]]  
