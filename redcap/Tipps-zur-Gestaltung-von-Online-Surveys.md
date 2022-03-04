@@ -21,7 +21,7 @@ Es ist beim Anlegen eines Surveys nicht zwingend notwendig, für jeden Frageboge
 Testet die Darstellung Eures Fragebogens unbedingt auch auf Smartphones und Tablets, bevor Ihr den Fragebogen für Teilnehmende verfügbar macht.  
 
 ## Die Survey Settings  
-Im Online Designer findet Ihr in der Spalte "Survey-related options" das Feld Survey Settings für jedes Instrument, das als Survey aktiviert ist. Ist der Button nicht vorhanden, wurde das Instrument noch nicht in als Survey aktiviert. Die Survey Settings bieten vielfältige Gestaltungsmöglichkeiten für den Survey, die wichtigsten werden im folgenden erläutert. ***Wichtig:*** Denkt ans Speichern, wenn Ihr Änderungen in den Survey Settings vorgenommen habt. 
+Im Online Designer findet Ihr in der Spalte "Survey-related options" das Feld Survey Settings für jedes Instrument, das als Survey aktiviert ist. Ist der Button nicht vorhanden, wurde das Instrument noch nicht in als Survey aktiviert. Die Survey Settings bieten vielfältige Gestaltungsmöglichkeiten für den Survey, die wichtigsten werden im folgenden erläutert. **Wichtig:** Denkt ans Speichern, wenn Ihr Änderungen in den Survey Settings vorgenommen habt. 
 
 ### Basic Survey Options
 Hier könnt Ihr den Titel des Surveys eintragen, so wie er den Teilnehmenden angezeigt werden soll. Voreingestellt wird der Instrument-Name als Titel verwendet. 
@@ -34,27 +34,25 @@ Das gewählte Design gilt für alle Variablen und den Survey-Text, überschreibt
 
 Ihr könnt hier auch ein Logo einfügen, dass dann mit oder statt des Survey-Titels gezeigt werden soll.  
 
-**Abschnitte festlegen**   
+### Survey Customizations  
+**Arbeiten mit automatischer Nummerierung**  
+Automatische Nummerierung funktioniert nur bei sehr einfachen Surveys. Sobald mit
+Branching-Logik gearbeitet wird, ist die Nummerierung nicht mehr
+korrekt. "Auto numbered" sollte deshalb nur genutzt werden, wenn keine Branching Logik verwendet wird. Wählt Ihr "Custom numbered" und lasst das Feld "Question Number" im Field Editor frei, haben die Variablen keine Nummer. 
 
-Über das Feld „Beginn New Section" könnt Ihr neue Absätze in Euren
+**Abschnitte festlegen**   
+Im Online Designer könnt Ihr über das Feld „Beginn New Section" Absätze in Euren
 Survey einbauen. 
 
 [[images/editsurvey1.png]]
 
-### Survey Customizations  
 
-**Arbeiten mit „Auto-Numbering"**  
-
-„Auto-Numbering" funktioniert nur bei sehr einfachen Surveys. Sobald mit
-Branching-Logik gearbeitet wird, ist die Nummerierung nicht mehr
-korrekt. Auto-Numbering sollte deshalb nur genutzt werden, wenn keine Branching Logik verwendet wird. 
-**Arbeiten mit „Auto-Numbering"**  
-
-**Eine oder mehrere Seiten**
-
-In den Survey Settings könnt Ihr einstellen, ob der gesamte Survey auf einer Seite angezeigt oder pro Abschnitt eine neue Seite angezeigt wird: 
+In den Survey Settings könnt Ihr dann einstellen, ob der gesamte Survey auf einer Seite angezeigt oder pro Absatz eine neue Seite angezeigt wird: 
 
 [[images/editsurvey2.png]]
+
+Wählt Ihr diese Einstellung, wird auch jede Matrix auf einer extra Seite angezeigt.   
+
 
 ### Survey Access  
 ### Survey Termination Options  
