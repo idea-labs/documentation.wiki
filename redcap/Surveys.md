@@ -1,5 +1,5 @@
 
-Eine zentrale Funktion von REDCap ist die Durchführung von Online-Studien. Projekte können sowohl komplett als auch teilweise online durchgeführt werden. Instrumente können als Survey freigeschaltet werden und damit zur Online-Bearbeitung zur Verfügung stehen. Sind sie nicht als Survey freigeschaltet, können Daten nur über das Data Entry Form eingegeben werden. Ein Beispiel dafür wäre, wenn Versuchspersonen Fragebogen in Papierform ausfüllen und die Daten später in REDCap eingegeben werden. Enthält ein Projekt mehrere Instrumente, muss für jedes Instrument entschieden werden, ob es als Survey freigeschaltet wird oder nicht. Ein Projekt, dass aus mehreren Instrumenten besteht, die als Survey freigeschaltet sind, besteht damit auch aus mehreren Surveys. Das ist aber eine rein technische Unterscheidung für die Erstellung des Fragebogens. Teilnehmende sehen später einen zusammenhängenden Online-Fragebogen. 
+Eine zentrale Funktion von REDCap ist die Durchführung von Online-Studien. Projekte können sowohl komplett als auch teilweise online durchgeführt werden. Instrumente können als Survey freigeschaltet werden und damit zur Online-Bearbeitung zur Verfügung stehen. Sind sie nicht als Survey freigeschaltet, können Daten nur über das Data Entry Form eingegeben werden. Enthält ein Projekt mehrere Instrumente, muss für jedes Instrument entschieden werden, ob es als Survey freigeschaltet wird oder nicht. Ein Projekt, dass aus mehreren Instrumenten besteht, die als Survey freigeschaltet sind, besteht damit auch aus mehreren Surveys. Das ist aber eine rein technische Unterscheidung für die Erstellung des Fragebogens. Teilnehmende sehen später einen zusammenhängenden Online-Fragebogen. 
 
 Hier einige Beispiele zur Verwendung von Surveys in Projekten: 
 
@@ -21,14 +21,13 @@ Hier einige Beispiele zur Verwendung von Surveys in Projekten:
     oder eine E-Mail eingeladen. In einem zweiten Schritt erhebt Ihr dann
 weitere Daten.
 
-Auf dieser Seite erläutern wir, wie Ihr Surveys überhaupt aktivieren könnt und wie Ihr Surveys pausieren, beenden und de-aktivieren könnt. Auf weiteren Seiten haben wir Hinweise und Tipps zu den folgenden Themen zusammengestellt: 
+Auf dieser Seite erläutern wir, wie Ihr Surveys überhaupt aktivieren könnt und wie Ihr Surveys pausieren, beenden und de-aktivieren könnt. Auf extra Seiten haben wir Hinweise und Tipps weiteren Themen rund um Surveys zusammengestellt: 
 
-[[Sprache in Surveys]]  
-die Survey Queue  
-[[Zu Surveys einladen|Surveys-verschicken]]: Public Survey Link, Participant List  
-[[Tipps zur Gestaltung von Online Surveys]]: Survey Settings, Hinweise zu Abbruch, wenn bestimmte Kriterien (Einverständnis Datenschutz) nicht erfüllt sind  
-[[Randomisierung]]  
-[[Anonymität in Surveys]]  
+- [[Sprache in Surveys]]   
+- [[Zu Surveys einladen|Surveys-verschicken]] 
+- [[Tipps zur Gestaltung von Online Surveys]]: Survey Settings, Hinweise zu Abbruch, wenn bestimmte Kriterien (Einverständnis Datenschutz) nicht erfüllt sind  
+- [[Randomisierung]]  
+- [[Anonymität in Surveys]]  
 
 # Survey aktivieren
 
@@ -49,11 +48,11 @@ möchtet, über den “Enable”-Button aktivieren. Aktiviert nur die Instrument
 
 ## Aktivierung in der Survey Queue (nur bei mehreren Surveys)
 
-Sind mehrere Instrumente als Survey aktiviert, wird bei der Versendung über den Public Survey Link (Link) nur der erste Survey automatisch angezeigt. Alle nachfolgenden Surveys müssen zusätzlich in der Survey Queue ("Ihre Umfragen") aktiviert werden, damit sie angezeigt werden. Der Button "Ihre Umfragen" rechts oben im Online Designer führt Euch zur Survey Queue.  
+Sind mehrere Instrumente als Survey aktiviert, wird nur der erste Survey automatisch angezeigt. Alle nachfolgenden Surveys müssen zusätzlich in der Survey Queue ("Ihre Umfragen") aktiviert werden, damit sie angezeigt werden. Der Button "Ihre Umfragen" rechts oben im Online Designer führt Euch zur Survey Queue.  
 
 [[images/survey25.png]]
 
-Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst. Für alle weiteren Instrumente könnt Ihr in der Survey Queue festlegen, in welcher Reihenfolge und unter welchen Voraussetzungen sie angezeigt werden sollen. 
+Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst. Für alle weiteren Instrumente könnt Ihr in der Survey Queue festlegen, in welcher Reihenfolge und unter welchen Voraussetzungen sie angezeigt werden sollen. Am Ende eines Surveys wird eine Übersicht über alle Surveys und ihren Status angezeigt. Setzt Ihr in den Survey-Queue-Einstellungen das Häkchen bei "Autostart", wird diese Übersicht nicht angezeigt sondern direkt der nächste Survey gestartet. Klickt Ihr am Anfang "Hide Survey Queue" an, starten die Surveys immer automatisch. Auch für Autostart müssen jedoch die von Euch in der Survey Queue festgelegten Bedingungen erfüllt sein. 
 
 # Survey Settings  
 
@@ -74,12 +73,13 @@ der “List of Instruments” im Online Designer.
 
 Änderungen an den Survey Settings und der Survey Queue können jederzeit vorgenommen werden, auch wenn das Projekt bereits im Production Modus ist. 
 
-# Survey beenden oder pausieren
+# Status des Survey
 
 ## Survey pausieren
+In den Survey Settings gibt es direkt am Anfang die Möglichkeit, zwischen "Survey active" und "Survey offline" zu wählen. Außerdem könnt Ihr einen Text hinzufügen, der auf der Surveyseite angezeigt werden soll, wenn der Survey offline ist. Ihr könnt diese Aktion auch verwenden, um den Survey dauerhaft offline zu schalten. 
 
 ## Enddatum festlegen   
-Wenn Ihr eine Umfrage beenden möchtet, könnt Ihr in den Survey Settings ein Enddatum eintragen. Ihr könnt auf diese Weise eine Umfrage nur eine begrenzte Zeit laufen lassen oder eine laufende Umfrage jederzeit beenden. 
+Wenn Ihr eine Umfrage beenden möchtet, könnt Ihr in den Survey Settings ein Enddatum eintragen. Ihr könnt auf diese Weise eine Umfrage nur eine begrenzte Zeit laufen lassen oder eine laufende Umfrage beenden. 
 
 [[images/survey4.png]]
 
