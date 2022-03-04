@@ -1,5 +1,5 @@
 Im Folgenden findet Ihr ein paar Tipps, die Euch dabei helfen sollen, Online-Surveys ansprechend und übersichtlich zu
-gestalten. Schaut auch immer mal wieder bei den Neuerungen in REDCap vorbei, denn auch die Gestaltungsmöglichkeiten von Surveys entwickeln sich weiter.   
+gestalten. Schaut auch immer mal wieder bei den Neuerungen in REDCap vorbei, denn auch die Gestaltungsmöglichkeiten von Surveys entwickeln sich weiter. Solange Ihr am Design des Surveys arbeitet, ist es hilfreich, den Survey immer in einem extra Fenster geöffnet zu haben. So könnt Ihr nach Änderungen das Fenster aktualisieren und Eure Änderungen überprüfen. Änderungen in den Survey Settings sind auch im Production Status jederzeit in Echtzeit möglich.   
 
 ## 1. Allgemeine Hinweise 
 
