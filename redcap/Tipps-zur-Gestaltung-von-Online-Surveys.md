@@ -1,5 +1,5 @@
 Im Folgenden findet Ihr ein paar Tipps, die Euch dabei helfen sollen, Online-Surveys ansprechend und übersichtlich zu
-gestalten. Schaut auch immer mal wieder bei den Neuerungen in REDCap vorbei, denn auch die Gestaltungsmöglichkeiten von Surveys entwickeln sich weiter. Solange Ihr am Design des Surveys arbeitet, ist es hilfreich, den Survey immer in einem extra Fenster geöffnet zu haben. So könnt Ihr nach Änderungen das Fenster aktualisieren und Eure Änderungen überprüfen. Änderungen in den Survey Settings sind auch im Production Status jederzeit in Echtzeit möglich.   
+gestalten. Schaut auch immer mal wieder bei den Neuerungen in REDCap vorbei, denn auch die Gestaltungsmöglichkeiten von Surveys entwickeln sich weiter. Solange Ihr am Design des Surveys arbeitet, ist es hilfreich, den Survey immer in einem extra Fenster geöffnet zu haben. So könnt Ihr nach Änderungen das Fenster aktualisieren und Eure Änderungen überprüfen. Änderungen an den Survey Settings sind auch im Production Status jederzeit in Echtzeit möglich.   
 
 ## 1. Allgemeine Hinweise 
 
@@ -28,9 +28,9 @@ Hier könnt Ihr den Titel des Surveys eintragen, so wie er den Teilnehmenden ang
 Im Feld "Survey Instructions" könnt Ihr einen Text eingeben, der den Teilnehmenden zu Beginn des Surveys angezeigt wird. Es gibt vielfältige Formatierungsmöglichkeiten, es können Links eingebaut oder Piping verwendet werden. Besteht Eurer Survey aus mehreren Seiten, wird dieser Text nur auf der ersten Seite angezeigt. Gibt es also Text, der immer angezeigt werden soll, müsst Ihr den als Variable (descriptiv field) an den jeweiligen Stellen einfügen. 
 
 ### Survey Design Options
-Hier könnt Ihr dem gesamten Survey ein Layout zuzuweisen. Ihr könnt Schriftfarbe, Schriftgröße, Ansicht der Auswahlbuttons und ähnliches festlegen. Ihr könnt z.B. wählen zwischen standard und enhanced radios and checkboxes. Der Unterschied zwischen beiden ist groß, probiert aus, was Euch besser gefällt. Bei den Schrift- und Hintergrundfarben und Schriftarten könnt Ihr aus bereits vorhandenen Themen auswählen oder mit einem Klick auf "Customize" Euch das Layout komplett selbst erstellen und auch als Thema speichern, das Ihr für andere Surveys übernehmen könnt. Die Default-Einstellung sind IDeA-Blautöne. 
+Hier könnt Ihr dem gesamten Survey ein Layout zuzuweisen. Ihr könnt Schriftfarbe, Schriftgröße, Ansicht der Auswahlbuttons und ähnliches festlegen. Ihr könnt z.B. wählen zwischen standard und enhanced radios and checkboxes. Der Unterschied zwischen beiden Varianten ist groß, probiert aus, was Euch besser gefällt. Bei den Schrift- und Hintergrundfarben und Schriftarten könnt Ihr aus bereits vorhandenen Themen auswählen oder mit einem Klick auf "Customize" Euch das Layout komplett selbst erstellen und auch als Thema speichern, das Ihr für andere Surveys übernehmen könnt. Die Default-Einstellung sind IDeA-Blautöne. 
 
-Das gewählte Design gilt für alle Variablen und den Survey-Text, überschreibt aber NICHT Formatierungen die für einzelne Variablen erstellt wurden. Ein für ein Instrument erstelltes Design kann auch innerhalb eines Projekts für andere Instrumente übernommen werden. 
+Das gewählte Design gilt für alle Variablen und den Survey-Text, überschreibt aber NICHT Formatierungen, die für einzelne Variablen erstellt wurden. Ein für ein Instrument erstelltes Design kann auch innerhalb eines Projekts für andere Instrumente übernommen werden. 
 
 Ihr könnt hier auch ein Logo einfügen, dass dann mit oder statt des Survey-Titels gezeigt werden soll.  
 
@@ -38,7 +38,7 @@ Ihr könnt hier auch ein Logo einfügen, dass dann mit oder statt des Survey-Tit
 **Arbeiten mit automatischer Nummerierung**  
 Automatische Nummerierung funktioniert nur bei sehr einfachen Surveys. Sobald mit
 Branching-Logik gearbeitet wird, ist die Nummerierung nicht mehr
-korrekt. "Auto numbered" sollte deshalb nur genutzt werden, wenn keine Branching Logik verwendet wird. Wählt Ihr "Custom numbered" und lasst das Feld "Question Number" im Field Editor frei, haben die Variablen keine Nummer. 
+korrekt. Deshalb ist die Auswahlmöglichkeit "Auto numbered" deaktiviert, sobald in einem Instrument Branching Logic verwendet wird. Wählt Ihr "Custom numbered" oder ist dies voreingestellt, haben die Variablen keine Nummer, wenn das Feld "Question Number" im Field Editor leer ist. 
 
 **Abschnitte festlegen**   
 Im Online Designer könnt Ihr über das Feld „Beginn New Section" Absätze in Euren
@@ -53,8 +53,11 @@ In den Survey Settings könnt Ihr dann einstellen, ob der gesamte Survey auf ein
 
 Wählt Ihr diese Einstellung, wird auch jede Matrix auf einer extra Seite angezeigt.   
 
+**Survey-specific email invitation field**
+Hierüber könnt Ihr eine E-Mail-Adresse festlegen (die auch in einem anderen Instrument gespeichert sein kann), an die nur der jeweilige Survey verschickt werden soll. Angenommen Ihr habt mehrere Fragebogen für Kinder, die an die E-Mail-Adresse der Eltern geschickt werden, aber auch einen Fragebogen, der an die Lehrkraft gehen soll. Dann wählt Ihr im Project Setup die E-Mail-Adresse der Eltern aus. Für das Survey-specific email invitation field wählt Ihr hingegen nur im Fragebogen der Lehrkräfte als E-Mail-Einladungsfield die Variable aus, die die E-Mail-Adresse der Lehrkraft enthält. Bleibt das Feld frei, wird automatisch die E-Mail-Adresse aus dem Project Setup verwendet (sofern eine eingestellt ist).
 
-### Survey Access  
+### Survey Access   
+
 ### Survey Termination Options  
 
 
