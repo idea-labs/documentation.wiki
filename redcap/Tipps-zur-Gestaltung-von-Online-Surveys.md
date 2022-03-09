@@ -53,10 +53,11 @@ In den Survey Settings könnt Ihr dann einstellen, ob der gesamte Survey auf ein
 
 Wählt Ihr diese Einstellung, wird auch jede Matrix auf einer extra Seite angezeigt.   
 
-**Survey-specific email invitation field**
-Hierüber könnt Ihr eine E-Mail-Adresse festlegen (die auch in einem anderen Instrument gespeichert sein kann), an die nur der jeweilige Survey verschickt werden soll. Angenommen Ihr habt mehrere Fragebogen für Kinder, die an die E-Mail-Adresse der Eltern geschickt werden, aber auch einen Fragebogen, der an die Lehrkraft gehen soll. Dann wählt Ihr im Project Setup die E-Mail-Adresse der Eltern aus. Für das Survey-specific email invitation field wählt Ihr hingegen nur im Fragebogen der Lehrkräfte als E-Mail-Einladungsfield die Variable aus, die die E-Mail-Adresse der Lehrkraft enthält. Bleibt das Feld frei, wird automatisch die E-Mail-Adresse aus dem Project Setup verwendet (sofern eine eingestellt ist).
+**Survey-specific email invitation field**  
+Hier könnt Ihr eine E-Mail-Adresse festlegen (die auch in einem anderen Instrument gespeichert sein kann), an die nur der jeweilige Survey verschickt werden soll. Angenommen, Ihr habt mehrere Fragebögen für Kinder, die an die E-Mail-Adresse der Eltern geschickt werden, aber auch einen Fragebogen, der an die Lehrkraft gehen soll. Dann wählt Ihr im Project Setup (Einstellung für alle Surveys) die E-Mail-Adresse der Eltern aus. Nur im Survey der Lehrkräfte wählt Ihr hier die Variable aus, in der die E-Mail-Adresse der Lehrkraft gespeichert ist. Bleibt das Feld frei, wird automatisch die E-Mail-Adresse aus dem Project Setup verwendet (sofern eine eingestellt ist). Auch E-Mail-Adressen, die in der Participant List gespeichert sind, werden durch die Adressen in diesem Feld überschrieben. 
 
 ### Survey Access   
+Hier kann man z.B einstellen, dass nach einer bestimmten Anzahl ausgefüllter Fragebogen die Umfrage automatisch beendet wird oder dass die Umfrage in einer bestimmten Zeit ausgefüllt werden muss. Außerdem kann ein Enddatum festgelegt werden, bis zu dem die Umfrage verfügbar ist. Über Anzeige von "Pflichtfeld" und die Aktivierung von "Save and Return later" habe wir an anderer Stelle bereits geschrieben. 
 
 ### Survey Termination Options  
 
