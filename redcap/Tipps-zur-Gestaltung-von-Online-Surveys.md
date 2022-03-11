@@ -57,10 +57,16 @@ Wählt Ihr diese Einstellung, wird auch jede Matrix auf einer extra Seite angeze
 Hier könnt Ihr eine E-Mail-Adresse festlegen (die auch in einem anderen Instrument gespeichert sein kann), an die nur der jeweilige Survey verschickt werden soll. Angenommen, Ihr habt mehrere Fragebögen für Kinder, die an die E-Mail-Adresse der Eltern geschickt werden, aber auch einen Fragebogen, der an die Lehrkraft gehen soll. Dann wählt Ihr im Project Setup (Einstellung für alle Surveys) die E-Mail-Adresse der Eltern aus. Nur im Survey der Lehrkräfte wählt Ihr hier die Variable aus, in der die E-Mail-Adresse der Lehrkraft gespeichert ist. Bleibt das Feld frei, wird automatisch die E-Mail-Adresse aus dem Project Setup verwendet (sofern eine eingestellt ist). Auch E-Mail-Adressen, die in der Participant List gespeichert sind, werden durch die Adressen in diesem Feld überschrieben. 
 
 ### Survey Access   
-Hier kann man z.B einstellen, dass nach einer bestimmten Anzahl ausgefüllter Fragebogen die Umfrage automatisch beendet wird oder dass die Umfrage in einer bestimmten Zeit ausgefüllt werden muss. Außerdem kann ein Enddatum festgelegt werden, bis zu dem die Umfrage verfügbar ist. Zum Thema [Anzeigen des Buttons "Required"](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#ausf%C3%BCllen-einer-variable-erzwingen) und die [Aktivierung von "Save and Return later"](https://github.com/idea-labs/documentation/wiki/Surveys-verschicken#erneute-bearbeitung-von-gespeicherten-surveys-durch-teilnehmende) gibt es an anderer Stelle Hinweise. 
+Hier kann man z.B einstellen, dass nach einer bestimmten Anzahl ausgefüllter Fragebogen die Umfrage automatisch beendet wird oder dass die Umfrage in einer bestimmten Zeit ausgefüllt werden muss. Außerdem kann ein Enddatum festgelegt werden, bis zu dem die Umfrage verfügbar ist. Zu den Features [Anzeigen des Buttons "Required"](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#ausf%C3%BCllen-einer-variable-erzwingen) und [Aktivierung von "Save and Return later"](https://github.com/idea-labs/documentation/wiki/Surveys-verschicken#erneute-bearbeitung-von-gespeicherten-surveys-durch-teilnehmende) gibt es bereits an anderer Stelle Hinweise. 
 
 ### Survey Termination Options  
+Folgende Möglichkeiten gibt es, wie es weitergeht, wenn ein Survey beendet und gespeichert wird: 
+**Automatisches Weiterleiten zum nächsten Survey**  
+Ist dieses Feld angeklickt, wird automatisch zum nächsten Survey des Projekts weitergeleitet (in der Reihenfolge des Online-Desingers). Wenn Ihr z.B. einen Fragebogen zum Datenschutz und zwei weitere Fragebögen habt, die einfach nacheinander, ohne Randomisierung oder spezielle Bedingungen bearbeitet werden sollen, sollte dieses Feld angeklickt werden. Ebenso kann auch die Survey Queue genutzt werden, insbesondere bei vielen Instrumenten geht es mit der Survey Queue schneller, Instrumente auszuwählen. Zu beachten ist, dass dieses Feature bei gleichzeitiger Nutzung der Survey Queue zu Konflikten führen kann.   
 
+**Weiterleiten zu einer Webseite**
+**Weiterleiten zu einem Text (voreingestellt)**
+**Zusätzlich: Bestätigungs-E-Mail versenden**
 
 ## 3. Hinweise zur konkreten Gestaltung
 
