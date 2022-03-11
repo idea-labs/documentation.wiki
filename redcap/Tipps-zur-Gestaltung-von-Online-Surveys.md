@@ -1,5 +1,4 @@
-Im Folgenden findet Ihr ein paar Tipps, die Euch dabei helfen sollen, Online-Surveys ansprechend und übersichtlich zu
-gestalten. Schaut auch immer mal wieder bei den Neuerungen in REDCap vorbei, denn auch die Gestaltungsmöglichkeiten von Surveys entwickeln sich weiter. Solange Ihr am Design des Surveys arbeitet, ist es hilfreich, den Survey immer in einem extra Fenster geöffnet zu haben. So könnt Ihr nach Änderungen das Fenster aktualisieren und Eure Änderungen überprüfen. Änderungen an den Survey Settings sind auch im Production Status jederzeit in Echtzeit möglich.   
+Auf dieser Seite sind Hinweise und Ideen versammelt, wie Surveys gestaltet werden können. Ausführlich gehen wir dabei auf die verschiedenen Möglichkeiten in den Survey Settings ein. Schaut auch immer mal wieder bei den Neuerungen in REDCap vorbei, denn auch die Gestaltungsmöglichkeiten von Surveys entwickeln sich weiter. Solange Ihr am Design des Surveys arbeitet, ist es hilfreich, den Survey immer in einem extra Fenster geöffnet zu haben. So könnt Ihr nach Änderungen das Fenster aktualisieren und Eure Änderungen überprüfen. Änderungen an den Survey Settings sind auch im Production Status jederzeit in Echtzeit möglich.   
 
 ## 1. Allgemeine Hinweise 
 
@@ -20,12 +19,12 @@ Es ist beim Anlegen eines Surveys nicht zwingend notwendig, für jeden Frageboge
 ### Auf Tablets und Smartphones testen  
 Testet die Darstellung Eures Fragebogens unbedingt auch auf Smartphones und Tablets, bevor Ihr den Fragebogen für Teilnehmende verfügbar macht.  
 
-## Die Survey Settings  
-Im Online Designer findet Ihr in der Spalte "Survey-related options" das Feld Survey Settings für jedes Instrument, das als Survey aktiviert ist. Ist der Button nicht vorhanden, wurde das Instrument noch nicht in als Survey aktiviert. Die Survey Settings bieten vielfältige Gestaltungsmöglichkeiten für den Survey, die wichtigsten werden im folgenden erläutert. **Wichtig:** Denkt ans Speichern, wenn Ihr Änderungen in den Survey Settings vorgenommen habt. 
+## 2. Die Survey Settings  
+Im Online Designer findet Ihr in der Spalte "Survey-related options" das Feld Survey Settings für jedes Instrument, das als Survey aktiviert ist. Ist der Button nicht vorhanden, wurde das Instrument noch nicht in als Survey aktiviert. Die Survey Settings bieten vielfältige Gestaltungsmöglichkeiten für den Survey, die wichtigsten werden im folgenden erläutert. 
 
 ### Basic Survey Options
-Hier könnt Ihr den Titel des Surveys eintragen, so wie er den Teilnehmenden angezeigt werden soll. Voreingestellt wird der Instrument-Name als Titel verwendet. 
-Im Feld "Survey Instructions" könnt Ihr einen Text eingeben, der den Teilnehmenden zu Beginn des Surveys angezeigt wird. Es gibt vielfältige Formatierungsmöglichkeiten, es können Links eingebaut oder Piping verwendet werden. Besteht Eurer Survey aus mehreren Seiten, wird dieser Text nur auf der ersten Seite angezeigt. Gibt es also Text, der immer angezeigt werden soll, müsst Ihr den als Variable (descriptiv field) an den jeweiligen Stellen einfügen. 
+Hier könnt Ihr den Titel des Surveys eintragen, so wie er den Teilnehmenden angezeigt werden soll. Voreingestellt wird der Name des Instruments als Titel verwendet. 
+Im Feld "Survey Instructions" könnt Ihr einen Text eingeben, der den Teilnehmenden zu Beginn des Surveys angezeigt wird. Es gibt viele Möglichkeiten zur Formatierung, so können Links eingebaut oder Piping verwendet werden. Besteht Eurer Survey aus mehreren Seiten, wird dieser Text nur auf der ersten Seite angezeigt. Gibt es also Text, der immer angezeigt werden soll, müsst Ihr den als Variable (descriptiv field) einfügen. 
 
 ### Survey Design Options
 Hier könnt Ihr dem gesamten Survey ein Layout zuzuweisen. Ihr könnt Schriftfarbe, Schriftgröße, Ansicht der Auswahlbuttons und ähnliches festlegen. Ihr könnt z.B. wählen zwischen standard und enhanced radios and checkboxes. Der Unterschied zwischen beiden Varianten ist groß, probiert aus, was Euch besser gefällt. Bei den Schrift- und Hintergrundfarben und Schriftarten könnt Ihr aus bereits vorhandenen Themen auswählen oder mit einem Klick auf "Customize" Euch das Layout komplett selbst erstellen und auch als Thema speichern, das Ihr für andere Surveys übernehmen könnt. Die Default-Einstellung sind IDeA-Blautöne. 
@@ -60,13 +59,19 @@ Hier könnt Ihr eine E-Mail-Adresse festlegen (die auch in einem anderen Instrum
 Hier kann man z.B einstellen, dass nach einer bestimmten Anzahl ausgefüllter Fragebogen die Umfrage automatisch beendet wird oder dass die Umfrage in einer bestimmten Zeit ausgefüllt werden muss. Außerdem kann ein Enddatum festgelegt werden, bis zu dem die Umfrage verfügbar ist. Zu den Features [Anzeigen des Buttons "Required"](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#ausf%C3%BCllen-einer-variable-erzwingen) und [Aktivierung von "Save and Return later"](https://github.com/idea-labs/documentation/wiki/Surveys-verschicken#erneute-bearbeitung-von-gespeicherten-surveys-durch-teilnehmende) gibt es bereits an anderer Stelle Hinweise. 
 
 ### Survey Termination Options  
-Folgende Möglichkeiten gibt es, wie es weitergeht, wenn ein Survey beendet und gespeichert wird: 
-**Automatisches Weiterleiten zum nächsten Survey**  
-Ist dieses Feld angeklickt, wird automatisch zum nächsten Survey des Projekts weitergeleitet (in der Reihenfolge des Online-Desingers). Wenn Ihr z.B. einen Fragebogen zum Datenschutz und zwei weitere Fragebögen habt, die einfach nacheinander, ohne Randomisierung oder spezielle Bedingungen bearbeitet werden sollen, sollte dieses Feld angeklickt werden. Ebenso kann auch die Survey Queue genutzt werden, insbesondere bei vielen Instrumenten geht es mit der Survey Queue schneller, Instrumente auszuwählen. Zu beachten ist, dass dieses Feature bei gleichzeitiger Nutzung der Survey Queue zu Konflikten führen kann.   
+Folgende Möglichkeiten gibt es, wie es weitergeht, wenn ein Survey beendet und gespeichert wird:  
 
-**Weiterleiten zu einer Webseite**
-**Weiterleiten zu einem Text (voreingestellt)**
-**Zusätzlich: Bestätigungs-E-Mail versenden**
+**Automatisches Weiterleiten zum nächsten Survey**   
+Ist dieses Feld aktiviert, wird nach jedem Survey automatisch zum nächsten Survey des Projekts weitergeleitet (in der Reihenfolge des Online-Designers). Wenn Ihr mehrere Fragebögen habt, die nacheinander bearbeitet werden sollen, sollte dieses Feld angeklickt werden (es sei denn, Ihr verwendet die Survey Queue). Zu beachten ist, dass automatisches Weiterleiten bei gleichzeitiger Nutzung der Survey Queue zu Konflikten führen kann. Testet deshalb, ob alles so funktioniert wie es soll.   
+
+**Weiterleiten zu einer Webseite**   
+Hier kann die URL einer Webseite eingegeben werden, zu der die Teilnehmenden automatisch weitergeleitet werden. Das kann z.B. die Projektseite sein. Erhalten die Teilnehmenden eine Belohnung für die Teilnahme an der Studie oder können sie Informationen über die Ergebnisse der Studie erhalten, kann z.B. auch zu einem anderem REDCap-Projekt weitergeleitet werden, in dem die E-Mail-Adresse angegeben werden kann. So können persönliche Daten getrennt von Forschungsdaten erhoben werden.  
+
+**Weiterleiten zu einem Text (voreingestellt)**   
+Hier kann ein beliebiger Text eingegeben werden, in dem Ihr Euch z.B. für die Teilnahme an der Studie bedankt oder weitere Informationen zur Verfügung stellt.   
+
+**Zusätzlich: Bestätigungs-E-Mail versenden**  
+Es kann eine E-Mail eingerichtet werden, die direkt nach dem Speichern des Surveys verschickt wird. In der E-Mail ist Piping möglich, sodass Ihr sie auch für organisatorische Zwecke (z.B. Terminbestätigung) verwenden könnt. 
 
 ## 3. Hinweise zur konkreten Gestaltung
 
