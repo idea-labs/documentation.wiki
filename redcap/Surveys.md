@@ -46,18 +46,18 @@ möchtet, über den “Enable”-Button aktivieren. Aktiviert nur die Instrument
 
 [[images/survey2.png]]
 
-## Anzeige von mehreren Surveys im Online-Fragebogen
+## Mehrere Instrumente als Surveys   
 
-Sind mehrere Instrumente als Survey aktiviert, wird nur der erste Survey automatisch angezeigt. Damit auch weitere Surveys angezeigt werden, müssen zusätzliche Einstellungen vorgenommen werden. Es gibt zwei Möglichkeiten. Die Survey Queue geht immer, die erste Variante (Weiterleiten zum nächsten Survey) ist hingegen deutlich einfacher. 
+Sind mehrere Instrumente als Survey aktiviert, wird nur der erste Survey automatisch angezeigt. Damit auch weitere Surveys angezeigt werden, müssen zusätzliche Einstellungen vorgenommen werden. Es gibt zwei Möglichkeiten: Aktivierung in den Survey Setting und Aktivierung in der Survey Queue.    
 
-**Weiterleitung zum nächsten Survey in den Survey Settings aktivieren**
-Wenn Ihr mehrere Survey habt, die in der Reihenfolge angezeigt werden sollen, in der sie im Online Designer stehen, aktiviert Ihr in den Survey Settings "(Optional) Auto-continue to next survey" für jeden Survey. 
+**Weiterleitung zum nächsten Survey in den Survey Settings aktivieren**  
+Wenn Ihr mehrere Survey habt, die in der Reihenfolge angezeigt werden sollen, in der sie im Online Designer stehen, aktiviert Ihr in den Survey Settings **"(Optional) Auto-continue to next survey"** für jeden einzelnen Survey. 
 
-image
+[[images/survey26.png]]
 
 
 
-**Verwendung der Survey Queue (Ihre Umfragen)**
+**Verwendung der Survey Queue (Ihre Umfragen)**  
 In der Survey Queue könnt Ihr ebenfalls einstellen, dass die Surveys nacheinander automatisch angezeigt werden. Darüber hinaus gibt es aber die Möglichkeit, die Reihenfolge der Surveys beliebig zu variieren, ohne die Reihenfolge im Online-Designer verändern zu müssen. Des weiteren könnt Ihr auch Bedingungen festlegen, unter denen bestimmte Fragebögen (nicht) angezeigt werden sollen. 
 
 Der Button "Ihre Umfragen" rechts oben im Online Designer führt Euch zur Survey Queue.  
