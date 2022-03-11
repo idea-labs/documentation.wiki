@@ -46,13 +46,26 @@ möchtet, über den “Enable”-Button aktivieren. Aktiviert nur die Instrument
 
 [[images/survey2.png]]
 
-## Aktivierung in der Survey Queue (nur bei mehreren Surveys)
+## Anzeige von mehreren Surveys im Online-Fragebogen
 
-Sind mehrere Instrumente als Survey aktiviert, wird nur der erste Survey automatisch angezeigt. Alle nachfolgenden Surveys müssen zusätzlich in der Survey Queue ("Ihre Umfragen") aktiviert werden, damit sie angezeigt werden. Der Button "Ihre Umfragen" rechts oben im Online Designer führt Euch zur Survey Queue.  
+Sind mehrere Instrumente als Survey aktiviert, wird nur der erste Survey automatisch angezeigt. Damit auch weitere Surveys angezeigt werden, müssen zusätzliche Einstellungen vorgenommen werden. Es gibt zwei Möglichkeiten. Die Survey Queue geht immer, die erste Variante (Weiterleiten zum nächsten Survey) ist hingegen deutlich einfacher. 
+
+**Weiterleitung zum nächsten Survey in den Survey Settings aktivieren**
+Wenn Ihr mehrere Survey habt, die in der Reihenfolge angezeigt werden sollen, in der sie im Online Designer stehen, aktiviert Ihr in den Survey Settings "(Optional) Auto-continue to next survey" für jeden Survey. 
+
+image
+
+
+
+**Verwendung der Survey Queue (Ihre Umfragen)**
+In der Survey Queue könnt Ihr ebenfalls einstellen, dass die Surveys nacheinander automatisch angezeigt werden. Darüber hinaus gibt es aber die Möglichkeit, die Reihenfolge der Surveys beliebig zu variieren, ohne die Reihenfolge im Online-Designer verändern zu müssen. Des weiteren könnt Ihr auch Bedingungen festlegen, unter denen bestimmte Fragebögen (nicht) angezeigt werden sollen. 
+
+Der Button "Ihre Umfragen" rechts oben im Online Designer führt Euch zur Survey Queue.  
 
 [[images/survey25.png]]
 
-Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst. Für alle weiteren Instrumente könnt Ihr in der Survey Queue festlegen, in welcher Reihenfolge und unter welchen Voraussetzungen sie angezeigt werden sollen. Am Ende eines Surveys wird eine Übersicht über alle Surveys und ihren Status angezeigt. Setzt Ihr in den Survey-Queue-Einstellungen das Häkchen bei "Autostart", wird diese Übersicht nicht angezeigt sondern direkt der nächste Survey gestartet. Klickt Ihr am Anfang "Hide Survey Queue" an, starten die Surveys immer automatisch. Auch für Autostart müssen jedoch die von Euch in der Survey Queue festgelegten Bedingungen erfüllt sein. 
+Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst. Für alle weiteren Instrumente könnt Ihr in der Survey Queue festlegen, in welcher Reihenfolge und unter welchen Bedingungen sie angezeigt werden sollen.   
+Haben die Teilnehmenden einen Survey bearbeitet und abgeschickt, wird danach eine Übersicht über alle Surveys und ihren Status angezeigt. Wenn Ihr das nicht möchtet (in den meisten Fällen ist es nicht notwendig), dann setzt Ihr in den Survey-Queue-Einstellungen das Häkchen bei "Autostart", sodass diese Übersicht nicht angezeigt wird. Klickt Ihr am Anfang "Hide Survey Queue" an, starten die Surveys immer automatisch. Auch für Autostart müssen jedoch die von Euch in der Survey Queue festgelegten Bedingungen erfüllt sein. 
 
 # Survey Settings  
 
