@@ -21,7 +21,7 @@ Hier einige Beispiele zur Verwendung von Surveys in Projekten:
     oder eine E-Mail eingeladen. In einem zweiten Schritt erhebt Ihr dann
 weitere Daten.
 
-Auf dieser Seite erläutern wir, wie Ihr Surveys überhaupt aktivieren könnt und wie Ihr Surveys pausieren, beenden und de-aktivieren könnt. Auf extra Seiten haben wir Hinweise und Tipps weiteren Themen rund um Surveys zusammengestellt: 
+Auf dieser Seite erläutern wir, wie Ihr Surveys überhaupt aktivieren könnt und wie Ihr Surveys pausieren, beenden und de-aktivieren könnt. Auf extra Seiten haben wir Hinweise und Tipps zu weiteren Themen rund um Surveys zusammengestellt: 
 
 - [[Sprache in Surveys]]   
 - [[Zu Surveys einladen|Surveys-verschicken]] 
@@ -36,7 +36,7 @@ Surveys können an verschiedenen Stellen im Projekt aktiviert werden.
 ## Aktivierung im Project Setup
 
 Hier muss einmal grundsätzlich eingestellt werden, dass im Projekt Surveys verwendet werden können. Aktiviert im Project Setup unter dem Punkt “Main project settings” das
-Feld “Use survey in this project?”. Im IDeA-Template sind Surveys bereits aktiviert.   
+Feld “Use survey in this project?”. Bei Verwendung des IDeA-Templates sind Surveys bereits aktiviert.   
 
 [[images/survey1.png]]
 
@@ -46,30 +46,30 @@ möchtet, über den “Enable”-Button aktivieren. Aktiviert nur die Instrument
 
 [[images/survey2.png]]
 
-## Mehrere Instrumente als Surveys   
+## Mehrere Surveys in einem Projekt   
 
-Sind mehrere Instrumente als Survey aktiviert, wird nur der erste Survey automatisch angezeigt. Damit auch weitere Surveys angezeigt werden, müssen zusätzliche Einstellungen vorgenommen werden. Es gibt zwei Möglichkeiten: Aktivierung in den Survey Setting und Aktivierung in der Survey Queue.    
+Sind mehrere Instrumente in einem Projekt als Survey aktiviert, wird nur der erste Survey automatisch angezeigt. Damit auch weitere Surveys angezeigt werden, müssen zusätzliche Einstellungen vorgenommen werden. Es gibt zwei Möglichkeiten: Aktivierung in den Survey Settings und Aktivierung in der Survey Queue.    
 
 **Weiterleitung zum nächsten Survey in den Survey Settings aktivieren**  
-Wenn Ihr mehrere Survey habt, die in der Reihenfolge angezeigt werden sollen, in der sie im Online Designer stehen, aktiviert Ihr in den Survey Settings **"(Optional) Auto-continue to next survey"** für jeden einzelnen Survey. 
+Wenn Ihr mehrere Survey habt, die in der Reihenfolge angezeigt werden sollen, in der sie im Online Designer stehen, aktiviert Ihr in den Survey Settings eines jeden Surveys die Option "(Optional) Auto-continue to next survey".   
 
-[[images/survey26.png]]
+[[images/survey26.png]]  
 
-
+Damit wird nach dem Speichern eines Surveys der nachfolgende Survey angezeigt bis alle Surveys bearbeitet wurden.   
 
 **Verwendung der Survey Queue (Ihre Umfragen)**  
-In der Survey Queue könnt Ihr ebenfalls einstellen, dass die Surveys nacheinander automatisch angezeigt werden. Darüber hinaus gibt es aber die Möglichkeit, die Reihenfolge der Surveys beliebig zu variieren, ohne die Reihenfolge im Online-Designer verändern zu müssen. Des weiteren könnt Ihr auch Bedingungen festlegen, unter denen bestimmte Fragebögen (nicht) angezeigt werden sollen. 
+In der Survey Queue könnt Ihr ebenfalls einstellen, dass die Surveys nacheinander automatisch angezeigt werden. Darüber hinaus gibt es aber auch die Möglichkeit, die Reihenfolge der Surveys beliebig zu variieren, ohne die Reihenfolge im Online-Designer verändern zu müssen. Des weiteren könnt Ihr auch Bedingungen festlegen, unter denen bestimmte Fragebögen (nicht) angezeigt werden sollen. 
 
 Der Button "Ihre Umfragen" rechts oben im Online Designer führt Euch zur Survey Queue.  
 
 [[images/survey25.png]]
 
-Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst. Für alle weiteren Instrumente könnt Ihr in der Survey Queue festlegen, in welcher Reihenfolge und unter welchen Bedingungen sie angezeigt werden sollen.   
-Haben die Teilnehmenden einen Survey bearbeitet und abgeschickt, wird danach eine Übersicht über alle Surveys und ihren Status angezeigt. Wenn Ihr das nicht möchtet (in den meisten Fällen ist es nicht notwendig), dann setzt Ihr in den Survey-Queue-Einstellungen das Häkchen bei "Autostart", sodass diese Übersicht nicht angezeigt wird. Klickt Ihr am Anfang "Hide Survey Queue" an, starten die Surveys immer automatisch. Auch für Autostart müssen jedoch die von Euch in der Survey Queue festgelegten Bedingungen erfüllt sein. 
+Der erste Survey muss in der Survey Queue nicht aktiviert werden, er wird immer angezeigt. Grundsätzlich gilt, dass Ihr für den ersten Survey keine Einstellungen in der Survey Queue vornehmen müsst. Für alle weiteren Instrumente könnt Ihr in der Survey Queue festlegen, in welcher Reihenfolge und unter welchen Bedingungen sie angezeigt werden sollen. Sollen die Surveys einfach nacheinander angezeigt werden, genügt es bei "When the following survey is completed" immer den ersten Survey auszuwählen.      
+Haben die Teilnehmenden einen Survey bearbeitet und abgeschickt, wird danach eine Übersicht über alle Surveys und ihren Status angezeigt (Survey Queue, auf deutsch "Ihre Umfragen"). Da es selten notwendig ist, den Teilnehmenden die Survey Queue anzuzeigen, gibt es im Fenster der Survey Queue-Einstellungen am Anfang die Option "Hide Survey Queue". Wenn die Survey Queue für die Teilnehmenden versteckt ist, starten die Surveys immer automatisch, sodass Autostart nicht extra aktiviert werden muss. Falls Ihr Bedingungen festgelegt habt, wann Surveys angezeigt werden sollen, müssen diese aber natürlich trotzdem erfüllt sein. 
 
 # Survey Settings  
 
-Sobald Ihr “Enable” angeklickt habt, gelangt Ihr zu den “Survey
+Sobald Ihr im Online Designer ein Instrument als Survey aktiviert habt, gelangt Ihr zu den “Survey
 Settings”. Hier können alle formalen Details des Surveys wie Titel,
 Instruktionen, Begrüßungs-/ und Abschiedstext eingerichtet werden. In
 den Survey Settings wird das Layout der Internetseite eingerichtet, in
