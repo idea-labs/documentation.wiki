@@ -25,7 +25,7 @@ Auf dieser Seite erläutern wir, wie Ihr Surveys überhaupt aktivieren könnt un
 
 - [[Sprache in Surveys]]   
 - [[Zu Surveys einladen|Surveys-verschicken]] 
-- [[Tipps zur Gestaltung von Online Surveys]]: Survey Settings, Hinweise zu Abbruch, wenn bestimmte Kriterien (Einverständnis Datenschutz) nicht erfüllt sind  
+- [[Gestaltung von Surveys|Tipps-zur-Gestaltung-von-Online-Surveys]]   
 - [[Randomisierung]]  
 - [[Anonymität in Surveys]]  
 
