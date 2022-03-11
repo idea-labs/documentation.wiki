@@ -69,8 +69,8 @@ Haben die Teilnehmenden einen Survey bearbeitet und abgeschickt, wird danach ein
 
 # Survey Settings  
 
-Sobald Ihr im Online Designer ein Instrument als Survey aktiviert habt, gelangt Ihr zu den “Survey
-Settings”. Hier können alle formalen Details des Surveys wie Titel,
+Sobald Ihr im Online Designer ein Instrument als Survey aktiviert habt, gelangt Ihr zu den [“Survey
+Settings”](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#die-survey-settings). Hier können alle formalen Details des Surveys wie Titel,
 Instruktionen, Begrüßungs-/ und Abschiedstext eingerichtet werden. In
 den Survey Settings wird das Layout der Internetseite eingerichtet, in
 die Euer Survey eingebettet ist. 
