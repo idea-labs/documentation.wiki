@@ -1,5 +1,6 @@
 Auf dieser Seite sind Hinweise und Ideen versammelt, wie Surveys gestaltet werden können. Ausführlich gehen wir dabei auf die verschiedenen Möglichkeiten in den Survey Settings ein. Schaut auch immer mal wieder bei den Neuerungen in REDCap vorbei, denn auch die Gestaltungsmöglichkeiten von Surveys entwickeln sich weiter. Solange Ihr am Design des Surveys arbeitet, ist es hilfreich, den Survey immer in einem extra Fenster geöffnet zu haben. So könnt Ihr nach Änderungen das Fenster aktualisieren und Eure Änderungen überprüfen. Änderungen an den Survey Settings sind auch im Production Status jederzeit in Echtzeit möglich.   
-Testet die Darstellung Eures Fragebogens unbedingt auch auf Smartphones und Tablets, bevor Ihr den Fragebogen für Teilnehmende verfügbar macht.
+Testet die Darstellung Eures Fragebogens unbedingt auch auf Smartphones und Tablets, bevor Ihr den Fragebogen für Teilnehmende verfügbar macht. 
+Wenn der Fragebogen fertig ist und BEVOR Ihr beginnt, echte Daten zu erheben, muss das Projekt zuvor in den Production Modus überführt werden. Dabei können auch alle Records, die Ihr zuvor zum Testen erstellt habt, wieder gelöscht werden und die Record-ID startet wieder bei Eins. 
   
 
 ## Die Survey Settings  
