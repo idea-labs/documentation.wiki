@@ -1,25 +1,8 @@
 Auf dieser Seite sind Hinweise und Ideen versammelt, wie Surveys gestaltet werden können. Ausführlich gehen wir dabei auf die verschiedenen Möglichkeiten in den Survey Settings ein. Schaut auch immer mal wieder bei den Neuerungen in REDCap vorbei, denn auch die Gestaltungsmöglichkeiten von Surveys entwickeln sich weiter. Solange Ihr am Design des Surveys arbeitet, ist es hilfreich, den Survey immer in einem extra Fenster geöffnet zu haben. So könnt Ihr nach Änderungen das Fenster aktualisieren und Eure Änderungen überprüfen. Änderungen an den Survey Settings sind auch im Production Status jederzeit in Echtzeit möglich.   
+Testet die Darstellung Eures Fragebogens unbedingt auch auf Smartphones und Tablets, bevor Ihr den Fragebogen für Teilnehmende verfügbar macht.
+  
 
-## 1. Allgemeine Hinweise 
-
-### Ein oder mehrere Instrumente in einem Projekt verwenden?  
-Es ist beim Anlegen eines Surveys nicht zwingend notwendig, für jeden Fragebogen ein eigenes Instrument einzurichten. Es können auch alle Fragebögen in **einem** Instrument untergebracht werden. Die Zugehörigkeit zu einem Fragebogen/Testverfahren sollte jedoch auf jeden Fall im Variablennamen erkennbar sein. Je nachdem was man möchte (z.B. Sollen Personen zu vorherigen Instrumenten zurückkehren können?) kann es sinnvoll sein mit einem oder mit mehreren Instrumenten zu arbeiten. Die Zuordnung von Variablen zu Instrumenten lässt sich jederzeit über das [[Data Dictionary]] einfach ändern. Im folgenden die Vor- und Nachteile der Aufteilung auf ein oder mehrere Instrumente: 
-
-**Die gesamte Online-Befragung besteht aus einem Instrument:**  
-* Teilnehmende können mittels der Funktionen „Next Page/Previous Page“ die Option bekommen, auf vorherige Variablen zuzugreifen und  Informationen zu ändern oder zu ergänzen.   
-* Die Zugriffsrechte einer Rolle (d.h. bestimmter Personen die das Projekt verwalten) gelten für den gesamten Survey.  
-* Einzelne Abschnitte (Fragebögen) können nicht (aus Versehen) unterschiedlich dargestellt werden.  
-
-**Die gesamte Online-Befragung besteht aus mehreren Surveys:**     
-* Teilnehmende können nicht zu vorherigen Fragebögen zurückkehren. 
-* Einzelne Abschnitte des Survey können unterschiedlich gestaltet werden.  
-* Die Zugriffsrechte einer Rolle können für einzelne Instrumente individuell festgelegt werden.  
-* Umfangreiche Texte (Erläuterungen, etc.) zu Beginn eines Fragebogens können über die Survey Settings schöner und einfacher dargestellt werden.     
-
-### Auf Tablets und Smartphones testen  
-Testet die Darstellung Eures Fragebogens unbedingt auch auf Smartphones und Tablets, bevor Ihr den Fragebogen für Teilnehmende verfügbar macht.  
-
-## 2. Die Survey Settings  
+## Die Survey Settings  
 Im Online Designer findet Ihr in der Spalte "Survey-related options" das Feld Survey Settings für jedes Instrument, das als Survey aktiviert ist. Ist der Button nicht vorhanden, wurde das Instrument noch nicht in als Survey aktiviert. Die Survey Settings bieten vielfältige Gestaltungsmöglichkeiten für den Survey, die wichtigsten werden im folgenden erläutert. 
 
 ### Basic Survey Options
@@ -51,6 +34,7 @@ In den Survey Settings könnt Ihr dann einstellen, ob der gesamte Survey auf ein
 [[images/editsurvey2.png]]
 
 Wählt Ihr diese Einstellung, wird auch jede Matrix auf einer extra Seite angezeigt.   
+Durch Anklicken von "Hide the 'Previous Page' button" könnt Ihr verhindern, dass Teilnehmende zu bereits ausgefüllten Seiten zurückkehren. Das sollte nur aktiviert werden, wenn es tatsächlich notwendig ist. Einsatzmöglichkeiten wären z.B., wenn Datenschutzfragen beantwortet wurden oder Wissensfragen nicht mehr korrigiert werden sollen. 
 
 **Survey-specific email invitation field**  
 Hier könnt Ihr eine E-Mail-Adresse festlegen (die auch in einem anderen Instrument gespeichert sein kann), an die nur der jeweilige Survey verschickt werden soll. Angenommen, Ihr habt mehrere Fragebögen für Kinder, die an die E-Mail-Adresse der Eltern geschickt werden, aber auch einen Fragebogen, der an die Lehrkraft gehen soll. Dann wählt Ihr im Project Setup (Einstellung für alle Surveys) die E-Mail-Adresse der Eltern aus. Nur im Survey der Lehrkräfte wählt Ihr hier die Variable aus, in der die E-Mail-Adresse der Lehrkraft gespeichert ist. Bleibt das Feld frei, wird automatisch die E-Mail-Adresse aus dem Project Setup verwendet (sofern eine eingestellt ist). Auch E-Mail-Adressen, die in der Participant List gespeichert sind, werden durch die Adressen in diesem Feld überschrieben. 
@@ -73,7 +57,7 @@ Hier kann ein beliebiger Text eingegeben werden, in dem Ihr Euch z.B. für die T
 **Zusätzlich: Bestätigungs-E-Mail versenden**  
 Es kann eine E-Mail eingerichtet werden, die direkt nach dem Speichern des Surveys verschickt wird. In der E-Mail ist Piping möglich, sodass Ihr sie auch für organisatorische Zwecke (z.B. Terminbestätigung) verwenden könnt. 
 
-## 3. Hinweise zur konkreten Gestaltung
+## Weitere Hinweise zur Gestaltung
 
 ### Gestaltung von einzelnen Variablen   
 Ihr könnt Instrumente auf Variablenebene gestalten sowie dem gesamten Instrument ein Design zuweisen. **[[Variablen|Anlegen-von-Variablen]]** lassen sich durch Anklicken von "Use Rich Text Editor" vielfältig gestalten. Sinnvoll ist, dass die Gestaltungsmöglichkeiten hier eher sparsam eingesetzt werden, damit der Fragebogen nicht zu chaotisch wird.    
