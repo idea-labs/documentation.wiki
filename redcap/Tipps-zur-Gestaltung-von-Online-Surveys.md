@@ -125,7 +125,7 @@ aufzuteilen, bei der jede Frage Ihren eigenen Abschnitt bekommt.
 
 
 ### Ausfüllen einer Variable erzwingen  
-Wenn Ihr eine Variable erstellt, könnt ihr einstellen, dass diese ausgefüllt werden **muss**, indem Ihr bei "Required" "Yes" anklickt. 
+Wenn Ihr eine Variable erstellt, könnt Ihr einstellen, dass diese ausgefüllt werden **muss**, indem Ihr bei "Required" "Yes" anklickt. 
 
 [[images/editsurvey11.png]]
 
