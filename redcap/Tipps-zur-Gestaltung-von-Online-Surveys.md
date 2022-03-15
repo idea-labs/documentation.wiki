@@ -1,6 +1,6 @@
-Auf dieser Seite sind Hinweise und Ideen versammelt, wie Surveys gestaltet werden können. Ausführlich gehen wir dabei auf die verschiedenen Möglichkeiten in den Survey Settings ein. Schaut auch immer mal wieder bei den Neuerungen in REDCap vorbei, denn auch die Gestaltungsmöglichkeiten von Surveys entwickeln sich weiter. Solange Ihr am Design des Surveys arbeitet, ist es hilfreich, den Survey immer in einem extra Fenster geöffnet zu haben. So könnt Ihr nach Änderungen das Fenster aktualisieren und Eure Änderungen überprüfen. Änderungen an den Survey Settings sind auch im Production Status jederzeit in Echtzeit möglich.   
-Testet die Darstellung Eures Fragebogens unbedingt auch auf Smartphones und Tablets, bevor Ihr den Fragebogen für Teilnehmende verfügbar macht. 
-Wenn der Fragebogen fertig ist und BEVOR Ihr beginnt, echte Daten zu erheben, muss das Projekt zuvor in den Production Modus überführt werden. Dabei können auch alle Records, die Ihr zuvor zum Testen erstellt habt, wieder gelöscht werden und die Record-ID startet wieder bei Eins. 
+Hier findet Ihr Hinweise und Ideen zur Gestaltung von Surveys. Im Mittelpunkt stehen dabei die Survey Settings. Solange Ihr das Design eines Surveys bearbeitet, ist es hilfreich, den Survey immer in einem extra Fenster geöffnet zu haben. So könnt Ihr Eure Änderungen direkt überprüfen. 
+Testet die Darstellung Eures Fragebogens unbedingt auch auf Smartphones und Tablets. 
+Wenn der Fragebogen fertig ist und BEVOR Ihr beginnt, echte Daten zu erheben, muss das Projekt zuvor in den Production Modus überführt werden. So verhindert Ihr, dass Ihr durch Änderungen an Variablen versehentlich Daten löscht. Zudem können dann alle Records, die Ihr zuvor zum Testen erstellt habt, wieder gelöscht werden und die Record-ID startet wieder bei Eins. Im Gegensatz zu Änderungen an den Instrumenten sind Änderungen an den Survey Settings aber auch im Production Modus jederzeit direkt möglich.   
   
 
 ## Die Survey Settings  
@@ -8,7 +8,7 @@ Im Online Designer findet Ihr in der Spalte "Survey-related options" das Feld Su
 
 ### Basic Survey Options
 Hier könnt Ihr den Titel des Surveys eintragen, so wie er den Teilnehmenden angezeigt werden soll. Voreingestellt wird der Name des Instruments als Titel verwendet. 
-Im Feld "Survey Instructions" könnt Ihr einen Text eingeben, der den Teilnehmenden zu Beginn des Surveys angezeigt wird. Es gibt viele Möglichkeiten zur Formatierung, so können Links eingebaut oder Piping verwendet werden. Besteht Eurer Survey aus mehreren Seiten, wird dieser Text nur auf der ersten Seite angezeigt. Gibt es also Text, der immer angezeigt werden soll, müsst Ihr den als Variable (descriptiv field) einfügen. 
+Im Feld "Survey Instructions" könnt Ihr einen Text eingeben, der den Teilnehmenden zu Beginn des Surveys angezeigt wird. Besteht Eurer Survey aus mehreren Seiten, wird dieser Text nur auf der ersten Seite angezeigt. Gibt es also Text, der immer angezeigt werden soll, müsst Ihr den als Variable (z.B. Descriptiv Field) einfügen.Es gibt viele Möglichkeiten zur Formatierung des Einleitungstextes, es können Links einfügt oder Piping verwendet werden.  
 
 ### Survey Design Options
 Hier könnt Ihr dem gesamten Survey ein Layout zuzuweisen. Ihr könnt Schriftfarbe, Schriftgröße, Ansicht der Auswahlbuttons und ähnliches festlegen. Ihr könnt z.B. wählen zwischen standard und enhanced radios and checkboxes. Der Unterschied zwischen beiden Varianten ist groß, probiert aus, was Euch besser gefällt. Bei den Schrift- und Hintergrundfarben und Schriftarten könnt Ihr aus bereits vorhandenen Themen auswählen oder mit einem Klick auf "Customize" Euch das Layout komplett selbst erstellen und auch als Thema speichern, das Ihr für andere Surveys übernehmen könnt. Die Default-Einstellung sind IDeA-Blautöne. 
@@ -64,6 +64,8 @@ Es kann eine E-Mail eingerichtet werden, die direkt nach dem Speichern des Surve
 Ihr könnt Instrumente auf Variablenebene gestalten sowie dem gesamten Instrument ein Design zuweisen. **[[Variablen|Anlegen-von-Variablen]]** lassen sich durch Anklicken von "Use Rich Text Editor" vielfältig gestalten. Sinnvoll ist, dass die Gestaltungsmöglichkeiten hier eher sparsam eingesetzt werden, damit der Fragebogen nicht zu chaotisch wird.    
 
 ### Field Embedding verwenden  
+
+
 
 ### „Descriptive Text"-Felder ohne Inhalt oder mit leere Zeilen einfügen
 
