@@ -64,7 +64,7 @@ Es kann eine E-Mail eingerichtet werden, die direkt nach dem Speichern des Surve
 Ihr könnt Instrumente auf Variablenebene gestalten sowie dem gesamten Instrument ein Design zuweisen. **[[Variablen|Anlegen-von-Variablen]]** lassen sich durch Anklicken von "Use Rich Text Editor" vielfältig gestalten. Sinnvoll ist, dass die Gestaltungsmöglichkeiten hier eher sparsam eingesetzt werden, damit der Fragebogen nicht zu chaotisch wird.    
 
 ### Field Embedding verwenden  
-
+Mit [Field Embedding] könnt Ihr die lineare Struktur eines Fragebogens aufbrechen und Variablen beliebig gruppieren und anordnen. 
 
 
 ### „Descriptive Text"-Felder ohne Inhalt oder mit leere Zeilen einfügen
