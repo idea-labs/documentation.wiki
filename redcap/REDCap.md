@@ -13,25 +13,25 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - [[Tipps für eine erfolgreiche Nutzung von REDCap|Tipps-für-erfolgreiche-Nutzung]] 
  
 **Ein Projekt erstellen**  
-- [[Sprache in Surveys]]
 - [[Instrumente erstellen]]  
-- [[Anlegen von Variablen]] 
 - [[Online Designer]]
 - [[Data Dictionary]]   
+- [[Anlegen von Variablen]] 
+- [[Calculated Fields]]   
 - [[REDCap und Datenschutz]]  
 - [[User Rights und Rollen]]   
 - [[Eine Längsschnittstudie einrichten]]   
 - [[Status des Projekts: Development und Production|Development-and-Production]]  
 
-**Gestaltung von Fragebögen und Surveys** 
+**Gestaltung von Fragebögen und Surveys**   
 - [[Nutzung von Surveys (Online-Fragebogen)|Surveys]]   
-- [[Calculated Fields]]   
-- [[Field Embedding]]  
+- [[Sprache in Surveys]]  
 - [[Tipps zur Gestaltung von Online-Surveys]]  
+- [[Field Embedding]]  
 - [[Randomisierung]] 
+- [[Anonymität in Surveys|Anonymität-in-Surveys]]  
 
 **Projekte durchführen**  
-- [[Anonymität in Surveys|Anonymität-in-Surveys]]  
 - [[Daten exportieren und importieren]]   
 - [[Double Data Entry]]  
 - [[Reports erstellen]]  
