@@ -30,7 +30,7 @@ Wenn Ihr Probleme mit REDCap oder Fragen habt, könnt Ihr Euch gern an [👤 Ann
 - [[Field Embedding]]  
 - [[Randomisierung]] 
 - [[Anonymität in Surveys|Anonymität-in-Surveys]]  
-- [[Personen zur Teilnahme an Surveys einladen|Surveys-verschicken]]
+- [[Zur Teilnahme an Surveys einladen|Surveys-verschicken]]
 
 **Projekte durchführen**  
 - [[Daten exportieren und importieren]]   
