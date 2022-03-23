@@ -27,7 +27,7 @@ Automatische Nummerierung funktioniert nur bei sehr einfachen Surveys. Sobald mi
 Branching-Logik gearbeitet wird, ist die Nummerierung nicht mehr
 korrekt. Deshalb ist die Auswahlmöglichkeit "Auto numbered" deaktiviert, sobald in einem Instrument Branching Logic verwendet wird. Wählt Ihr "Custom numbered" oder ist dies voreingestellt, haben die Variablen keine Nummer, wenn das Feld "Question Number" im Field Editor leer ist. 
 
-[[images/editsurvey16.png]]  
+[[images/editsurvey17.png]]  
 
 **Abschnitte festlegen**   
 Im Online Designer könnt Ihr über das Feld „Beginn New Section" Absätze in Euren
