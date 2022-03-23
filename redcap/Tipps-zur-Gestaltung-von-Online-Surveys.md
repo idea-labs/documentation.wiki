@@ -10,8 +10,12 @@ Im Online Designer findet Ihr in der Spalte "Survey-related options" das Feld Su
 Hier könnt Ihr den Titel des Surveys eintragen, so wie er den Teilnehmenden angezeigt werden soll. Voreingestellt wird der Name des Instruments als Titel verwendet. 
 Im Feld "Survey Instructions" könnt Ihr einen Text eingeben, der den Teilnehmenden zu Beginn des Surveys angezeigt wird. Besteht Eurer Survey aus mehreren Seiten, wird dieser Text nur auf der ersten Seite angezeigt. Gibt es also Text, der immer angezeigt werden soll, müsst Ihr den als Variable (z.B. "Descriptive Text"-Feld) einfügen.Es gibt viele Möglichkeiten zur Formatierung des Einleitungstextes, es können Links einfügt oder Piping verwendet werden.  
 
+[[images/editsurvey15.png]]  
+
 ### Survey Design Options
 Hier könnt Ihr dem gesamten Survey ein Layout zuzuweisen. Ihr könnt Schriftfarbe, Schriftgröße, Ansicht der Auswahlbuttons und ähnliches festlegen. Ihr könnt z.B. wählen zwischen standard und enhanced radios and checkboxes. Der Unterschied zwischen beiden Varianten ist groß, probiert aus, was Euch besser gefällt. Bei den Schrift- und Hintergrundfarben und Schriftarten könnt Ihr aus bereits vorhandenen Themen auswählen oder mit einem Klick auf "Customize" Euch das Layout komplett selbst erstellen und auch als Thema speichern, das Ihr für andere Surveys übernehmen könnt. Die Default-Einstellung sind IDeA-Blautöne. 
+
+[[images/editsurvey16.png]]
 
 Das gewählte Design gilt für alle Variablen und den Survey-Text, überschreibt aber NICHT Formatierungen, die für einzelne Variablen erstellt wurden. Ein für ein Instrument erstelltes Design kann auch innerhalb eines Projekts für andere Instrumente übernommen werden. 
 
