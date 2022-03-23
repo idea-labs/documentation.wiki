@@ -7,8 +7,8 @@ Wenn der Fragebogen fertig ist und BEVOR Ihr beginnt, echte Daten zu erheben, mu
 Im Online Designer findet Ihr in der Spalte "Survey-related options" das Feld Survey Settings für jedes Instrument, das als Survey aktiviert ist. Ist der Button nicht vorhanden, wurde das Instrument noch nicht in als Survey aktiviert. Die Survey Settings bieten vielfältige Gestaltungsmöglichkeiten für den Survey, die wichtigsten werden im folgenden erläutert. 
 
 ### Basic Survey Options
-Hier könnt Ihr den Titel des Surveys eintragen, so wie er den Teilnehmenden angezeigt werden soll. Voreingestellt wird der Name des Instruments als Titel verwendet. 
-Im Feld "Survey Instructions" könnt Ihr einen Text eingeben, der den Teilnehmenden zu Beginn des Surveys angezeigt wird. Besteht Eurer Survey aus mehreren Seiten, wird dieser Text nur auf der ersten Seite angezeigt. Gibt es also Text, der immer angezeigt werden soll, müsst Ihr den als Variable (z.B. "Descriptive Text"-Feld) einfügen.Es gibt viele Möglichkeiten zur Formatierung des Einleitungstextes, es können Links einfügt oder Piping verwendet werden.  
+Unter "Umfragetitel" könnt Ihr den Titel des Surveys eintragen, so wie er den Teilnehmenden angezeigt werden soll. Voreingestellt wird der Name des Instruments als Titel verwendet. 
+Im Feld "Survey Instructions" könnt Ihr einen Text eingeben, der den Teilnehmenden zu Beginn des Surveys angezeigt wird. Besteht Eurer Survey aus mehreren Seiten, wird dieser Text nur auf der ersten Seite angezeigt. Gibt es also Text, der immer angezeigt werden soll, müsst Ihr den als Variable (z.B. "Descriptive Text"-Feld) einfügen. Es gibt viele Möglichkeiten zur Formatierung des Einleitungstextes, es können Links einfügt oder Piping verwendet werden.  
 
 [[images/editsurvey15.png]]  
 
