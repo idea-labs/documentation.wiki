@@ -67,8 +67,12 @@ Hier kann die URL einer Webseite eingegeben werden, zu der die Teilnehmenden aut
 **Weiterleiten zu einem Text (voreingestellt)**   
 Hier kann ein beliebiger Text eingegeben werden, in dem Ihr Euch z.B. für die Teilnahme an der Studie bedankt oder weitere Informationen zur Verfügung stellt.   
 
+[[images/editsurvey20.png]]  
+
 **Zusätzlich: Bestätigungs-E-Mail versenden**  
 Es kann eine E-Mail eingerichtet werden, die direkt nach dem Speichern des Surveys verschickt wird. In der E-Mail ist Piping möglich, sodass Ihr sie auch für organisatorische Zwecke (z.B. Terminbestätigung) verwenden könnt. 
+
+[[images/editsurvey21.png]]   
 
 ## Weitere Hinweise zur Gestaltung
 
