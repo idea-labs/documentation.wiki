@@ -2,11 +2,11 @@ Field Embedding ist eine Möglichkeit zur Gestaltung von Fragebögen durch die A
 
 ### Ohne Field Embedding  
 
-[[images/fieldembedding8.jpg]]  
+[[images/fieldembedding8.png]]  
 
 ### Mit Field Embedding  
 
-[[images/fieldembedding9.jpg]]  
+[[images/fieldembedding9.png]]  
 
 Beim Arbeiten mit Field Embedding ist es besonders empfehlenswert, den Survey die gesamte Zeit in einem extra Fenster geöffnet zu haben, um Änderungen direkt überprüfen zu können. 
 
