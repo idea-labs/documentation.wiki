@@ -1,4 +1,8 @@
-Field Embedding ist eine Möglichkeit zur Gestaltung von Fragebögen durch die Anordnung der Variablen (sowohl im Data-Entry-Form als auch im Online-Survey). Es können z.B. Fragen oder auch offene Antwortfelder neben- und / oder untereinander angeordnet werden, sodass der Fragebogen kompakter wird. Fragen, die zusammengehören, können zusammen gruppiert werden.   
+Field Embedding ist eine Möglichkeit zur Gestaltung von Fragebögen durch die Anordnung der Variablen (sowohl im Data-Entry-Form als auch im Online-Survey). Es können z.B. Fragen oder auch offene Antwortfelder neben- und / oder untereinander angeordnet werden, sodass der Fragebogen kompakter wird. Fragen, die zusammengehören, können zusammen gruppiert werden. Field Embedding ist nur für die Gestaltung von Fragebögen und Entry Forms relevant. Für die Ergebnisdarstellung, egal ob in Reports oder CSV-Dateien, spielt es keine Rolle, dort werden weiterhin nur die einzelnen Variablen dargestellt.  
+
+###Variablen "Vorname" und "Name" ohne Fieldembedding
+
+###Variablen "Vorname" und "Name" mit Fieldembedding
 
 Um eine Variable an anderer Stelle einzubetten, wird der Name der Variable in geschwungene Klammern { } gesetzt und an einer beliebigen Stelle eingefügt (Bsp. {variablename}). Eingebettete Variablen können grundsätzlich überall angezeigt werden, wo auch im fertigen Fragebogen Text zu sehen ist. In den meisten Fällen würde man als Fieldtyp "Descriptive Field" wählen und im Field Label die Variablen einbetten. Sie können aber auch an anderer Stelle eingebettet werden, etwa in Field Note, Section Header oder Choice Label.
 Eingebettete Variablen sind mit dem grünen Hinweis "Field embedded elsewhere on page" versehen. Variablen können nur an EINER Stelle im Fragebogen eingebettet werden. 
