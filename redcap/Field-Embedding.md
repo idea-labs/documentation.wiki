@@ -16,7 +16,7 @@ Ihr legt immer zuerst die einzelnen Variablen an, die später eingebettet werden
 Als nächstes legt Ihr die Variable(n) an, in die eingebettet werden soll. In den meisten Fällen würdet Ihr hier als Fieldtyp "Descriptive Field" wählen. Im Field Label könnt Ihr dann den Text oder eine Tabelle einfügen, in die die Variablen eingebettet werden sollen. Tabellen sind dabei besonders gut geeignet, um Variablen an beliebiger Stelle neben- und untereinander anzuordnen. Einzubettende Variablen werden in geschwungene Klammern { } gesetzt und an der gewünschten Stelle eingefügt (Bsp. {variablename}). 
 Eingebettete Variablen sind mit dem grünen Hinweis "Field embedded elsewhere on page" versehen. Variablen können nur an EINER Stelle im Fragebogen eingebettet werden. 
 
-[[images/fieldembedding1.png]]
+[[images/fieldembedding10.png]]
 
 Bei der Verwendung von Descriptive Fields solltet Ihr Rich Text Editor anklicken, dann stehen euch vielfältige Formatierungsmöglichkeiten zur Verfügung (z.B. Tabellen oder Aufzählungen). Beim Klicken auf < > seht Ihr den HTML-Text, mit dem Ihr ebenfalls arbeiten könnt. Durch Kopieren des HTML-Textes könnt Ihr Formatierungen auch einfach von einem Field in ein anderes übernehmen. 
 
@@ -24,8 +24,6 @@ Field Embedding funktioniert nur innerhalb eines Instruments. In einem Survey mi
 
 ## Beispiele für Field Embedding
 Die Beispiele zeigen Ausschnitte aus Fragebögen mit Field Embedding. Für weitere Beispiele und Ideen gibt es ein REDCap-Projekt zu Field Embedding. Ihr könnt Euch gern zu diesem Projekt hinzufügen lassen (schickt eine Mail an einen [✉️ Admin](mailto:redcap@idea-frankfurt.eu)) und dort Sachen ausprobieren und auch für Eure eigenen Projekte übernehmen. 
- 
-[[images/fieldembedding2.jpg]]
 
 ### Beispiel 1: Gruppierung von Variablen       
 #### Fragebogen:     
