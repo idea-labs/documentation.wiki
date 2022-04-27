@@ -13,7 +13,7 @@ Die Zufahrt ist 24 Stunden an sieben Tagen der Woche möglich, die Parkplatznutz
 
 ### Für Angestellte der Goethe-Uni: 
 Wer an der Goethe-Uni angestellt ist, kann Gäste selbständig in das  [Parkplatzbuchungssystem](https://parkplatzbuchung.uni-frankfurt.de/sessions/new) für den Campus Westend eintragen (einen Gästeparkplatz reservieren).   
-Zum Einloggen benötigt Ihr Euren persönlichen HRZ-Account bestehend aus Benutzername und Passwort. Nach dem Einloggen habt Ihr die Auswahl zwischen einer Anlieferungsbuchung oder einer Stellplatzbuchung. Die Handhabung wird Schritt für Schritt beschrieben.
+Zum Einloggen benötigt Ihr Euren persönlichen HRZ-Account bestehend aus Benutzername und Passwort. Nach dem Einloggen habt Ihr die Auswahl zwischen einer Anlieferungsbuchung oder einer Stellplatzbuchung. Die Handhabung wird Schritt für Schritt beschrieben. Als Besuchsgrund bitte "IDeA-Labore" eintragen. 
 
 ### Bitte weist Eure Gäste auf folgendes hin (siehe auch Anfahrtsbeschreibung):  
   - Die Tiefgarage kann immer eigenständig verlassen werden; nur die Einfahrt ist beschränkt.  
