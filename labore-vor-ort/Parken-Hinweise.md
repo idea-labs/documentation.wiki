@@ -1,7 +1,7 @@
 Bitte klärt bei der Terminabsprache mit den Eltern, ob sie mit dem Auto kommen. Falls ja, könnt Ihr für sie einen Parkplatz in der Tiefgarage des PEG (Max-Horkheimer-Straße) reservieren. Bitte weist die Eltern darauf hin, dass sie unbedingt diese Parkmöglichkeit nutzen sollen, da es direkt am DIPF keine Parkmöglichkeiten gibt. Auch rings um den Uni-Campus und das DIPF ist es schwierig, einen Parkplatz zu finden.     
 Die Zufahrt ist 24 Stunden an sieben Tagen der Woche möglich, die Parkplatznutzung muss jedoch angemeldet sein.  
 
-### Ablauf
+### Für Angestellte des DIPF
   - Mindestens 24 Stunden bevor die Eltern kommen, müsst Ihr sie bei der Parkplatzverwaltung der Goethe-Uni anmelden. Die Emailadresse erhaltet Ihr von einem Mitglied des Laborteams.  
   - Schreibt in Eurer Mail, dass Ihr einen (oder mehrere) der für die IDeA-Labore reservierten Parkplätze nutzen wollt.     
   - Nennt in Eurer E-Mail das Auto-Kennzeichen und das Datum, an dem die Eltern kommen. Die Uhrzeit ist nicht notwendig.   
