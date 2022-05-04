@@ -64,30 +64,24 @@ Ihr könnt über den individuellen Link den Initial Survey von Personen auch sel
 [[images/survey10.png]]
 
 **1. Einstellungen für die E-Mail (linke Seite)**  
-Auf der linken Seite des E-Mail-Fensters sind die Grundeinstellungen
-aufgeführt, die den Inhalt der E-Mail betreffen. Folgende Einstellungen sind möglich:   
+Auf der linken Seite des E-Mail-Fensters sind die Grundeinstellungen aufgeführt, die den Inhalt der E-Mail betreffen. Folgende Einstellungen sind möglich:   
 - Zeitpunkt festlegen: Einladungen können sofort oder zu einem festgelegten späteren Zeitpunkt verschickt werden.   
 - Reminder: Zeitpunkt und Häufigkeit von Erinnerungsmails kann festgelegt werden  
-- E-Mail: Ihr könnt eine Absende-Adresse auswählen, entweder ein User des Projekts oder eine weitere, mit Eurem Account assoziierte E-Mail-Adresse. Desweiteren könnt Ihr den Titel und natürlich den Text der Einladungs-E-Mail festlegen. Die Links zum Fragebogen sollten so übernommen werden.   
+- E-Mail: Ihr könnt eine Absende-Adresse auswählen, entweder ein User des Projekts oder eine weitere, mit Eurem Account assoziierte E-Mail-Adresse. Des Weiteren könnt Ihr den Titel und natürlich den Text der Einladungs-E-Mail festlegen. Die Links zum Fragebogen sollten so übernommen werden. **Ganz wichtig:** Die Absende-Adresse muss auf `@dipf.de` oder `@idea-frankfurt.eu` enden, ansonsten wird die Wahrscheinlichkeit stark erhöht, dass die E-Mails fälschlicherweise als Spam eingestuft werden.
 
 
 **2. Auswahl Teilnehmende (rechte Seite)**  
-Auf der rechten Seite ist
-die Teilnahmeliste dargestellt. Dort könnt Ihr auswählen, an wen das
-Survey gesendet werden soll. Sollten Teilnehmende in der Liste nicht aufgeführt werden, liegt das daran, dass Ihr einen Survey **nach** dem Initial Survey ausgewählt habt, die Person den Initial Survey aber noch nicht ausgefüllt hat. In diesem Fall müsst Ihr die Einladungsmail für diese Personen extra für den Initial Survey erstellen und in der Survey Queue zusätzlich den entsprechenden Survey aktivieren, der eigentlich ausgefüllt werden soll. 
+Auf der rechten Seite ist die Teilnahmeliste dargestellt. Dort könnt Ihr auswählen, an wen das Survey gesendet werden soll. Sollten Teilnehmende in der Liste nicht aufgeführt werden, liegt das daran, dass Ihr einen Survey **nach** dem Initial Survey ausgewählt habt, die Person den Initial Survey aber noch nicht ausgefüllt hat. In diesem Fall müsst Ihr die Einladungsmail für diese Personen extra für den Initial Survey erstellen und in der Survey Queue zusätzlich den entsprechenden Survey aktivieren, der eigentlich ausgefüllt werden soll. 
 
 **3. Einladungs-E-Mail versenden**  
-Sobald Ihr mit allen Einstellungen einverstanden seid, klickt unten
-rechts auf “Send Invitations”. Auch wenn die E-Mail für einen späteren Zeitpunkt terminiert ist, klickt Ihr auf "Send". E-Mails, die zu einem späteren Zeitpunkt versendet werden sollen, werden im "Survey Invitation Log" (auf der Seite Survey Distribution Tools) angezeigt und können dort auch vor dem Versenden wieder gelöscht werden. 
+Sobald Ihr mit allen Einstellungen einverstanden seid, klickt unten rechts auf “Send Invitations”. Auch wenn die E-Mail für einen späteren Zeitpunkt terminiert ist, klickt Ihr auf "Send". E-Mails, die zu einem späteren Zeitpunkt versendet werden sollen, werden im "Survey Invitation Log" (auf der Seite Survey Distribution Tools) angezeigt und können dort auch vor dem Versenden wieder gelöscht werden. 
 
 
 
 # Hinweise zu Online-Surveys  
 ## Ein E-Mail-Feld zuweisen
 
-E-Mail-Adressen können auch direkt in einem Record gespeichert werden (durch die Versuchsperson oder die Versuchsleitung eingegeben). Die Participant List kann dann mit diesen E-Mail-Adressen verknüpft werden. Die Einladungen mit dem Link zum Survey werden dann direkt an die
-E-Mail-Adressen verschickt, die von den teilnehmenden Personen angegeben worden
-sind. 
+E-Mail-Adressen können auch direkt in einem Record gespeichert werden (durch die Versuchsperson oder die Versuchsleitung eingegeben). Die Participant List kann dann mit diesen E-Mail-Adressen verknüpft werden. Die Einladungen mit dem Link zum Survey werden dann direkt an die E-Mail-Adressen verschickt, die von den teilnehmenden Personen angegeben worden sind. 
 
 Auf diese Weise könnt Ihr z.B. eine längsschnittliche Studie mit einem Public Survey Link starten, von den Versuchspersonen die E-Mail-Adresse eintragen lassen und zu weiteren Zeitpunkten Surveys an diese E-Mail-Adresse verschicken. 
 
@@ -95,15 +89,13 @@ Es empfiehlt sich, alle personenbezogenen Daten, die nur für die Erhebungsphase
 
 **1. Beim Anlegen der Variable**  
 
-Sofern Ihr es noch nicht gemacht habt, legt Ihr eine Variable an, unter der die E-Mail-Adresse
-der Versuchsperson gespeichert wird. Aktiviert dann auf der rechten Seite unter "Validation" das Feld “E-Mail”.
+Sofern Ihr es noch nicht gemacht habt, legt Ihr eine Variable an, unter der die E-Mail-Adresse der Versuchsperson gespeichert wird. Aktiviert dann auf der rechten Seite unter "Validation" das Feld “E-Mail”.
 
 
 [[images/survey5.png]]
 
 **2. Aktivierung der E-Mail-Variable im Project Setup**  
-Aktiviert im Project Setup unter dem Punkt “Enable optional modules and
-customizations” die Auswahl “Designate an email field for communications (including survey invitations and alerts)”.
+Aktiviert im Project Setup unter dem Punkt “Enable optional modules and customizations” die Auswahl “Designate an email field for communications (including survey invitations and alerts)”.
 
 
 [[images/survey6.png]]
@@ -112,12 +104,8 @@ Im neuen Fenster werden dann alle Variablen angezeigt, die die Validation "E-Mai
 
 
 
-
 ## Automatisiertes Verschicken von Surveys
-In einigen Fällen kann es den Ablauf einer Studie vereinfachen, das
-Versenden eines Online-Surveys zu automatisieren. Hierzu kann das
-Versenden der Einladung automatisch erfolgen, sobald selbst gewählte
-Bedingungen erfüllt sind.
+In einigen Fällen kann es den Ablauf einer Studie vereinfachen, das Versenden eines Online-Surveys zu automatisieren. Hierzu kann das Versenden der Einladung automatisch erfolgen, sobald selbst gewählte Bedingungen erfüllt sind.
 
 Beispiele:
 
@@ -128,21 +116,17 @@ Beispiele:
     Informationen vollständig sind. Die Bedingung lautet: Instrument
     “Persönliche Informationen” komplett = ja.
 
-Die Schnittstelle zum Einrichten automatisierter Einladungen findet Ihr im
-Online Designer unter “+Automated Invitations”.
+Die Schnittstelle zum Einrichten automatisierter Einladungen findet Ihr im Online Designer unter “+Automated Invitations”.
 
 
 [[images/survey16.png]]
 
-Die Bedingungen, unter denen das Online-Survey verschickt werden, können
-im Interface “Step 2: Conditions” des Online-Designers definiert werden.
+Die Bedingungen, unter denen das Online-Survey verschickt werden, können im Interface “Step 2: Conditions” des Online-Designers definiert werden.
 
 
 [[images/survey17.png]]
 
-**Hinweis:** Die Einladung wird in dem Moment verschickt, in dem das
-Instrument gespeichert, also “save” angeklickt wird. Der
-Speicherungsprozess dauert in diesem Fall etwas länger (ca.30 Sekunden).
+**Hinweis:** Die Einladung wird in dem Moment verschickt, in dem das Instrument gespeichert, also “save” angeklickt wird. Der Speicherungsprozess dauert in diesem Fall etwas länger (ca.30 Sekunden).
 
 ## Erneute Bearbeitung von gespeicherten Surveys durch Teilnehmende
 Manchmal kann es notwendig sein, dass Teilnehmende einen bereits gespeicherten Survey später weiter oder erneut bearbeiten. Das lässt sich mit der Funktion **"Save and Return Later"** in den Survey Settings (Link) ermöglichen. Damit es überhaupt möglich ist, Teilnehmenden einen bereits ausgefüllten Survey erneut zuzuschicken, **muss** diese Funktion aktiviert werden und das Häkchen muss bei "Allow respondents to return and modify completed responses" gesetzt werden. Es ist jedoch möglich, diese Funktion auch erst zu aktivieren, wenn der Survey bereits bearbeitet wurde. 
@@ -150,7 +134,7 @@ Manchmal kann es notwendig sein, dass Teilnehmende einen bereits gespeicherten S
 [[images/survey23.png]]  
 
 **Einsatzmöglichkeiten**
- - Die Bearbeitung des Fragebogens kann unterbrochen und später fortgesetzt werden. Das ist möglicherweise bei langen Surveys hilfreich. Die Versuchspersonen können den Link zu ihrem Fragebogen speichern oder ihn sich per E-Mail zuschicken lassen.  
+- Die Bearbeitung des Fragebogens kann unterbrochen und später fortgesetzt werden. Das ist möglicherweise bei langen Surveys hilfreich. Die Versuchspersonen können den Link zu ihrem Fragebogen speichern oder ihn sich per E-Mail zuschicken lassen.  
 - Personen können einen vor beliebig langer Zeit ausgefüllten Fragebogen später überarbeiten. Das ist vor allem für organisatorische Zwecke hilfreich. Teilnehmende können so z.B. regelmäßig ihre persönlichen Angaben überprüfen und gegebenenfalls ändern. In diesem Fall würdet Ihr einfach in regelmäßigen Abständen den Link zum Fragebogen erneut zuschicken. 
 
 Im zweiten Fall ist es sinnvoll, das "Save and Return Later"-Feld zu verbergen, da die Teilnehmenden ihren Link ja sowieso immer wieder zugeschickt bekommen. Dafür gibt es ein externes Modul, das leicht zu aktivieren ist. Ihr geht unter "Applications" auf "Externale Module"(Link) und klickt auf das grüne Feld "Enable a Module".
@@ -162,8 +146,3 @@ In der Liste der verfügbaren Module sucht Ihr nach "Hide Save & Return Button" 
 **Wichtig:** Bei Verwendung dieses Moduls darf die Funktion "Save and Return Later" **nicht** in Verbindung mit einem Return-Code verwendet werden, da bei Deaktivierung des Save-and-Return-Later-Buttons die Teilnehmenden keinen Return-Code erhalten.
 
 Zu beachten ist weiterhin, dass der Link zum Fragebogen, den Ihr in gewissen Abständen verschickt, den Zugriff auf Daten ermöglicht, die beim ersten Mal eingegeben wurden. Deshalb sollte sichergestellt werden, dass jede Person ihren eigenen Link erhält (erfolgt bei der Zusendung über REDCap automatisch) und diesen Link nicht an Dritte weitergibt. Letztlich müsst Ihr aber selbst entscheiden, wie kritisch die Informationen des Surveys sind. 
-
-
-
-
-
