@@ -10,7 +10,7 @@ Mit diesem externen Modul lassen sich (fast) alle Meldungen des Systems überset
 - Fehler in den Übersetzungen sofort zu korrigieren 
 - Meldungen in einer anderen Sprache als Deutsch oder Englisch anzeigen zu lassen
 
-Zum Modul gelangt Ihr in der rechten Spalte unter "Applications" über "External Moduls". Hier klickt Ihr neben dem Modul "Language Editor" auf "Configure". 
+Zum Modul gelangt Ihr in der rechten Spalte unter "External Moduls" durch Klicken auf "Manage". Dann seht Ihr die für Euch verfügbaren externen Module. Klick im Modul "Language Editor" auf "Configure". 
 
 [[images/sprache2.png]]
 
