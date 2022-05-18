@@ -2,8 +2,6 @@ Ab sofort besteht die Möglichkeit in Surveys für alle systemseitigen Meldungen
 
 [[images/sprache1.png]]
 
-Solltet Ihr in den deutschen Meldungen Fehler entdecken oder fehlen Euch Übersetzungen (in Surveys), bitten wir um eine kurze Mitteilung mit ID der Meldung (✉️ [annett.wilde@dipf.de](mailto:annett.wilde@dipf.de)). Die Änderungen können dann beim nächsten Update aktiviert werden. Wenn Ihr direkt Änderungen in den Spracheinstellungen vornehmen wollt, könnt Ihr das externe Modul "Language Editor" nutzen. 
-
 ## Das externe Modul "Language Editor"
 
 Mit diesem externen Modul lassen sich (fast) alle Meldungen des Systems übersetzen. Ihr könnt es nutzen um:   
@@ -20,7 +18,7 @@ Zum Modul gelangt Ihr in der rechten Spalte unter "Applications" über "External
 
 Das Modul ist einfach zu bedienen: Ihr gebt die ID Eurer Meldung ein sowie Eure Übersetzung. Mit dem Plus-Zeichen könnt Ihr weitere Übersetzungen hinzufügen, mit dem Minus Übersetzungen löschen. 
 
-Um eine Meldung bearbeiten zu können, benötigt Ihr die ID dieser Meldung (z.B. survey_04). Die ID könnt Ihr herausfinden, indem Ihr den Text oder einen Teil des Texts der Meldung im Suchfeld des Language Editors eingebt. Alternativ könnt Ihr für die Suche auch unsere [📄 Excel-Übersichtsdatei](https://cloud.dipf.de/s/tcRnzbiEMaTXZDe) zu IDs und ihren Übersetzungen nutzen.
+Um eine Meldung bearbeiten zu können, benötigt Ihr die ID dieser Meldung (z.B. survey_04). Die ID könnt Ihr herausfinden, indem Ihr den Text oder einen Teil des Texts der Meldung im Suchfeld des Language Editors eingebt. 
  
 Wichtig ist, jede Übersetzung auch auszuprobieren, da sie im Kontext des Surveys möglicherweise anders wirkt als im Language Editor. Zudem bestehen Meldungen häufig aus mehreren IDs, hier solltet Ihr überprüfen, ob auch alles zusammenpasst. 
 
