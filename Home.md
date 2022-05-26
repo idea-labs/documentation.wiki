@@ -30,16 +30,16 @@ Die GitHub-Vorschau fügt den relativen "a href"-Links noch ein "Home" hinzu (z.
 
 
 ## Kontakt   
-Wenn Ihr ein Angebot der IDeA-Labore nutzen wollt (egal ob Ihr REDCap oder die Laborräume nutzen oder nur etwas ausleihen wollt) wendet Euch an [👤 Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde).
+Wenn Ihr ein Angebot der IDeA-Labore nutzen wollt (egal ob Ihr REDCap oder die Laborräume nutzen oder nur etwas ausleihen wollt) wendet Euch an [👤 Annett Wilde](https://www.idea-frankfurt.eu/de/mitarbeiter/wilde).
 
 
 ## Das Laborteam
 
-Unsere Kontaktdaten findet Ihr auf der [🔗 IDeA-Homepage](http://www.idea-frankfurt.eu/de/labore):
+Unsere Kontaktdaten findet Ihr auf der [🔗 IDeA-Homepage](https://www.idea-frankfurt.eu/de/labore):
 
-- [Björn Rump](http://www.idea-frankfurt.eu/de/mitarbeiter/rump), Leitung 
-- [Sebastian Korinth](http://www.idea-frankfurt.eu/de/mitarbeiter/korinth), Unterstützung neuro-kognitive Methoden
-- [Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde), Koordination
-- [Filip Marinkovic](http://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic), Technische Assistenz
-- [Aamir Sajjad](http://www.idea-frankfurt.eu/de/mitarbeiter/sajjad), Softwareentwicklung
+- [Björn Rump](https://www.idea-frankfurt.eu/de/mitarbeiter/rump), Leitung 
+- [Sebastian Korinth](https://www.idea-frankfurt.eu/de/mitarbeiter/korinth), Unterstützung neuro-kognitive Methoden
+- [Annett Wilde](https://www.idea-frankfurt.eu/de/mitarbeiter/wilde), Koordination
+- [Filip Marinkovic](https://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic), Technische Assistenz
+- [Aamir Sajjad](https://www.idea-frankfurt.eu/de/mitarbeiter/sajjad), Softwareentwicklung
 

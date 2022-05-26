@@ -61,4 +61,4 @@ Die experimentellen Rohdaten, um die es auf dieser Wikiseite geht, sind in den m
 
 <!-- To do: Sebastian fügt hier eventuell noch einen Link auf ein R-Guide ein, mit dem man das ebenfalls gut machen kann. -->
 
-Wenn ihr zu irgendetwas auf dieser Wikiseite Fragen habt, wendet euch einfach an [👤 Björn Rump](http://www.idea-frankfurt.eu/de/mitarbeiter/rump).
+Wenn ihr zu irgendetwas auf dieser Wikiseite Fragen habt, wendet euch einfach an [👤 Björn Rump](https://www.idea-frankfurt.eu/de/mitarbeiter/rump).
