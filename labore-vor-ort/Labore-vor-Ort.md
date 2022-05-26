@@ -5,7 +5,7 @@ Die Dokumente in Nextcloud (das sind die Links mit 📄-Icon) könnt ihr gerne h
 
 
 **Allgemeines:**  
-*  [[Hinweise zum Raumbuchungssystem Booked|Booked]]
+*  [[Hinweise zum Raumbuchungssystem LibreBooking|LibreBooking]]
 *  [[Betreuungsbereich (zurzeit nicht nutzbar)|Betreuungsbereich]]   
 *  [[Laborleihschlüssel]]   
 *  [[Empfang von Versuchspersonen|Empfang-von-Versuchspersonen]]  

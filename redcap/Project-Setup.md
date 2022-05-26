@@ -11,7 +11,7 @@ Wenn Ihr ein neues Projekt erstellt habt, wählt ihr aus den Reitern oben "Proje
 **Enable optional modules and customizations:** Hier könnt Ihr verschiedene Dinge einstellen, die das Arbeiten mit REDCap und den Überblick über eure Daten erleichtern. Einige nützliche Tricks stellen wir weiter unten vor. 
 
 **Setup project bookmarks:** Hier können verschiedene Verweise zu Seiten im Internet auf der linken Seite angezeigt werden. Im IDeA-Template sind bereits drei Links enthalten: 
-- zu unserem Raumbuchungssystem [Booked](http://booked.idea-frankfurt.eu) 
+- zu unserem Raumbuchungssystem [LibreBooking](http://librebooking.idea-frankfurt.eu) 
 - zum Wiki der IDeA-Labore
 - sowie [Hinweise zum Zitieren von REDCap in Publikationen](https://projectredcap.org/resources/citations/)
 

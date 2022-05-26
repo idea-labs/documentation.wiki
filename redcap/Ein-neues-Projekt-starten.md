@@ -4,7 +4,7 @@ Das zentrale Element von REDCap sind Projekte. Jede Befragung und jede Studie bi
 - Beispiele für Instrumente und Variablen (die Ihr beliebig verändern und weiter bearbeiten oder auch löschen könnt)
 - ein Beispielreport
 - Verschiedene Rollen für User
-- nützliche Bookmarks (zum Wiki, zum Zitieren, zu Booked)
+- nützliche Bookmarks (zum Wiki, zum Zitieren, zu LibreBooking)
 
 
 Unter "My Projects" seht Ihr alle Projekte, die ihr selbst neu gestartet habt oder zu denen Euch jemand hinzugefügt hat. Durch Klicken auf den Projektnamen gelangt Ihr in das Projekt.
