@@ -26,7 +26,7 @@ paar Tipps.
 Navigiert wird in LibreBooking über die Reiter „Übersicht“, „Mein Benutzerkonto“ und
 „Terminplan“ neben dem LibreBooking-Logo oben links. (booked1)
 
-[[images/booked1.png]]
+[[images/librebooking1.png]]
 
 
 
@@ -48,7 +48,7 @@ zum Beispiel:
 Euer Passwort wird vom Laborteam eingerichtet, weshalb Ihr
 dieses nicht ändern könnt. (booked2)
 
-[[images/booked2.png]]
+[[images/librebooking2.png]]
 
 
 ### 4. Terminplan
@@ -56,7 +56,7 @@ dieses nicht ändern könnt. (booked2)
 Der „Terminplan“ ist beim Arbeiten mit LibreBooking der wichtigste Reiter, da Ihr
 dort die Buchungsübersicht findet. (booked3)
 
-[[images/booked3.png]]
+[[images/librebooking3.png]]
 
 
 Unter „Terminplan“ findet Ihr:
@@ -86,7 +86,7 @@ Auswahlfeld „Kalender ändern“ in der Mitte ermöglicht die Ansicht
 einzelner Räume oder Raumgruppen (z.B. die Darstellung aller
 Verhaltenslabore). (booked4)
 
-[[images/booked4.png]]
+[[images/librebooking4.png]]
 
 
 **Tipp:** Die Monatsansicht ist in der Regel völlig ausreichend. Achtet darauf, dass die Woche manchmal mit Sonntag und nicht mit Montag beginnt. 
@@ -112,7 +112,7 @@ detaillierte Informationen abzufragen. Es reicht aber auch, mit dem
 Cursor auf den Eintrag zu gehen; dadurch öffnet sich ein kleines Fenster
 mit den Buchungsdetails. (booked6)
 
-[[images/booked6.png]]
+[[images/librebooking6.png]]
 
 
 **Wichtig:** Die Buchungseinträge anderer Labornutzer*innen
@@ -126,7 +126,7 @@ Um eine Reservierung zu bearbeiten oder zu stornieren, klickt auf den
 entsprechenden Termin. Im Auswahlmenü oben/unten rechts unter dem Punkt
 „Mehr“ wählt Ihr den Punkt „Löschen“, um den Termin zu stornieren. (booked7)
 
-[[images/booked7.png]]
+[[images/librebooking7.png]]
 
 **Anmerkung:** Sollten Termine im Vorfeld abgesagt werden, hilft es uns, wenn Ihr sie wieder löscht. Wahrgenommene Termine müssen nach Abschluss nicht
 wieder herausgenommen werden.
