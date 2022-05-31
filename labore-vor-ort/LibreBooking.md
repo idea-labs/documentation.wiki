@@ -24,7 +24,7 @@ wir Euch hier nur eine Übersicht der wichtigsten Funktionen sowie ein
 paar Tipps. 
   
 Navigiert wird in LibreBooking über die Reiter „Übersicht“, „Mein Benutzerkonto“ und
-„Terminplan“ neben dem LibreBooking-Logo oben links. (booked1)
+„Terminplan“ neben dem LibreBooking-Logo oben links. 
 
 [[images/librebooking1.png]]
 
@@ -46,7 +46,7 @@ zum Beispiel:
 -   Eure Startseite festlegen
 
 Euer Passwort wird vom Laborteam eingerichtet, weshalb Ihr
-dieses nicht ändern könnt. (booked2)
+dieses nicht ändern könnt. 
 
 [[images/librebooking2.png]]
 
@@ -54,7 +54,7 @@ dieses nicht ändern könnt. (booked2)
 ### 4. Terminplan
 
 Der „Terminplan“ ist beim Arbeiten mit LibreBooking der wichtigste Reiter, da Ihr
-dort die Buchungsübersicht findet. (booked3)
+dort die Buchungsübersicht findet. 
 
 [[images/librebooking3.png]]
 
@@ -84,7 +84,7 @@ Auf der rechten Seite könnt Ihr zwischen den Ansichtsoptionen „Monat“,
 Blättern durch den Kalender in der jeweils gewählten Ansicht. Das
 Auswahlfeld „Kalender ändern“ in der Mitte ermöglicht die Ansicht
 einzelner Räume oder Raumgruppen (z.B. die Darstellung aller
-Verhaltenslabore). (booked4)
+Verhaltenslabore). 
 
 [[images/librebooking4.png]]
 
@@ -100,7 +100,7 @@ auf „Reservierung anlegen“ klicken könnt. Tragt jetzt den Testzeitraum und 
 Daten eintragen (Namen der Versuchspersonen, ob ein Parkplatz gebucht wurde etc.). All diese Informationen können nur innerhalb Eures Projektes gesehen werden. 
 
 Sinnvoll ist es, die Räume mit einer Pufferzeit vor und nach der
-eigentlichen Testung zu buchen. (booked5)
+eigentlichen Testung zu buchen. 
 
 [[images/booked5.png]]
 
@@ -110,7 +110,7 @@ eigentlichen Testung zu buchen. (booked5)
 Generell könnt Ihr auf alle eingetragenen Buchungen klicken, um
 detaillierte Informationen abzufragen. Es reicht aber auch, mit dem
 Cursor auf den Eintrag zu gehen; dadurch öffnet sich ein kleines Fenster
-mit den Buchungsdetails. (booked6)
+mit den Buchungsdetails. 
 
 [[images/librebooking6.png]]
 
@@ -124,7 +124,7 @@ eines Projekts mit dem gleichen Account angezeigt.
 
 Um eine Reservierung zu bearbeiten oder zu stornieren, klickt auf den
 entsprechenden Termin. Im Auswahlmenü oben/unten rechts unter dem Punkt
-„Mehr“ wählt Ihr den Punkt „Löschen“, um den Termin zu stornieren. (booked7)
+„Mehr“ wählt Ihr den Punkt „Löschen“, um den Termin zu stornieren. 
 
 [[images/librebooking7.png]]
 
