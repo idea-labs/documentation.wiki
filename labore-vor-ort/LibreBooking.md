@@ -24,7 +24,7 @@ wir Euch hier nur eine Übersicht der wichtigsten Funktionen sowie ein
 paar Tipps. 
   
 Navigiert wird in LibreBooking über die Reiter „Übersicht“, „Mein Benutzerkonto“ und
-„Terminplan“ neben dem LibreBooking-Logo oben links.
+„Terminplan“ neben dem LibreBooking-Logo oben links. (booked1)
 
 [[images/booked1.png]]
 
@@ -45,8 +45,8 @@ zum Beispiel:
 
 -   Eure Startseite festlegen
 
-Euer Passwort wird in der Regel vom Laborteam eingerichtet, weshalb Ihr
-dieses nicht ändern könnt.
+Euer Passwort wird vom Laborteam eingerichtet, weshalb Ihr
+dieses nicht ändern könnt. (booked2)
 
 [[images/booked2.png]]
 
@@ -54,12 +54,12 @@ dieses nicht ändern könnt.
 ### 4. Terminplan
 
 Der „Terminplan“ ist beim Arbeiten mit LibreBooking der wichtigste Reiter, da Ihr
-dort die Buchungsübersicht findet.
+dort die Buchungsübersicht findet. (booked3)
 
 [[images/booked3.png]]
 
 
-Unter „Schedule“ findet Ihr:
+Unter „Terminplan“ findet Ihr:
 
 -   **„Mein Kalender“:** Der Kalender gibt Euch einen Überblick zu allen
     anstehenden Raumreservierungen, die von Euch vollzogen worden sind.
@@ -68,8 +68,7 @@ Unter „Schedule“ findet Ihr:
 
 -   **„Ressourcen Kalendar“** gibt Euch eine Übersicht zu allen
     Reservierungen der IDeA-Labore. Es werden also auch die
-    Reservierungen anderer Personen angezeigt (sofern Euer Projekt für
-    diese Räume freigeschaltet ist).
+    Reservierungen anderer Personen angezeigt.
 
 -   **„Buchungen“** erlaubt einen detaillierten Einblick in das
     Buchungssystem, das werdet Ihr aber sicher nicht brauchen.
@@ -85,12 +84,12 @@ Auf der rechten Seite könnt Ihr zwischen den Ansichtsoptionen „Monat“,
 Blättern durch den Kalender in der jeweils gewählten Ansicht. Das
 Auswahlfeld „Kalender ändern“ in der Mitte ermöglicht die Ansicht
 einzelner Räume oder Raumgruppen (z.B. die Darstellung aller
-Verhaltenslabore).
+Verhaltenslabore). (booked4)
 
 [[images/booked4.png]]
 
 
-**Tipp:** Die Monatsansicht ist in der Regel völlig ausreichend.
+**Tipp:** Die Monatsansicht ist in der Regel völlig ausreichend. Achtet darauf, dass die Woche manchmal mit Sonntag und nicht mit Montag beginnt. 
 
 ### 6. Einen Raum buchen
 
@@ -101,7 +100,7 @@ auf „Reservierung anlegen“ klicken könnt. Tragt jetzt den Testzeitraum und 
 Daten eintragen (Namen der Versuchspersonen, ob ein Parkplatz gebucht wurde etc.). All diese Informationen können nur innerhalb Eures Projektes gesehen werden. 
 
 Sinnvoll ist es, die Räume mit einer Pufferzeit vor und nach der
-eigentlichen Testung zu buchen (mindestens eine halbe Stunde). 
+eigentlichen Testung zu buchen. (booked5)
 
 [[images/booked5.png]]
 
@@ -111,7 +110,7 @@ eigentlichen Testung zu buchen (mindestens eine halbe Stunde).
 Generell könnt Ihr auf alle eingetragenen Buchungen klicken, um
 detaillierte Informationen abzufragen. Es reicht aber auch, mit dem
 Cursor auf den Eintrag zu gehen; dadurch öffnet sich ein kleines Fenster
-mit den Buchungsdetails.
+mit den Buchungsdetails. (booked6)
 
 [[images/booked6.png]]
 
@@ -125,7 +124,7 @@ eines Projekts mit dem gleichen Account angezeigt.
 
 Um eine Reservierung zu bearbeiten oder zu stornieren, klickt auf den
 entsprechenden Termin. Im Auswahlmenü oben/unten rechts unter dem Punkt
-„Mehr“ wählt Ihr den Punkt „Löschen“, um den Termin zu stornieren.
+„Mehr“ wählt Ihr den Punkt „Löschen“, um den Termin zu stornieren. (booked7)
 
 [[images/booked7.png]]
 
