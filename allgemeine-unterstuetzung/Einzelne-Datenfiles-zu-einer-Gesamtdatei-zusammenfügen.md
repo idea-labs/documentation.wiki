@@ -52,7 +52,7 @@ In dieser neu erstellten Gesamtdatei `MERGED.csv` sind die einzelnen CSV-Dateien
 
 ### R Skripte zum Mergen von Einzeldateien
 
-Sollen alle weitergehenden Analysen ohnehin mir der statistischen Programmierumgebung [R](https://www.r-project.org/) durchgeführt werden, ist es am einfachsten, den Import und das Mergen von Einzeldateien mit einem kleinen R-Skript durchzuführen. Aus dem hier verlinkten [GitHub Repo] (https://github.com/SPKorinth/exampleMergeDataWithR) kann ein [Beispiel-Skript](https://github.com/SPKorinth/exampleMergeDataWithR/blob/main/mergeWithRexample.R) heruntergeladen werden. Weiterhin enthält das Repo einen Ordner mit zufällig generierten CSV-Dateien, mit denen das Skript ausprobiert werden kann.
+Sollen alle weitergehenden Analysen ohnehin mir der statistischen Programmierumgebung [R](https://www.r-project.org/) durchgeführt werden, ist es am einfachsten, den Import und das Mergen von Einzeldateien mit einem kleinen R-Skript durchzuführen. Aus dem hier verlinkten [GitHub Repo](https://github.com/SPKorinth/exampleMergeDataWithR) kann ein [Beispiel-Skript](https://github.com/SPKorinth/exampleMergeDataWithR/blob/main/mergeWithRexample.R) heruntergeladen werden. Weiterhin enthält das Repo einen Ordner mit zufällig generierten CSV-Dateien, mit denen das Skript ausprobiert werden kann.
 
 
 ## Weitere Hinweise
