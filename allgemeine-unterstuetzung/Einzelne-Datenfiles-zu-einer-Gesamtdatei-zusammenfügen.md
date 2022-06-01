@@ -50,6 +50,10 @@ Dieser letzte Befehl erstellt eine Datei namens `MERGED.csv`, die (wegen des `..
 
 In dieser neu erstellten Gesamtdatei `MERGED.csv` sind die einzelnen CSV-Dateien einfach hintereinander "geklebt", wodurch auch alle Spaltenüberschriften mit in der neuen Datei gelandet sind. Die überschüssigen Überschriften kann aber sehr leicht entfernen: Hierzu benutzt man einfach die Sortierfunktion von Excel und sortiert alle Daten in die Reihenfolge, in der sie sowieso sein sollten (normalerweise ist das "VP-ID > Trial Nr"). Danach sind alle Spaltenüberschriften zusammen in einem Block, sodass man die überschüssigen Zeilen mit Spaltenüberschriften als Ganzes löschen kann.
 
+### R Skripte zum Mergen von Einzeldateien
+
+Sollen alle weitergehenden Analysen ohnehin mir der statistischen Programmierumgebung [R](https://www.r-project.org/) durchgeführt werden, ist es am einfachsten, den Import und das Mergen von Einzeldateien mit einem kleinen R-Skript durchzuführen. Aus dem hier verlinkten [GitHub Repo] (https://github.com/SPKorinth/exampleMergeDataWithR) kann ein [Beispiel-Skript](https://github.com/SPKorinth/exampleMergeDataWithR/blob/main/mergeWithRexample.R) heruntergeladen werden. Weiterhin enthält das Repo einen Ordner mit zufällig generierten CSV-Dateien, mit denen das Skript ausprobiert werden kann.
+
 
 ## Weitere Hinweise
 
