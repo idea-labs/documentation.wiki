@@ -55,14 +55,14 @@ In dieser neu erstellten Gesamtdatei `MERGED.csv` sind die einzelnen CSV-Dateien
 Sollen alle weitergehenden Analysen ohnehin mir der statistischen Programmierumgebung [R](https://www.r-project.org/) durchgeführt werden, ist es am einfachsten, den Import und das Mergen von Einzeldateien mit einem kleinen R-Skript durchzuführen. Aus dem hier verlinkten [GitHub Repo](https://github.com/SPKorinth/exampleMergeDataWithR) kann ein [Beispiel-Skript](https://github.com/SPKorinth/exampleMergeDataWithR/blob/main/mergeWithRexample.R) heruntergeladen werden. Weiterhin enthält das Repo einen Ordner mit zufällig generierten CSV-Dateien, mit denen das Skript ausprobiert werden kann.
 
 
-## Weitere Hinweise
+## Umstrukturieren von Daten (Long- versus Wide-Format)
 
 Die experimentellen Rohdaten, um die es auf dieser Wikiseite geht, sind in den meisten Fällen in einem Format, bei dem jede Zeile einem Trial einer Versuchsperson entspricht (dieses nennt man meist das "Long-Format"). Für statistische Auswertungen benötigt man die Daten jedoch manchmal in einem Format, bei dem alle Daten einer Versuchsperson in der selben Zeile sind und jede Zeile einer separaten Versuchsperson entspricht (dieses nennt man meist das "Wide-Format"). Hier sind zwei mögliche Arten, wie man diese Konvertierung vornehmen kann:
 
 - Auf der Wikiseite [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-in-SPSS-nutzen]] ist am Beispiel von REDCap-Längsschnittdaten beschrieben, wie man mit SPSS Daten vom Long-Format in das Wide-Format konvertieren kann.
 
 - Ein anderer Weg, die Daten vom Long-Format in das Wide-Format zu konvertieren, ist mittels einer Pivot Table in Excel oder LibreOffice. Dieses ist insbesondere hilfreich, wenn man nicht sämtliche Rohwerte im Wide-Format haben möchte, sondern nur die Zellmittelwerte der verschiedenen Versuchsbedingungskombinationen aller Versuchspersonen (z.B. für eine ANOVA).
-
-<!-- To do: Sebastian fügt hier eventuell noch einen Link auf ein R-Guide ein, mit dem man das ebenfalls gut machen kann. -->
+ 
+- Das oben schon erwähnte [Beispiel-Skript](https://github.com/SPKorinth/exampleMergeDataWithR/blob/main/mergeWithRexample.R) enthält auch eine kurze Anleitung bzw. den Beispielcode für die Umstrukturierung von Daten aus dem Long- ins Wide-Format. Dazu empfehlen wir die Nutzung des R-Pakets [tidyr](https://tidyr.tidyverse.org). Achtung: Das noch sehr populäre Paket [reshape2](https://cran.r-project.org/web/packages/reshape2/index.html) wird nicht mehr weiterentwickelt und sollte deswegen nicht mehr für neue Projekte eingebunden werden.
 
 Wenn ihr zu irgendetwas auf dieser Wikiseite Fragen habt, wendet euch einfach an [👤 Björn Rump](https://www.idea-frankfurt.eu/de/mitarbeiter/rump).
