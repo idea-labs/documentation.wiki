@@ -6,7 +6,7 @@ Die Dokumente in Nextcloud (das sind die Links mit 📄-Icon) könnt ihr gerne h
 
 **Allgemeines:**  
 *  [[Hinweise zum Raumbuchungssystem LibreBooking|LibreBooking]]
-*  [[Betreuungsbereich (zurzeit nicht nutzbar)|Betreuungsbereich]]   
+*  [[Betreuungsbereich]]   
 *  [[Laborleihschlüssel]]   
 *  [[Empfang von Versuchspersonen|Empfang-von-Versuchspersonen]]  
 *  [📄 Corona-Schutzmaßnahmen](https://cloud.dipf.de/s/Qm8b5foeAboxQxE) bei Labortestungen **(Nur für den internen Gebrauch)**. Diese Schutzmaßnahmen sind unbedingt einzuhalten. 
