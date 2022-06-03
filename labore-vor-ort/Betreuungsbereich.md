@@ -1,15 +1,15 @@
 Im zweiten Obergeschoß befindet sich gegenüber der Wendeltreppe unser Betreuungsbereich, wo Familien vor der Untersuchung empfangen werden. Hier können sich Begleitpersonen während der Testung aufhalten und Testkinder in den Pausen spielen.
 
 ## Seiteneingang
-Wenn der Empfang nicht besetzt ist, sollen Gäste der Labore am Seiteneingang klingeln. Es klingelt dann das Telefon am Empfangstresen und die Personen können hereingelassen werden. Neben dem Telefon am Empfangstresen liegt eine Anleitung zur Nutzung des Telefons als Türöffner. 
+Während der Öffnungszeiten des DIPF sollte das Gebäude mit Versuchspersonen nur über den Haupteingang betreten werden. Wenn der Empfang nicht besetzt ist soll hingegen nur der Seiteneingang genutzt werden. 
 
 ## Wartebereich 
-Für Wartezeiten und Pausen steht für die Kinder Spielzeug zur Verfügung. Es liegen Zeitschriften aus, Tablet-Computer können ebenfalls für Eltern und Kinder zur Verfügung gestellt werden. Das DIPF-Gastnetz kann ohne Passwort genutzt werden. An Getränken gibt es Mineralwasser, außerdem gibt es die Möglichkeit Tee und Kaffee zu kochen. Kekse können wir nicht zur Verfügung stellen, diese können aber von den Projekten gern selbst mitgebracht werden. 
+Für Wartezeiten und Pausen steht für die Kinder Spielzeug zur Verfügung. Es liegen Zeitschriften und Bücher aus. Das DIPF-Gastnetz kann ohne Passwort genutzt werden. Für Versuchspersonen und Begleitpersonen gibt es Mineralwasser und die Möglichkeit Tee und Kaffee zu kochen. Kekse und Milch (für Kaffee) können wir momentan nicht zur Verfügung stellen, diese können aber von den Projekten gern selbst mitgebracht werden. Die Küche im Betreuungsbereich soll nur von den Versuchsleiter*innen benutzt werden, nicht von den Eltern. Wasser könnt Ihr auf den Tisch stellen, Gläser und Tassen gibt es im Regal im Betreuungsbereich. 
  
 ## Getränke und Küchennutzung
-In unserer Küche gibt es Vorräte an Kaffee, Tee, Wasser und Milch. Normalerweise haben wir die Vorräte im Blick, aber falls doch etwas zu Neige geht, sprecht uns bitte an. 
+In unserer Küche gibt es Vorräte an Kaffee, Tee und Sprudelwasser. Für stilles Wasser bitte Leitungswasser in den Glaskaraffen verwenden. Wir haben die Vorräte im Blick, aber falls doch etwas zu Neige geht, sprecht uns bitte an. 
 
-Hier findet Ihr Hinweise zur Nutzung der Kaffeemaschine: https://cloud.dipf.de/s/Nf6xyegokkHfeDf. Sie hängen auch in der Küche aus.   
+[📄 Hinweise zur Nutzung der Kaffeemaschine](https://cloud.dipf.de/s/Nf6xyegokkHfeDf)   
 
 Jedes Projekt sollte selbst darauf achten, den Betreuungsbereich ordentlich zu hinterlassen. Bitte vor allem benutztes Geschirr in die Küche (gerne auch direkt in die Spülmaschine) räumen. Ums Spülen und Ausräumen der Spülmaschine kümmern wir uns. 
 
