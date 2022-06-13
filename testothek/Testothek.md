@@ -22,5 +22,5 @@ Neben Tests zur Ausleihe gibt es auch **Testhefte**, die in anderen Projekten ü
 
 ## Links zum Thema Testen und Testverfahren: ##   
 - [🔗 Hogrefe-Testzentrale](https://www.testzentrale.de/)  
-- [🔗 Vorstellung von Tests zu Sprache im Biss-Projekt](http://www.biss-sprachbildung.de/biss.html?seite=122)    
+- [🔗 Vorstellung von Tests zu Sprache im Biss-Projekt](https://www.biss-sprachbildung.de/angebote-fuer-die-praxis/tool-dokumentation/)    
 - [🔗 Informationen zu Intelligenztests im Karg Fachportal Hochbegabung](http://www.fachportal-hochbegabung.de/intelligenz-tests/)
