@@ -16,7 +16,7 @@ Falls ein Test oder Trainingsmaterial nicht im Bestand vorhanden ist (oder nur e
 ## Testhefte zur freien Verwendung ##
 Neben Tests zur Ausleihe gibt es auch **Testhefte**, die in anderen Projekten übrig geblieben sind und die gerne verwendet werden können (für Studien aber z.B. auch für Seminare). 
    
-**[📄 Aktuelle Übersicht über verfügbare Testhefte](https://cloud.dipf.de/s/orD3eR7yrwM17IM)**
+**[🔗 Aktuelle Übersicht über verfügbare Testhefte](https://redcap.link/Testhefte-und-Testmaterial)**
 
 > Testhefte müssen nicht ausgeliehen (und auch nicht zurückgegeben) werden. Schreibt jedoch bitte eine E-Mail an [✉️ Annett Wilde](mailto:annett.wilde@dipf.de) mit Namen und Anzahl der entnommenen Testhefte, damit die Übersicht aktualisiert werden kann.  
 
