@@ -8,6 +8,9 @@ Field Embedding ist eine Möglichkeit zur Gestaltung von Fragebögen durch die A
 
 [[images/fieldembedding9.png]]  
 
+Einen ganzen Survey mit verschiedenen Varianten von Field Embedding könnt Ihr hier ausprobieren:   
+🔗 https://redcap.link/demo-field-embedding
+
 ## Vorgehen
 Beim Arbeiten mit Field Embedding ist es besonders empfehlenswert, den Survey die gesamte Zeit in einem extra Fenster geöffnet zu haben, um Änderungen direkt überprüfen zu können. 
 
