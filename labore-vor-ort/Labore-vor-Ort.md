@@ -1,7 +1,7 @@
 
-Hier findet Ihr alle möglichen Informationen rund um die IDeA-Labore, die Nutzung der Testräume und zum Betreuungsbereich.  
+Hier findet Ihr Informationen rund um die IDeA-Labore, die Nutzung der Testräume und zum Betreuungsbereich.  
 
-Die Dokumente in Nextcloud (das sind die Links mit 📄-Icon) könnt ihr gerne herunterladen und für Eure Zwecke anpassen.   
+Die Dokumente in Nextcloud (das sind die Links mit 📄-Icon) könnt ihr gerne herunterladen, für Eure Zwecke anpassen und innerhalb des Projekts verwenden. Dokumente, die auch nach außen weitergegeben werden dürfen, sind entsprechend gekennzeichnet.   
 
 
 **Allgemeines:**  
@@ -9,10 +9,10 @@ Die Dokumente in Nextcloud (das sind die Links mit 📄-Icon) könnt ihr gerne h
 *  [[Betreuungsbereich]]   
 *  [[Laborleihschlüssel]]   
 *  [[Empfang von Versuchspersonen|Empfang-von-Versuchspersonen]]  
-*  [📄 Corona-Schutzmaßnahmen](https://cloud.dipf.de/s/Qm8b5foeAboxQxE) bei Labortestungen **(Nur für den internen Gebrauch)**. Diese Schutzmaßnahmen sind unbedingt einzuhalten. 
+*  Bitte beachten: [📄 Hygiene-Maßnahmen bei Testungen](https://cloud.dipf.de/s/eZj795NgMNzRebJ)    
 
 **Anfahrt, Parken und Zugang zum DIPF:**  
-* [📄 Anfahrtsbeschreibung](https://cloud.dipf.de/s/co6o4x5ATwXwBjt)   
+* [📄 Anfahrtsbeschreibung](https://cloud.dipf.de/s/co6o4x5ATwXwBjt) (auch zur Weitergabe an Versuchspersonen)    
 * [[Hinweise zur Buchung der Parkplätze im PEG|Parken-Hinweise]]  
 
 
