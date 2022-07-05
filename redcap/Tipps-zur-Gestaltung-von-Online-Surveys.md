@@ -53,7 +53,7 @@ Hier kann man z.B einstellen, dass nach einer bestimmten Anzahl ausgefüllter Fr
 
 [[images/editsurvey19.png]] 
 
-Zu den beiden Features [Anzeigen des Buttons "Required"](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#ausf%C3%BCllen-einer-variable-erzwingen) und [Aktivierung von "Save and Return later"](https://github.com/idea-labs/documentation/wiki/Surveys-verschicken#erneute-bearbeitung-von-gespeicherten-surveys-durch-teilnehmende), die Ihr in den Survey Settings findet, gibt es auch an anderer Stelle Hinweise. 
+Zum [Anzeigen und Ausblenden des Buttons "Required"](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#ausf%C3%BCllen-einer-variable-erzwingen) gibt es Hinweise am Ende dieser Seite. Die [Aktivierung von "Save and Return later"](https://github.com/idea-labs/documentation/wiki/Surveys-verschicken#erneute-bearbeitung-von-gespeicherten-surveys-durch-teilnehmende), ist an anderer Stelle bereits beschrieben. 
 
 ### Survey Termination Options  
 Folgende Möglichkeiten gibt es, wie es weitergeht, wenn ein Survey beendet und gespeichert wird:  
@@ -159,7 +159,7 @@ Wenn Ihr die Required-Funktion benutzt, besteht die Möglichkeit, die Warnung "P
 
 [[images/editsurvey14.png]]
 
-Ihr könnt einen alternativen Text (z.B. "Feld darf nicht leer sein" oder "Muss ausgefüllt werden") direkt in der Variable unter „Field note“ eintragen, sodass die Proband&ast;innen trotzdem darauf hingewiesen werden, dass diese Variable ausgefüllt werden muss (insbesondere, wenn Ihr Euch entscheidet, auch den Stern wegzulassen). Einen anderen Text anstelle von "Pflichtfeld" könnt Ihr alternativ auch über das externe Modul Language Editor eingeben. Dann gilt er für alle Variablen, die ausgefüllt werden müssen. 
+Ihr könnt einen alternativen Text (z.B. "Feld darf nicht leer sein" oder "Muss ausgefüllt werden") direkt in der Variable unter „Field note“ eintragen, sodass die Proband&ast;innen trotzdem darauf hingewiesen werden, dass diese Variable ausgefüllt werden muss (insbesondere, wenn Ihr Euch entscheidet, auch den Stern wegzulassen). Einen anderen Text anstelle von "Pflichtfeld" könnt Ihr alternativ auch über das [externe Modul Language Editor](https://github.com/idea-labs/documentation/wiki/Sprache-in-Surveys#das-externe-modul-language-editor) eingeben. Dann gilt er für alle Variablen, die ausgefüllt werden müssen. 
 
 Zum Schluss noch ein Hinweis zur Verwendung dieser Funktion: Ihr solltet dieses Feature nur vorsichtig einsetzen, und zwar nur dann, wenn die Variable wirklich ausgefüllt werden **muss**, weil ansonsten der Fragebogen nicht sinnvoll bearbeitet werden kann. Ansonsten ist es eher kontraproduktiv, denn es kann bei den Proband&ast;innen Reaktanz auslösen, wenn sie zum Ausfüllen einer Variable quasi "gezwungen" werden und die weitere Bearbeitung des Fragebogens gefährden. 
 
