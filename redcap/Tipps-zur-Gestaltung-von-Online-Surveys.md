@@ -53,7 +53,7 @@ Hier kann man z.B einstellen, dass nach einer bestimmten Anzahl ausgefüllter Fr
 
 [[images/editsurvey19.png]] 
 
-Zum [Anzeigen und Ausblenden des Buttons "Required"](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#ausf%C3%BCllen-einer-variable-erzwingen) gibt es Hinweise am Ende dieser Seite. Die [Aktivierung von "Save and Return later"](https://github.com/idea-labs/documentation/wiki/Surveys-verschicken#erneute-bearbeitung-von-gespeicherten-surveys-durch-teilnehmende), ist an anderer Stelle bereits beschrieben. 
+Zum [Anzeigen und Ausblenden des Buttons "Required"](https://github.com/idea-labs/documentation/wiki/Tipps-zur-Gestaltung-von-Online-Surveys#ausf%C3%BCllen-einer-variable-erzwingen) gibt es Hinweise am Ende dieser Seite. Die [Aktivierung von "Save and Return later"](https://github.com/idea-labs/documentation/wiki/Surveys-verschicken#erneute-bearbeitung-von-gespeicherten-surveys-durch-teilnehmende) ist an anderer Stelle bereits beschrieben. 
 
 ### Survey Termination Options  
 Folgende Möglichkeiten gibt es, wie es weitergeht, wenn ein Survey beendet und gespeichert wird:  
