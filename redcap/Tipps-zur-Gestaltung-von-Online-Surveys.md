@@ -140,7 +140,7 @@ in Erwägung, die Matrix aufzulösen und in Multiple-Choice-Fragen
 aufzuteilen, bei der jede Frage Ihren eigenen Abschnitt bekommt.
 
 
-### Ausfüllen einer Variable erzwingen  
+### Ausfüllen einer Variable erzwingen (Required) 
 Wenn Ihr eine Variable erstellt, könnt Ihr einstellen, dass diese ausgefüllt werden **muss**, indem Ihr bei "Required" "Yes" anklickt. 
 
 [[images/editsurvey11.png]]
@@ -155,11 +155,11 @@ Wird sie nicht ausgefüllt, erscheint folgender Text:
 
 
 
-Wenn Ihr die Required-Funktion benutzt, besteht die Möglichkeit, die Warnung "Pflichtfeld" im Survey auszublenden und durch einen anderen Text (z.B. "Feld darf nicht leer sein" oder "Feld muss ausgefüllt werden") zu ersetzen. Dafür öffnet man die Survey Settings im Online Designer, hier findet man unter "Survey Customizations" die entsprechende Einstellung: 
+Wenn Ihr die Required-Funktion benutzt, besteht die Möglichkeit, die Warnung "Pflichtfeld" (oder "must provide value" auf Englisch) im Survey auszublenden. Ihr könnt entweder gar nichts anzeigen lassen oder nur den roten Stern. In den Survey Settings findet Ihr unter "Survey Customizations" das entsprechende Auswahlmenü: 
 
 [[images/editsurvey14.png]]
 
-Wenn man hier "No" einstellt, wird der Text nicht mehr angezeigt. Den alternativen Text kann man direkt in der Variable z.B. in der „Field note“ im Online Designer eintragen, sodass die Proband&ast;innen trotzdem darauf hingewiesen werden, dass diese Variable ausgefüllt werden muss. 
+Ihr könnt einen alternativen Text (z.B. "Feld darf nicht leer sein" oder "Muss ausgefüllt werden") direkt in der Variable unter „Field note“ eintragen, sodass die Proband&ast;innen trotzdem darauf hingewiesen werden, dass diese Variable ausgefüllt werden muss (insbesondere, wenn Ihr Euch entscheidet, auch den Stern wegzulassen). Einen anderen Text anstelle von "Pflichtfeld" könnt Ihr alternativ auch über das externe Modul Language Editor eingeben. Dann gilt er für alle Variablen, die ausgefüllt werden müssen. 
 
 Zum Schluss noch ein Hinweis zur Verwendung dieser Funktion: Ihr solltet dieses Feature nur vorsichtig einsetzen, und zwar nur dann, wenn die Variable wirklich ausgefüllt werden **muss**, weil ansonsten der Fragebogen nicht sinnvoll bearbeitet werden kann. Ansonsten ist es eher kontraproduktiv, denn es kann bei den Proband&ast;innen Reaktanz auslösen, wenn sie zum Ausfüllen einer Variable quasi "gezwungen" werden und die weitere Bearbeitung des Fragebogens gefährden. 
 
