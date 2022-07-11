@@ -48,6 +48,14 @@ Hier könnt Ihr eine E-Mail-Adresse festlegen (die auch in einem anderen Instrum
 
 [[images/editsurvey18.png]] 
 
+**Anpassungen für die Submit-Buttons**
+
+Die Submit-Buttons sind folgende Felder im Online-Fragebogen: "weiter" (Next Page>>), "zurück" (<<Previous Page) und "Absenden" (Submit). Für die drei Buttons kann ein individueller Text für den jeweiligen Survey ausgewählt werden.  
+
+[images/editsurvey22.png]]
+
+Außerdem kann eingestellt werden, dass die Buttons überhaupt nicht angezeigt werden (Always hide the Submit buttons). Das ist jedoch nur sinnvoll, wenn der Fragebogen nur zur Instruktion dient oder z.B. auf eine andere Webseite verlinkt. 
+
 ### Survey Access   
 Hier kann man z.B einstellen, dass nach einer bestimmten Anzahl ausgefüllter Fragebogen die Umfrage automatisch beendet wird oder dass die Umfrage in einer bestimmten Zeit ausgefüllt werden muss. Außerdem kann ein Enddatum festgelegt werden, bis zu dem die Umfrage verfügbar ist. 
 
