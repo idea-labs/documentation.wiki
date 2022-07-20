@@ -6,10 +6,9 @@ Standardsprache für Surveys in Projekten ist Deutsch. Wollt ihr in einem Projek
 [[images/sprache1.png]]
 
 ## Das externe Modul "Language Editor"
-Bei Verwendung von nur einer Sprache (Deutsch oder Englisch) könnt Ihr mit dem externen Modul "Language Editor" allgemeine Kontrollelemente (Buttons wie: Speichern, Absenden, Schließen; Warnmeldungen oder Pop-Up-Fenster) individuell für ein Projekt ändern und anpassen (sowohl für Surveys als auch an allen anderen Stellen im Projekt). Ihr könnt es nutzen um:   
+Bei Verwendung von nur einer Sprache (Deutsch oder Englisch) könnt Ihr mit dem externen Modul "Language Editor" nichtprojektspezifische Elemente (Buttons wie: Speichern, Absenden, Schließen; Warnmeldungen oder Pop-Up-Fenster) individuell für ein Projekt ändern und anpassen (sowohl für Surveys als auch an allen anderen Stellen im Projekt). Ihr könnt es nutzen um:   
 - Meldungen außerhalb von Surveys zu übersetzen  
 - individuelle und projektspezifische Übersetzungen vorzunehmen   
-- Fehler in den Kontrollelementen sofort zu korrigieren 
 - Meldungen in einer anderen Sprache als Deutsch oder Englisch anzeigen zu lassen
 
 Zum Modul gelangt Ihr in der rechten Spalte unter "External Moduls" durch Klicken auf "Manage". 
