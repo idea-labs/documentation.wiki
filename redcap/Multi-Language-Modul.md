@@ -13,7 +13,4 @@ Allgemeine Kontrollelemente müssen EINMALIG von uns übersetzt werden. Danach k
 ### Instrumente
 Instrumente und ihre Fields und Survey-Texte werden individuell für jedes REDCap-Projekt angelegt und müssen entsprechend in jedem Projekt übersetzt werden. Auch hier ist es jedoch möglich, einen Pool an gängigen Instrumenten aufzubauen (z.B.: demographische Angaben, Elternfragebogen, ISBI), der von allen Projekten genutzt werden kann. 
 
-## MLM-Action-Tags
-Mit den Action-Tags @LANGUAGE-CURRENT-SURVEY kann man in einer Variable erfassen, welche Sprache von den Versuchspersonen gewählt wird. In Kombination mit dem Action-Tag @HIDDEN-SURVEY kann das erfasst werden, ohne das die befragte Person es merkt. 
-
 Wenn ihr das Multi-Language-Modul verwenden und Übersetzungen vornehmen wollt, wendet Euch an [✉️ Annett Wilde](mailto:annett.wilde@dipf.de). 
