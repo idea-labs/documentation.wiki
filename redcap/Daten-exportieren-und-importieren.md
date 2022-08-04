@@ -23,7 +23,8 @@ könnt entweder alle Daten oder ausgewählte Variablen exportieren. Wenn Ihr sch
 Nachdem Ihr die zu exportierenden Daten gewählt habt, klickt unter dem
 entsprechenden Reportnamen auf „Export Data“. Im neuen Fenster kann
 das Dateiformat gewählt werden und es können weitere Spezifikationen zum
-Export eingestellt werden. **Wichtig:** Sofern Ihr mit Excel arbeitet, bei "Set CSV delimiter character" unbedingt "Semicolon" einstellen, nur dann werden die Daten in einem gut lesbaren Format exportiert. Pro Account muss das für den Export nur einmal gemacht werden, danach wird es als bevorzugte Option gespeichert. 
+Export eingestellt werden. **Wichtig:** Sofern Ihr mit Excel arbeitet, bei "Set CSV delimiter character" unbedingt "Semicolon" einstellen, nur dann werden die Daten in einem gut lesbaren Format exportiert. Pro Account muss das für den Export nur einmal gemacht werden, danach wird es als bevorzugte Option gespeichert.   
+Wenn Ihr die Daten in SPSS nutzen wollt, klickt im Auswahlmenü auf SPSS und folgt [[diesen Schritten|Daten-in-SPSS-exportieren]]. 
 
 [[images/exportimport3.png]]
 
