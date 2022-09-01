@@ -19,8 +19,4 @@ Annett Wilde
 ✉️ [annett.wilde@dipf.de](mailto:annett.wilde@dipf.de)  
 📞 069 24708 878
 
-Filip Marinkovic  
-✉️ [marinkovic@dipf.de](mailto:marinkovic@dipf.de)  
-📞 069 24708 805
-
 
