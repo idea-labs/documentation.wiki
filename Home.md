@@ -40,6 +40,5 @@ Unsere Kontaktdaten findet Ihr auf der [🔗 IDeA-Homepage](https://www.idea-fra
 - [Björn Rump](https://www.idea-frankfurt.eu/de/mitarbeiter/rump), Leitung 
 - [Sebastian Korinth](https://www.idea-frankfurt.eu/de/mitarbeiter/korinth), Unterstützung neuro-kognitive Methoden
 - [Annett Wilde](https://www.idea-frankfurt.eu/de/mitarbeiter/wilde), Koordination
-- [Filip Marinkovic](https://www.idea-frankfurt.eu/de/mitarbeiter/marinkovic), Technische Assistenz
 - [Aamir Sajjad](https://www.idea-frankfurt.eu/de/mitarbeiter/sajjad), Softwareentwicklung
 
