@@ -2,6 +2,9 @@ Wir listen hier auf, was seit dem letzten Update neu in REDCap ist und was es an
 
 ## Coming soon  
 
+### Version 12.5.11  
+**New feature:** Download all files on a report - When viewing a report (including public reports) that contains one or more File Upload fields or Signature fields, a “Download Files (zip)” button will appear on the page to allow users to easily download all the report’s uploaded files into a single zip file for those fields for the records in the report.  
+
 ### Version 12.3.0  
 **Improvement:** On the Survey Settings page, the setting “For Required fields, display the red 'must provide value' text on the survey page?” now has a new option: "Display only the red asterisk". This provides an additional option rather than having to choose between the binary options to hide or not hide the text.  
 **Improvement:** New survey setting allows users to set a custom width of the survey displayed on the page between 50% and 100%. The default value for the setting is “Fixed width (default)”.  
