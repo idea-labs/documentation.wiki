@@ -7,16 +7,12 @@ Die Suche im Bestand der Testothek erfolgt über den Katalog der Bibliothek:
 
 **[🔗 Zum Katalolg der FFB](https://ffb.dipf.de)** 
 
-Ein kleiner Teil des Testbestands ist noch nicht inventarisiert und damit noch nicht über den Bibliothekskatalog auffindbar. Wenn Ihr einen REDCap-Account habt, findet Ihr dort auch das Testotheksverzeichnis und könnt dort recherchieren. Ansonsten wendet Euch an Annett Wilde. 
-
-Da ein kleiner Teil des Testotheksbestands nur in jeweils einem der beiden Verzeichnisse aufgelistet ist, solltet Ihr momentan tatsächlich in beiden Verzeichnissen nachschauen, wenn Ihr etwas nicht gleich findet. Dies ist jedoch nur eine Übergangslösung, perspektivisch soll nur noch der Bibliothekskatalog genutzt werden. 
-
 Falls ein Test oder Trainingsmaterial nicht im Bestand vorhanden ist (oder nur eine veraltete Version), gibt es meist die Möglichkeit, das anzuschaffen. Wendet Euch dafür an [✉️ Annett Wilde](mailto:annett.wilde@dipf.de). 
 
 ## Testhefte zur freien Verwendung ##
-Neben Tests zur Ausleihe gibt es auch **Testhefte**, die in anderen Projekten übrig geblieben sind und die gerne verwendet werden können (für Studien aber z.B. auch für Seminare). 
+Neben Tests zur Ausleihe gibt es auch **Testhefte und Testmaterialien**, die in anderen Projekten übrig geblieben sind und die gerne verwendet werden können (für Studien aber z.B. auch für Seminare). Diese Materialien findet Ihr alphabetisch sortiert in der linken Schrankreihe. Bitte keine Testhefte o.ä. ohne Rücksprache **direkt aus den Testverfahren** verwenden.  
    
-**[🔗 Aktuelle Übersicht über verfügbare Testhefte](https://redcap.link/Testhefte-und-Testmaterial)**
+**[🔗 Aktuelle Übersicht über verfügbare Testhefte](https://cloud.educs-hosting.net/s/EZJQw7apx4ycTzA)**
 
 > Testhefte müssen nicht ausgeliehen (und auch nicht zurückgegeben) werden. Schreibt jedoch bitte eine E-Mail an [✉️ Annett Wilde](mailto:annett.wilde@dipf.de) mit Namen und Anzahl der entnommenen Testhefte, damit die Übersicht aktualisiert werden kann.  
 
