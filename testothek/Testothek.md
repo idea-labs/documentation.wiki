@@ -7,7 +7,7 @@ Die Suche im Bestand der Testothek erfolgt über den Katalog der Bibliothek:
 
 **[🔗 Zum Katalolg der FFB](https://ffb.dipf.de)** 
 
-Falls ein Test oder Trainingsmaterial nicht im Bestand vorhanden ist (oder nur eine veraltete Version), gibt es meist die Möglichkeit, das anzuschaffen. Wendet Euch dafür an [✉️ Annett Wilde](mailto:annett.wilde@dipf.de). 
+Falls ein Test oder Trainingsmaterial nicht im Bestand vorhanden ist (oder nur eine ältere Version), gibt es meist die Möglichkeit, das anzuschaffen. Wendet Euch dafür an [✉️ Annett Wilde](mailto:annett.wilde@dipf.de). 
 
 ## Testhefte zur freien Verwendung ##
 Neben Tests zur Ausleihe gibt es auch **Testhefte und Testmaterialien**, die in anderen Projekten übrig geblieben sind und die gerne verwendet werden können (für Studien aber z.B. auch für Seminare). Diese Materialien findet Ihr alphabetisch sortiert in der linken Schrankreihe. Bitte keine Testhefte o.ä. ohne Rücksprache **direkt aus den Testverfahren** verwenden.  
