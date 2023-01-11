@@ -6,7 +6,7 @@ Die Dokumente in Nextcloud (das sind die Links mit 📄-Icon) könnt ihr gerne h
 **Achtung**: LibreBooking ist aktuell nicht nutzbar. Bei Bedarf erhaltet Ihr von uns einen Link zur momentanen Raumbuchungsübersicht. 
 
 **Allgemeines:**  
-*  [[Hinweise zum Raumbuchungssystem LibreBooking|LibreBooking]]
+*  [[Hinweise zum Raumbuchungssystem LibreBooking|LibreBooking]] **(momentan nicht nutzbar)**
 *  [[Betreuungsbereich]]   
 *  [[Laborleihschlüssel]]   
 *  [[Empfang von Versuchspersonen|Empfang-von-Versuchspersonen]]  
