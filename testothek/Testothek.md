@@ -19,7 +19,7 @@ Neben Tests zur Ausleihe gibt es auch **Testhefte und Testmaterialien**, die in 
 ## Testsammlung der Bibliothek Sozialwissenschaften und Psychologie im PEG ##
 Mitarbeitende des DIPF können auch in der Testsammlung der Bibliothek Sozialwissenschaften und Psychologie im Erdgeschoss des PEG Tests ausleihen. Notwendig ist dafür eine vorherige Anmeldung und Vorbestellung der Medien per E-Mail über die [🔗 Homepage der Testsammlung](https://www.ub.uni-frankfurt.de/bsp/testsammlung.html).
 
-Die Leihfrist beträgt zwei Tag und kann fünf mal um jeweils zwei Tage verlängert werden. Semesterapparate sind nicht ausleihbar. Für die Ausleihe ist der Bibliotheksausweis der Goethe-Universität nötig; alternativ kann auch die Bibliotheksausweisfunktion auf der GoetheCard freigeschaltet werden (näheres dazu auf der [Homepage](https://www.ub.uni-frankfurt.de/benutzung/ausweis2.html)).
+Die Leihfrist beträgt zwei Tage und kann fünf mal um jeweils zwei Tage verlängert werden. Medien aus Semesterapparaten sind nicht ausleihbar. Für die Ausleihe ist der Bibliotheksausweis der Goethe-Universität nötig; alternativ kann auch die Bibliotheksausweisfunktion auf der GoetheCard freigeschaltet werden (näheres dazu auf der [Homepage](https://www.ub.uni-frankfurt.de/benutzung/ausweis2.html)).
 
 ## Links zum Thema Testen und Testverfahren: ##   
 - [🔗 Hogrefe-Testzentrale](https://www.testzentrale.de/)  
