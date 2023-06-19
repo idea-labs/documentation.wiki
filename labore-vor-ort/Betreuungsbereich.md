@@ -9,7 +9,7 @@ Für Wartezeiten und Pausen steht für die Kinder Spielzeug zur Verfügung. Es l
 ## Getränke und Küchennutzung
 In unserer Küche gibt es Vorräte an Kaffee, Tee und Sprudelwasser. Für stilles Wasser bitte Leitungswasser in den Glaskaraffen verwenden. Wir haben die Vorräte im Blick, aber falls doch etwas zu Neige geht, sprecht uns bitte an. 
 
-[📄 Hinweise zur Nutzung der Kaffeemaschine](https://cloud.dipf.de/s/Nf6xyegokkHfeDf)   
+[📄 Hinweise zur Nutzung der Kaffeemaschine](https://cloud.educs-hosting.net/s/dKkDXSNjozTMjTZ)   
 
 Jedes Projekt sollte selbst darauf achten, den Betreuungsbereich ordentlich zu hinterlassen. Bitte vor allem benutztes Geschirr in die Küche (gerne auch direkt in die Spülmaschine) räumen. Ums Spülen und Ausräumen der Spülmaschine kümmern wir uns. 
 
