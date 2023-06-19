@@ -7,7 +7,7 @@ Die Zufahrt ist 24 Stunden an sieben Tagen der Woche möglich, die Parkplatznutz
   - Nennt in Eurer E-Mail das Auto-Kennzeichen und das Datum, an dem die Eltern kommen. Die Uhrzeit ist nicht notwendig.   
 - Es muss erkennbar sein, dass die E-Mail vom DIPF kommt (entsprechende Emailadresse oder Signatur). 
 - Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen am besten eine Sammelmail schicken.   
-- Wir haben eine [Anfahrtsbeschreibung](https://cloud.dipf.de/s/co6o4x5ATwXwBjt) vorbereitet, die Ihr für Eurer Projekt adaptieren könnt.
+- Wir haben eine [Anfahrtsbeschreibung](https://cloud.educs-hosting.net/s/AJjRFDnSJe8LxsW) vorbereitet, die Ihr für Eurer Projekt adaptieren könnt.
 
 > Wichtig: Die Emailadresse der Parkplatzverwaltung ist **nur für den internen Gebrauch!** Bitte **keinesfalls** die Adresse an die Eltern weitergeben oder die Eltern bei Eurer Mail in CC setzen! 
 
