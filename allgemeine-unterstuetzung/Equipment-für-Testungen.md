@@ -1,6 +1,6 @@
 Wir verleihen Equipment zur Durchführung von Studien in und außerhalb der Laborräume. Im Folgenden findet ihr eine Auswahl des Materials, das wir zur Verfügung stellen. Falls ihr für eure Studie Sachen benötigt, die hier nicht aufgelistet sind, sprecht uns an.
 
-Da das Hantieren mit Papieranleitungen recht umständlich ist, haben wir einen [🔗 öffentlichen Ordner](https://cloud.dipf.de/s/kmeMR2fPJiMPJWK) angelegt, in dem wir für bestimmte Leihgeräte PDF-Versionen der Bedienungsanleitungen für euch hinterlegt haben. Außerdem gibt es dort auch "Spickzettel" für bestimmte Geräte mit Tipps und Kurzhinweisen.
+Da das Hantieren mit Papieranleitungen recht umständlich ist, haben wir einen [🔗 öffentlichen Ordner](https://cloud.educs-hosting.net/s/sj7cx6iZ8mwNotw) angelegt, in dem wir für bestimmte Leihgeräte PDF-Versionen der Bedienungsanleitungen für euch hinterlegt haben. Außerdem gibt es dort auch "Spickzettel" für bestimmte Geräte mit Tipps und Kurzhinweisen.
 
 ### Aufnehmen
 
