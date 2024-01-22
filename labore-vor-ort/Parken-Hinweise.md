@@ -3,7 +3,7 @@ Die Zufahrt ist 24 Stunden an sieben Tagen der Woche möglich, die Parkplatznutz
 
 ### Für Angestellte des DIPF
   - Mindestens 24 Stunden bevor die Eltern kommen, müsst Ihr sie bei der Parkplatzverwaltung der Goethe-Uni anmelden. Die Emailadresse erhaltet Ihr von einem Mitglied des Laborteams.  
-  - Schreibt in Eurer Mail, dass Ihr einen (oder mehrere) der für die IDeA-Labore reservierten Parkplätze nutzen wollt.     
+  - Schreibt in Eurer Mail, dass Ihr einen (oder mehrere) der für die **IDeA-Labore reservierten Parkplätze in der Tiefgarage des PEG** nutzen wollt.     
   - Nennt in Eurer E-Mail das Auto-Kennzeichen und das Datum, an dem die Eltern kommen. Die Uhrzeit ist nicht notwendig.   
 - Es muss erkennbar sein, dass die E-Mail vom DIPF kommt (entsprechende Emailadresse oder Signatur). 
 - Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen am besten eine Sammelmail schicken.   
