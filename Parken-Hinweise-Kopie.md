@@ -3,24 +3,23 @@ Grundsätzlich solltet Ihr empfehlen, bei einem Besuch des DIPF den öffentliche
 >Beachtet bitte unsere Hinweise und schickt den Eltern unsere Anfahrtsbeschreibung um zu vermeiden, dass sie eine Strafgebühr zahlen müssen.  
 
 ### Allgemeine Hinweise zur Parkplatzreservierung
-- Das Parkhaus „Campus Westend“ ist ein öffentliches Parkhaus, in dem kostenpflichtig geparkt werden kann (Stand 25.02.2025: 2,50 Euro pro Stunde, erste halbe Stunde kostenlos). 
+- Das Parkhaus „Campus Westend“ ist ein öffentliches Parkhaus, in dem kostenpflichtig geparkt werden kann (Stand 25.02.2025: €2,50/Stunde, erste halbe Stunde kostenlos). 
 - Es gibt eine automatische Kennzeichenerfassung und **keine** Schranken. 
 - Ein Teil der Parkplätze im 2. UG ist für das DIPF sowie Gäste der IDeA-Labore reserviert, dieser Teil ist separat gekennzeichnet. Allerdings ist der DIPF-Parkbereich schlecht ausgeschildert und gekennzeichnet, deshalb sollen sich Eltern unbedingt die Anfahrtsbeschreibung ansehen. 
 - Bei unberechtigtem Parken fällt eine Strafgebühr von aktuell 55 Euro an. Die Benachrichtigung darüber erfolgt jedoch mit Verzögerung (ca. 14 Tage später).
 - Unberechtigtes Parken wären z.B.:    
- * Personen, die für den DIPF-Parkplatz angemeldet sind, parken außerhalb des DIPF-Bereichs.  
- * Parken mit einem anderen als dem angemeldeten Kennzeichen  
- * Parken außerhalb der angemeldeten Zeit (früher oder später). 
-
+	* Personen, die für den DIPF-Parkplatz angemeldet sind, parken außerhalb des DIPF-Bereichs
+	* Parken mit einem anderen als dem angemeldeten Kennzeichen  
+	* Parken außerhalb des angemeldeten Zeitfensters (früher oder später)
 
 ### Parkplatzreservierung für Gäste der IDeA-Labore
 Mindestens 24 Stunden bevor die Gäste kommen, müssen sie am Empfang des DIPF per E-Mail angemeldet werden. Die E-Mail muss enthalten:  
-  - dass Ihr einen (oder mehrere) der für die **IDeA-Labore reservierten Parkplätze** nutzen wollt.       
-  - Kennzeichen des Autos 
-  - Datum und Uhrzeit. Gebt bei der Uhrzeit großzügig Puffer vor und nach der Testung dazu.  
+- dass Ihr einen (oder mehrere) der für die **IDeA-Labore reservierten Parkplätze** nutzen wollt.
+- das Kennzeichen des Autos.
+- Datum und Uhrzeit. Gebt bei der Uhrzeit großzügig Puffer vor und nach der Testung dazu.
 
 Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen am besten eine Sammelmail schicken. 
 Bestätigt den Eltern die Parkplatzbuchung und hängt unsere [Anfahrtsbeschreibung](https://cloud.educs-hosting.net/s/AJjRFDnSJe8LxsW) an mit dem Hinweis, diese bitte gründlich zu lesen. Wenn Eltern ohne Parkplatzanmeldung mit dem Auto kommen, können sie den öffentlichen Teil des Parkhauses nutzen und die regulären Parkgebühren bezahlen.  
-In Ausnahmefällen ist es möglich, Personen bis zu 24 Stunden nachträglich am Empfang zu melden oder Angaben (Kennzeichen, Uhrzeit) zu ändern. Das soll dazu dienen, das Zahlen der Strafgebühr zu vermeiden. Wendet euch dafür telefonisch oder persönlich direkt an den Empfang (nicht per E-Mail!).    
+In Ausnahmefällen ist es möglich, Personen bis zu 24 Stunden nachträglich am Empfang zu melden oder Angaben zu Kennzeichen und Uhrzeit zu korrigieren, da der Empfang innerhalb dieses Zeitfensters noch Änderungen an den hinterlegten Buchungen vornehmen kann. Das soll dazu dienen, das Zahlen der Strafgebühr zu vermeiden. Wendet euch dafür telefonisch oder persönlich direkt an den Empfang (nicht per E-Mail!).
 
 Bei Problemen wendet Euch bitte an [👤 Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde). 
