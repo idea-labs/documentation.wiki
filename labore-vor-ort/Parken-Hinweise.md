@@ -1,25 +1,26 @@
-Bitte klärt bei der Terminabsprache mit den Eltern, ob sie mit dem Auto kommen. Falls ja, könnt Ihr für sie einen Parkplatz in der Tiefgarage des PEG (Max-Horkheimer-Straße) reservieren. Bitte weist die Eltern darauf hin, dass sie unbedingt diese Parkmöglichkeit nutzen sollen, da es direkt am DIPF keine Parkmöglichkeiten gibt. Auch rings um den Uni-Campus und das DIPF ist es schwierig, einen Parkplatz zu finden.     
-Die Zufahrt ist 24 Stunden an sieben Tagen der Woche möglich, die Parkplatznutzung muss jedoch angemeldet sein.  
+Grundsätzlich solltet Ihr empfehlen, bei einem Besuch des DIPF den öffentlichen Nahverkehr zu nutzen. Für Eltern, die mit dem Auto kommen, besteht die Möglichkeit, im Parkhaus "Campus Westend" (Max-Horkheimer-Straße) einen kostenlosen Parkplatz zu reservieren. Klärt bei der Terminabsprache mit den Eltern, ob sie einen Parkplatz benötigen.   
 
-### Für Angestellte des DIPF
-  - Mindestens 24 Stunden bevor die Eltern kommen, müsst Ihr sie bei der Parkplatzverwaltung der Goethe-Uni anmelden. Die Emailadresse erhaltet Ihr von einem Mitglied des Laborteams.  
-  - Schreibt in Eurer Mail, dass Ihr einen (oder mehrere) der für die **IDeA-Labore reservierten Parkplätze in der Tiefgarage des PEG** nutzen wollt.     
-  - Nennt in Eurer E-Mail das Auto-Kennzeichen und das Datum, an dem die Eltern kommen. Die Uhrzeit ist nicht notwendig.   
-- Es muss erkennbar sein, dass die E-Mail vom DIPF kommt (entsprechende Emailadresse oder Signatur). 
-- Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen am besten eine Sammelmail schicken.   
-- Wir haben eine [Anfahrtsbeschreibung](https://cloud.educs-hosting.net/s/AJjRFDnSJe8LxsW) vorbereitet, die Ihr für Eurer Projekt adaptieren könnt.
+> Beachtet bitte unsere Hinweise und schickt den Eltern unsere Hinweise zum Parken (Todo: Link) um zu vermeiden, dass sie eine Strafgebühr zahlen müssen.  
 
-> Wichtig: Die Emailadresse der Parkplatzverwaltung ist **nur für den internen Gebrauch!** Bitte **keinesfalls** die Adresse an die Eltern weitergeben oder die Eltern bei Eurer Mail in CC setzen! 
+### Allgemeine Hinweise zur Parkplatzreservierung
+- Das Parkhaus „Campus Westend“ ist ein öffentliches Parkhaus, in dem kostenpflichtig geparkt werden kann (Stand 25.02.2025: €2,50/Stunde, erste halbe Stunde kostenlos). 
+- Es gibt eine automatische Kennzeichenerfassung und **keine** Schranken. 
+- Ein Teil der Parkplätze im 2. UG ist für das DIPF sowie Gäste der IDeA-Labore reserviert. Leider ist dieser DIPF-Parkbereich schlecht ausgeschildert und gekennzeichnet, deshalb haben wir ein Dokument mit Hinweisen zum Parken und der Wegbeschreibung im Parkhaus vorbereitet. 
+- Bei unberechtigtem Parken fällt eine Strafgebühr von aktuell 55 Euro an. Die Benachrichtigung darüber erfolgt jedoch mit Verzögerung (ca. 14 Tage später).
+- Unberechtigtes Parken wären z.B.:    
+	* Personen, die für den DIPF-Parkplatz angemeldet sind, parken außerhalb des DIPF-Bereichs
+	* Parken mit einem anderen als dem angemeldeten Kennzeichen
+	* Parken außerhalb des angemeldeten Zeitfensters (z.B. zu früh gekommen oder zu lange geblieben)
 
-### Für Angestellte der Goethe-Uni: 
-Wer an der Goethe-Uni angestellt ist, kann Gäste selbständig in das  [Parkplatzbuchungssystem](https://parkplatzbuchung.uni-frankfurt.de/sessions/new) für den Campus Westend eintragen (einen Gästeparkplatz reservieren).   
-Zum Einloggen benötigt Ihr Euren persönlichen HRZ-Account bestehend aus Benutzername und Passwort. Nach dem Einloggen habt Ihr die Auswahl zwischen einer Anlieferungsbuchung oder einer Stellplatzbuchung. Die Handhabung wird Schritt für Schritt beschrieben. Als Besuchsgrund bitte "IDeA-Labore" eintragen. 
+### Parkplatzreservierung für Gäste der IDeA-Labore
+Mindestens 24 Stunden bevor die Gäste kommen, müssen sie am Empfang des DIPF per E-Mail angemeldet werden. Die E-Mail muss enthalten:  
+- dass Ihr einen (oder mehrere) der für die **IDeA-Labore reservierten Parkplätze** nutzen wollt.
+- das Kennzeichen des Autos.
+- Datum und Uhrzeit. Gebt bei der Uhrzeit großzügig Puffer vor und nach der Testung dazu.
 
-### Bitte weist Eure Gäste auf folgendes hin (siehe auch Anfahrtsbeschreibung):  
-  - Die Tiefgarage kann immer eigenständig verlassen werden; nur die Einfahrt ist beschränkt.  
-- Es gibt keine gesonderten Parkplätze fürs DIPF, es kann auf jedem regulären Platz  geparkt werden.  
-- Die maximale Einfahrtshöhe beträgt zwei Meter.  
-- Wichtig: Zum Verlassen der Tiefgarage die gelben Treppenhäuser nutzen (Ausgang auf die Max-Horkheimer-Straße).   
+Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen am besten eine Sammelmail schicken. 
+Bestätigt den Eltern die Parkplatzbuchung und hängt unsere [Hinweise zum Parken (Todo: Link)] an mit der Bitte, diese gründlich zu lesen. Wenn Eltern ohne Parkplatzanmeldung mit dem Auto kommen, können sie den öffentlichen Teil des Parkhauses nutzen und die regulären Parkgebühren bezahlen.  
 
+In Ausnahmefällen ist es möglich, Personen bis zu 24 Stunden nachträglich am Empfang zu melden oder Angaben zu Kennzeichen und Uhrzeit zu korrigieren, da der Empfang innerhalb dieses Zeitfensters noch Änderungen an den hinterlegten Buchungen vornehmen kann. Das soll dazu dienen, das Zahlen der Strafgebühr zu vermeiden. Wendet euch dafür telefonisch oder persönlich direkt an den Empfang (nicht per E-Mail!).
 
 Bei Problemen wendet Euch bitte an [👤 Annett Wilde](http://www.idea-frankfurt.eu/de/mitarbeiter/wilde). 
