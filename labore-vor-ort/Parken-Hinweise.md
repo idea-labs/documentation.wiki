@@ -1,27 +1,31 @@
 Grundsätzlich solltet Ihr empfehlen, bei einem Besuch des DIPF den öffentlichen Nahverkehr zu nutzen. Für Eltern, die mit dem Auto kommen, besteht die Möglichkeit, im Parkhaus "Campus Westend" (Max-Horkheimer-Straße) einen kostenlosen Parkplatz zu reservieren. Klärt bei der Terminabsprache mit den Eltern, ob sie einen Parkplatz benötigen.   
 
 > [!IMPORTANT]
-> Beachtet bitte unsere folgenden Hinweise und schickt den Eltern unser Dokument "Anfahrtsbeschreibung und Hinweise für
-Parkhaus Campus Westend" (Todo: Links: Word-Datei für eigene Anpassungen & PDF-File zum direkten Verwenden) um zu vermeiden, dass sie eine Strafgebühr zahlen müssen.
+> Beachtet bitte unsere folgenden Hinweise und schickt den Eltern unser Dokument "Parkhaus Campus Westend - Hinweise & Anfahrt" (s.u.) um zu vermeiden, dass sie eine Strafgebühr zahlen müssen.
 
 ### Allgemeine Hinweise zur Parkplatzreservierung
-- Das Parkhaus „Campus Westend“ ist ein öffentliches Parkhaus, in dem kostenpflichtig geparkt werden kann (Stand 25.02.2025: €2,50/Stunde, erste halbe Stunde kostenlos). 
+- Das Parkhaus „Campus Westend“ ist ein öffentliches Parkhaus, in dem kostenpflichtig geparkt werden kann (Stand 11.03.2025: €2,50/Stunde, erste halbe Stunde kostenlos). 
 - Es gibt eine automatische Kennzeichenerfassung und **keine** Schranken. 
-- Ein Teil der Parkplätze im 2. UG ist für das DIPF sowie Gäste der IDeA-Labore reserviert. Leider ist dieser DIPF-Parkbereich schlecht ausgeschildert und gekennzeichnet, deshalb haben wir ein Dokument mit Hinweisen zum Parken und der Wegbeschreibung im Parkhaus vorbereitet. 
+- Ein Teil der Parkplätze im 2. UG ist für das DIPF sowie Gäste der IDeA-Labore reserviert. Leider ist dieser DIPF-Parkbereich schlecht ausgeschildert und gekennzeichnet, weshalb wir eine eigene Anleitung zum Parken im Parkhaus erstellt haben (s.u.). 
 - Bei unberechtigtem Parken fällt eine Strafgebühr von aktuell 55 Euro an. Die Benachrichtigung darüber erfolgt jedoch mit Verzögerung (ca. 14 Tage später).
-- Unberechtigtes Parken wären z.B.:    
-	* Personen, die für den DIPF-Parkplatz angemeldet sind, parken außerhalb des DIPF-Bereichs
-	* Parken mit einem anderen als dem angemeldeten Kennzeichen
+- Unberechtigtes Parken wäre z.B.:    
+	* Personen, die für den DIPF-Parkbereich angemeldet sind, parken versehentlich im öffentlichen Bereich (und bezahlen die Parkgebühr nicht)
+	* Parken mit einem anderen als dem angemeldeten Kennzeichen im DIPF-Bereich
 	* Parken außerhalb des angemeldeten Zeitfensters (z.B. zu früh gekommen oder zu lange geblieben)
 
 ### Parkplatzreservierung für Gäste der IDeA-Labore
 Mindestens 24 Stunden bevor die Gäste kommen, müssen sie am Empfang des DIPF per E-Mail angemeldet werden. Die E-Mail muss enthalten:  
-- dass Ihr einen (oder mehrere) der für die **IDeA-Labore reservierten Parkplätze** nutzen wollt.
-- das Kennzeichen des Autos.
-- Datum und Uhrzeit. Gebt bei der Uhrzeit großzügig Puffer vor und nach der Testung dazu.
+- dass Ihr einen (oder mehrere) der für die **IDeA-Labore reservierten Parkplätze** nutzen wollt
+- das Kennzeichen des Autos
+- Datum und Uhrzeit (mit großzügig Puffer vor und nach der Testung)
 
-Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen am besten eine Sammelmail schicken. 
-Bestätigt den Eltern die Parkplatzbuchung und hängt unsere [Hinweise zum Parken (Todo: Link)] an mit der Bitte, diese gründlich zu lesen. Wenn Eltern ohne Parkplatzanmeldung mit dem Auto kommen, können sie den öffentlichen Teil des Parkhauses nutzen und die regulären Parkgebühren bezahlen.  
+Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen schickt ihr am besten eine Sammelmail an den Empfang. 
+
+Wenn Euch der Empfang die Reservierung bestätigt hat, bestätigt den Eltern die Parkplatzbuchung und schickt ihnen unser Dokument "Parkhaus Campus Westend - Hinweise & Anfahrt" mit der Bitte, dieses gründlich zu lesen:
+- [📄 PDF-Version](https://cloud.educs-hosting.net/s/LbCe58yXTYsMtS5) zum direkten Weitergeben
+- [📄 Word-Version](https://cloud.educs-hosting.net/s/iKf7S5mLQDfbFDP) für eigene Anpassungen (generiert dann aber in jedem Fall auch wieder ein PDF, das ihr den Eltern schickt)
+
+Wenn Eltern ohne Parkplatzanmeldung mit dem Auto kommen, können sie den öffentlichen Teil des Parkhauses nutzen und die regulären Parkgebühren bezahlen.  
 
 In Ausnahmefällen ist es möglich, Personen bis zu 24 Stunden nachträglich am Empfang zu melden oder Angaben zu Kennzeichen und Uhrzeit zu korrigieren, da der Empfang innerhalb dieses Zeitfensters noch Änderungen an den hinterlegten Buchungen vornehmen kann. Das soll dazu dienen, das Zahlen der Strafgebühr zu vermeiden. Wendet euch dafür telefonisch oder persönlich direkt an den Empfang (nicht per E-Mail!).
 
