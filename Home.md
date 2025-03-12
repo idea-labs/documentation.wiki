@@ -10,7 +10,7 @@ Wir unterstützen die am IDeA-Zentrum tätigen Wissenschaftler*innen bei der Pla
 | [[Allgemeine Unterstützung]] | [[Labore vor Ort\|Labore-vor-Ort]] | [[REDCap]]       | [[Testothek]]    |  
 | :--------------------------: | :-------------------------------: | :--------------: | :---------------: |  
 | <a href="Allgemeine%20Unterst%C3%BCtzung">[[images/home_laborius128.png]] | <a href="Labore-vor-Ort">[[images/home_kabine128.png]] | <a href="REDCap">[[images/home_redcap128.png]] | <a href="Testothek">[[images/home_testothek128.png]] |   
-| Informationen über die technische, methodische und organisatorische Unterstützung von Forschungsprojekten | Informationen über die Laborräume und das Raumbuchungssystem LibreBooking | Informationen über die Nutzung des Datenmanagement-systems REDCap |  Informationen über die Testsammlung der IDeA-Labore|  
+| Informationen über die technische, methodische und organisatorische Unterstützung von Forschungsprojekten | Informationen zur Nutzung der Laborräume und des Betreuungsbereichs | Informationen über die Nutzung des Datenmanagement&shy;systems REDCap |  Informationen über die Testsammlung der IDeA-Labore|  
 
 <!--Versteckter Warnhinweis:
 Die GitHub-Vorschau fügt den relativen "a href"-Links noch ein "Home" hinzu (z.B. "wiki/Home/REDCap"), so dass es so aussieht, als ob man dem relativen Link ein "../" voranstellen muss, damit er funktioniert. Wenn man das tut, dann funktionieren die Links jedoch nur in der Vorschau und nicht, wenn sie live sind.
