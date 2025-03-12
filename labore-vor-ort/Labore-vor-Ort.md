@@ -1,6 +1,6 @@
 Hier findet Ihr Informationen rund um die IDeA-Labore, die Nutzung der Testräume und zum Betreuungsbereich.  
 
-Bitte tragt alle Testungstermine in die Nextcloud-Liste ein -- den Link dazu erhaltet ihr bei der Vorbesprechung der Testungen.  
+Bitte tragt alle Testungstermine in die Nextcloud-Liste ein, den Link dazu erhaltet ihr bei der Vorbesprechung der Testungen.  
 
 **Allgemeines:**  
 *  [[Betreuungsbereich]]   
