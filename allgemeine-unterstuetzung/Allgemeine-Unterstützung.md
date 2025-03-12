@@ -9,7 +9,7 @@ Da für diese Verfahren unsere Ressourcen begrenzt sind und zum Teil auch ein er
 &emsp;
 # Rekrutierung von Teilnehmer*innen  
 ### Teilnahmedatenbank  
-In unserer [🔗 Teilnahmedatenbank](https://www.idea-frankfurt.eu/de/mitmachen-service/studienteilnahme) sammeln wir Daten von Eltern, die mit ihren Kindern an Studien teilnehmen möchten - online oder vor Ort. Neben den Kontaktdaten der Eltern haben wir Alter und Geschlecht der Kinder erfasst. Wenn Ihr Kinder für eine Studie aus der Datenbank rekrutieren wollt, meldet Euch bei [👤 Annett Wilde](https://www.idea-frankfurt.eu/de/mitarbeiter/wilde).  
+In unserer [🔗 Teilnahmedatenbank](https://idea-frankfurt.eu/fuer-eltern-und-kinder/) sammeln wir Daten von Eltern, die mit ihren Kindern an Studien teilnehmen möchten - online oder vor Ort. Neben den Kontaktdaten der Eltern haben wir Alter und Geschlecht der Kinder erfasst. Wenn Ihr Kinder für eine Studie aus der Datenbank rekrutieren wollt, meldet Euch bei [👤 Annett Wilde](https://www.idea-frankfurt.eu/de/mitarbeiter/wilde).  
 
 ### Studien an Schulen 
 Kontakte zu Schulen können im Rahmen des [🔗 Campusschulprogramms](https://www.campusschulen-ffm.de/de) hergestellt werden. Wendet euch dafür direkt an die verantwortliche Person im Campusschulprogramm. 
