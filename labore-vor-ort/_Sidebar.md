@@ -5,4 +5,4 @@
 * [[Empfang von Versuchspersonen|Empfang-von-Versuchspersonen]]
 * [[Hinweise zum Parken|Parken-Hinweise]] 
 
-[🔍 Wiki-Suche](https://redcap.link/a5kq9kcq)
+[🔍 Wiki-Suche](https://github.com/search?q=MeinSuchbegriff+repo%3Aidea-labs%2Fdocumentation&type=wikis)

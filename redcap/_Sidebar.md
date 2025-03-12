@@ -43,4 +43,4 @@
 - [[Record Status Dashboard]]   
 - [[Längsschnittdaten in SPSS nutzen|Längsschnittdaten-in-SPSS-nutzen]]
 
-[🔍 Wiki-Suche](https://redcap.link/a5kq9kcq)
+[🔍 Wiki-Suche](https://github.com/search?q=MeinSuchbegriff+repo%3Aidea-labs%2Fdocumentation&type=wikis)
