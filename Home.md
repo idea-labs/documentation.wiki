@@ -25,7 +25,6 @@ Die GitHub-Vorschau fügt den relativen "a href"-Links noch ein "Home" hinzu (z.
 * Methodische Beratung und technische Unterstützung bei der Planung und Durchführung experimental-psychologischer und neurowissenschaftlicher Studien  
 * Nutzungsmöglichkeit von Laborräumen für Erhebungen (z.B. Einzel- und Gruppenuntersuchungen, Eye-Tracking, EEG, MRT-Training) in einem kinder- und familienfreundlichen Ambiente  
 * Ausleihe von verschiedensten technischen Hilfsmitteln für Untersuchungen (z.B. Testcomputer, Videokameras, Aufnahmegeräte, Stoppuhren etc.)  
-* Bereitstellung eines Systems zur Buchung von Laborräumen und Verwaltung von Testterminen ([[LibreBooking]])  
 * Bereitstellung und Schulung in der Nutzung eines elektronischen Systems zur Verwaltung von Forschungsdaten ([[REDCap]])  
 
 
