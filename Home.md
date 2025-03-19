@@ -20,11 +20,11 @@ Die GitHub-Vorschau fügt den relativen "a href"-Links noch ein "Home" hinzu (z.
 
 ## Überblick über unser Angebot   
 
-* Unterstützung bei der Akquise von Untersuchungsteilnehmer*innen, z.B. durch Hilfe bei der Erstellung von Flyern und Broschüren oder der Gestaltung von Belohnungsmaterialien (z.B. Forschungstagebuch)  
-* Beratung bei der Auswahl von standardisierten Leistungstests und Ausleihe dieser Tests aus der Zentrums-[[Testothek]]  
-* Methodische Beratung und technische Unterstützung bei der Planung und Durchführung experimental-psychologischer und neurowissenschaftlicher Studien  
-* Nutzungsmöglichkeit von Laborräumen für Erhebungen (z.B. Einzel- und Gruppenuntersuchungen, Eye-Tracking, EEG, MRT-Training) in einem kinder- und familienfreundlichen Ambiente  
-* Ausleihe von verschiedensten technischen Hilfsmitteln für Untersuchungen (z.B. Testcomputer, Videokameras, Aufnahmegeräte, Stoppuhren etc.)  
+* Unterstützung in methodischen, technischen und organisatorischen Fragen bei der Planung und Durchführung experimental-psychologischer und neurowissenschaftlicher Studien  
+* Nutzungsmöglichkeit von Laborräumen für Erhebungen (z.B. Einzel- und Gruppenuntersuchungen, Eye-Tracking, EEG, MRT-Training) in einem kinder- und familienfreundlichen Ambiente 
+* Unterstützung bei der Akquise von Untersuchungsteilnehmer*innen, z.B. über unsere Teilnahmedatenbank oder Kontakte zu Schulen
+* Ausleihe von verschiedensten technischen Hilfsmitteln für Untersuchungen (z.B. Testlaptops- und Tablets, Videokameras, Aufnahmegeräte, WLAN-Router etc.)  
+* Verwaltung der Zentrums-[[Testothek]] in Kooperation mit der Bibliothek
 * Bereitstellung und Schulung in der Nutzung eines elektronischen Systems zur Verwaltung von Forschungsdaten ([[REDCap]])  
 
 
