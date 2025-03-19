@@ -37,6 +37,6 @@ Da das Hantieren mit Papieranleitungen recht umständlich ist, haben wir einen [
 
 - Stoppuhren
 - Timer
-- W-Lan-Router für stabiles Internet bei Schultestungen
+- WLAN-Router für stabiles Internet bei Schultestungen
 - Steckdosenleisten (auch mit langem Kabel)
 - kleine Auswahl an Belohnungen (Spiele, Stifte etc.)
