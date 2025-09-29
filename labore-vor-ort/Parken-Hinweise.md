@@ -1,7 +1,7 @@
 Grundsätzlich solltet Ihr empfehlen, bei einem Besuch des DIPF den öffentlichen Nahverkehr zu nutzen. Für Eltern, die mit dem Auto kommen, besteht die Möglichkeit, im Parkhaus "Campus Westend" (Max-Horkheimer-Straße) einen kostenlosen Parkplatz zu reservieren. Klärt bei der Terminabsprache mit den Eltern, ob sie einen Parkplatz benötigen.   
 
 > [!IMPORTANT]
-> Beachtet bitte unsere folgenden Hinweise und schickt den Eltern unser Dokument "Parkhaus Campus Westend - Hinweise & Anfahrt" (s.u.) um zu vermeiden, dass sie eine Strafgebühr zahlen müssen.
+> Beachtet bitte unsere folgenden Hinweise und schickt den Eltern unser Dokument "Parkhaus Campus Westend - Hinweise & Anfahrt" (s.u.) um zu vermeiden, dass sie eine Strafgebühr zahlen müssen. Sollten sie nach der maximalen Einfahrtshöhe fragen, könnt ihr ihnen sagen, dass diese nicht ausgeschildert ist, aber unseren Messungen zufolge Autos bis zu 1,90m hoch sein dürfen, um noch in der Garage parken zu können.
 
 ### Allgemeine Hinweise zur Parkplatzreservierung
 - Das Parkhaus „Campus Westend“ ist ein öffentliches Parkhaus, in dem kostenpflichtig geparkt werden kann (Stand 11.03.2025: €2,50/Stunde, erste halbe Stunde kostenlos). 
