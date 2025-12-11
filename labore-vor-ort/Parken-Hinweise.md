@@ -23,7 +23,7 @@ Mindestens 24 Stunden bevor die Gäste kommen, müssen sie am Empfang des DIPF p
 
 Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen schickt ihr am besten eine Sammelmail an den Empfang. 
 
-Wenn Euch der Empfang die Reservierung bestätigt hat, bestätigt den Eltern die Parkplatzbuchung und schickt ihnen unser Dokument "Parkhaus Campus Westend - Hinweise & Anfahrt" mit der Bitte, dieses gründlich zu lesen:
+Wenn Euch der Empfang die Reservierung bestätigt hat, bestätigt den Eltern die Parkplatzbuchung ([Vorlage E-Mail Parkplatzbestätigung])(https://cloud.educs-hosting.net/s/gnxEzRC9zM4GKJ8) und schickt ihnen unser Dokument "Parkhaus Campus Westend - Hinweise & Anfahrt" mit der Bitte, dieses gründlich zu lesen:
 - [📄 PDF-Version "Parkhaus Campus Westend - Hinweise & Anfahrt"](https://cloud.educs-hosting.net/s/LbCe58yXTYsMtS5) -- zum direkten Weitergeben
 - [📄 Word-Version "Parkhaus Campus Westend - Hinweise & Anfahrt"](https://cloud.educs-hosting.net/s/iKf7S5mLQDfbFDP) -- für eigene Anpassungen (schickt den Eltern dann aber in jedem Fall ein PDF davon)
 
