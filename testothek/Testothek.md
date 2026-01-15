@@ -1,6 +1,6 @@
 Die Testothek enthält eine umfangreiche Sammlung an Testverfahren und Trainingsmanualen und -materialien. Außerdem gibt es eine kleine Bibliothek zu verschiedenen Themen wie Diagnostik, Förderung sowie pädagogischen und psychologischen Grundlagen. Die Testothek umfasst rund 350 Tests und Trainingsmaterialien sowie etwa 100 Bücher.
 
-Die Testothek befindet sich in der Bibliothek im 1. OG. Sie ist abgeschlossen, alle BIEN-Mitarbeiter*innen haben jedoch eine Schließberechtigung und können die Testothek selbstständig betreten. Alle anderen können sich am Empfang der Bibliothek melden und sich die Testothek aufschließen lassen. Die [[Ausleihe|Hinweise-zur-Ausleihe]] erfolgt direkt über die Bibliothek. Informationen zu den aktuellen Öffnungszeiten der Bibliothek findet Ihr [🔗 hier](https://ffb.dipf.de). 
+Die Testothek befindet sich in der Bibliothek im 1. OG. Sie ist abgeschlossen, alle EnBi-Mitarbeiter*innen haben jedoch eine Schließberechtigung und können die Testothek selbstständig betreten. Alle anderen können sich am Empfang der Bibliothek melden und sich die Testothek aufschließen lassen. Die [[Ausleihe|Hinweise-zur-Ausleihe]] erfolgt direkt über die Bibliothek. Informationen zu den aktuellen Öffnungszeiten der Bibliothek findet Ihr [🔗 hier](https://ffb.dipf.de). 
 
 ## Tests, Trainingsmaterialien und Bücher ##
 Die Suche im Bestand der Testothek erfolgt über den Katalog der Bibliothek: 
