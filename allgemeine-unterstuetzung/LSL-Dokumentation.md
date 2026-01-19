@@ -43,10 +43,8 @@ outlet.push_sample(x=[0])
 
 ## Weitere Apps
 
-Für zahlreiche Geräte (EEG, Eye-Tracker, Tastatur-Input etc.) gibt es bereits fertige Software-Lösungen, mit denen erhobene Daten per LSL gestreamt werden können werde. Hier eine [🔗 Übersicht](https://labstreaminglayer.readthedocs.io/info/supported_devices.html). Allerdings müssen die Programme u.U. noch für das jeweilige Betriebssystem kompiliert werden. Ältere - bereits kompilierte Versionen einzelner Anwendungen, können [🔗 hier](ftp://sccn.ucsd.edu/pub/software/LSL/Apps/) heruntergeladen werden.
+Für zahlreiche Geräte (EEG, Eye-Tracker, Tastatur-Input etc.) gibt es bereits fertige Software-Lösungen, mit denen erhobene Daten per LSL gestreamt werden können werde. Hier der Link zu einer [🔗 Übersicht](https://labstreaminglayer.readthedocs.io/info/supported_devices.html). 
 
-
-## Fortsetzung folgt ...
 
 
 
