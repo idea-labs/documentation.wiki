@@ -16,4 +16,4 @@ Jedes Projekt muss wiederum mindestens ein Instrument enthalten. Der Begriff Ins
 - Project Home: Hier seht ihr, wer Zugang zu Eurem Projekt hat und verschiede Statistiken zu Eurem Projekt (z.B.: Wann wurde es angelegt? Wann wurden zuletzt Veränderungen vorgenommen?) 
 - [[Project Setup|Project-Setup]]: Hier könnt Ihr eine Reihe wichtige Einstellungen für das Projekt vornehmen, z.B. ob es ein Längsschnittprojekt sein soll.   
 - Other Functionality: Hier könnt Ihr den Status des Projekt verändern, es löschen oder kopieren.   
-- Project Revision History: Hier seht ihr verschiedene Varianten des [[Project Setup|Data-Dictionary]], die jedes Mal erstellt werden, wenn Ihr einen Snapshot gemacht habt.   
+- Project Revision History: Hier seht ihr verschiedene Varianten des [[Data-Dictionary]], die jedes Mal erstellt werden, wenn Ihr einen Snapshot gemacht habt.   
