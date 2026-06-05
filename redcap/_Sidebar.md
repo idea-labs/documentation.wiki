@@ -1,7 +1,7 @@
 [[Home]] > [[REDCap]]
 
 
-- [[Neue Features in REDCap]]  
+- [[Neue Features in REDCap-Stand 2022]]  
 
 **Getting Started**   
 
@@ -10,8 +10,9 @@
 - [[Tipps für erfolgreiche Nutzung|Tipps-für-erfolgreiche-Nutzung]]  
  
  
-**Ein Projekt erstellen**  
-
+**Ein Projekt erstellen** 
+ 
+- [[Ein neues Projekt starten]]    
 - [[Instrumente erstellen]]    
 - [[Online Designer]]   
 - [[Data Dictionary]]    
