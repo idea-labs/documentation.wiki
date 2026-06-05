@@ -1,7 +1,7 @@
 [[Home]] > [[REDCap]]
 
 
-- [[Neue Features in REDCap-Stand 2022]]  
+- [[Neue Features in REDCap]]  
 
 **Getting Started**   
 
