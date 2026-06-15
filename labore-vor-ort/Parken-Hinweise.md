@@ -16,7 +16,7 @@ Grundsätzlich solltet Ihr empfehlen, bei einem Besuch des DIPF den öffentliche
 	* Parken außerhalb des angemeldeten Zeitfensters (z.B. zu früh gekommen oder zu lange geblieben)
 
 ### Parkplatzreservierung für Gäste der IDeA-Labore
-Mindestens 24 Stunden bevor die Gäste kommen, müssen sie am Empfang des DIPF per E-Mail angemeldet werden. Die E-Mail muss enthalten:  
+Mindestens 24 Stunden bevor die Gäste kommen, müssen sie am Empfang des DIPF (per E-Mail an ✉️ [zentrale@dipf.de](mailto:zentrale@dipf.de)) angemeldet werden. Die E-Mail muss enthalten:  
 - dass Ihr einen (oder mehrere) der für die **IDeA-Labore reservierten Parkplätze** nutzen wollt
 - das Kennzeichen des Autos
 - Datum und Uhrzeit (mit großzügig Puffer vor und nach der Testung)
