@@ -19,6 +19,7 @@ Grundsätzlich solltet Ihr empfehlen, bei einem Besuch des DIPF den öffentliche
 Mindestens 24 Stunden bevor die Gäste kommen, müssen sie am Empfang des DIPF (per E-Mail an ✉️ [zentrale@dipf.de](mailto:zentrale@dipf.de)) angemeldet werden. Die E-Mail muss enthalten:  
 - dass Ihr einen (oder mehrere) der für die **IDeA-Labore reservierten Parkplätze** nutzen wollt
 - das Kennzeichen des Autos
+- den Namen des Fahrers / der Fahrerin
 - Datum und Uhrzeit (mit großzügig Puffer vor und nach der Testung)
 
 Bei mehreren Testungen an einem oder aufeinanderfolgenden Tagen schickt ihr am besten eine Sammelmail an den Empfang. 
