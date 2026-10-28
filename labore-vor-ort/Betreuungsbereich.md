@@ -4,10 +4,10 @@ Im zweiten Obergeschoß befindet sich gegenüber der Wendeltreppe unser Betreuun
 Während der Öffnungszeiten des DIPF sollte das Gebäude mit Versuchspersonen nur über den Haupteingang betreten werden. Wenn der Empfang nicht besetzt ist soll hingegen nur der Seiteneingang genutzt werden. 
 
 ## Wartebereich 
-Für Wartezeiten und Pausen steht für die Kinder Spielzeug zur Verfügung. Es liegen Zeitschriften und Bücher aus. Das DIPF-Gastnetz kann genutzt werden (informiert euch vor Start der Testungen über das Passwort). Für Versuchspersonen und Begleitpersonen gibt es Mineralwasser und die Möglichkeit Tee und Kaffee zu kochen. Kekse und Milch (für Kaffee) können wir nicht zur Verfügung stellen, diese können aber von den Projekten gern selbst mitgebracht werden. Die Küche im Betreuungsbereich soll nur von den Versuchsleiter*innen benutzt werden, nicht von den Eltern. Wasser könnt Ihr auf den Tisch stellen, Gläser und Tassen gibt es im Regal im Betreuungsbereich. 
+Für Wartezeiten und Pausen steht für die Kinder Spielzeug zur Verfügung. Es liegen Zeitschriften und Bücher aus. Das DIPF-Gastnetz kann genutzt werden. Für Versuchspersonen und Begleitpersonen gibt es Mineralwasser und die Möglichkeit Tee und Kaffee zu kochen. Kekse und Milch (für Kaffee) können wir nicht zur Verfügung stellen, diese können aber von den Projekten gern selbst mitgebracht werden. Die Küche im Betreuungsbereich soll nur von den Versuchsleiter*innen benutzt werden, nicht von den Eltern. Wasser könnt Ihr auf den Tisch stellen, Gläser und Tassen gibt es im Regal im Betreuungsbereich. 
  
 ## Getränke und Küchennutzung
-In unserer Küche gibt es Vorräte an Kaffee, Tee und Sprudelwasser. Für stilles Wasser bitte Leitungswasser in den Glaskaraffen verwenden. Wir haben die Vorräte im Blick, aber falls doch etwas zu Neige geht, sprecht uns bitte an. 
+In unserer Küche gibt es Vorräte an Kaffee, Tee und Sprudelwasser. Für stilles Wasser bitte Leitungswasser in den Glaskaraffen verwenden. Eine Kasten mit Sprudelwasser steht in der Küche, falls dieser leer ist, findet ihr einen weiteren Kasten in Raum 2_40 unter dem Schreibtisch. Solltet ihr diesen Kasten anbrechen, sagt uns bitte Bescheid, damit wir die Vorräte ergänzen können.  
 
 [📄 Hinweise zur Nutzung der Kaffeemaschine](https://cloud.educs-hosting.net/s/dKkDXSNjozTMjTZ)   
 
