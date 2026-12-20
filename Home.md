@@ -2,8 +2,7 @@
 
 Wir unterstützen die am IDeA-Zentrum tätigen Wissenschaftler*innen bei der Planung und Durchführung von Untersuchungen in den Laboren des IDeA-Zentrums sowie in Kindertagesstätten und Schulen. Hier findet Ihr alle Informationen dazu. Das Wiki wird immer weiter ergänzt, es lohnt sich also, öfter mal reinzuschauen.  Falls Ihr spezifische Informationen benötigt, könnt Ihr uns natürlich jederzeit auch direkt ansprechen.  
 
-**Tipp:** Ihr könnt das Wiki auch gezielt durchsuchen. Klickt dafür auf den [🔍 Wiki-Suche](https://github.com/search?q=MeinSuchbegriff+repo%3Aidea-labs%2Fdocumentation&type=wikis)-Link in der rechten Seitenleiste oder am Seitenende und ersetzt dann oben in der Box "MeinSuchbegriff" durch den eigentlichen Suchbegriff.
-
+**Tipp:** Ihr könnt das Wiki auch gezielt durchsuchen. Klickt dafür auf den [🔍 Wiki-Suche](https://github.com/search?q=MeinSuchbegriff+repo%3Aidea-labs%2Fdocumentation+type%3Awiki&type=wikis)-Link in der rechten Seitenleiste oder am Seitenende und ersetzt dann oben in der Box "MeinSuchbegriff" durch den eigentlichen Suchbegriff (sollte die Box mit dem Suchbegriff nicht sichtbar sein, weil das Fenster zu klein ist, könnt Ihr sie durch Klick auf den Lupen-Knopf oben einblenden).
 
 ## Wiki-Bereiche
 
