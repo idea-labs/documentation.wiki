@@ -6,7 +6,7 @@
 **Getting Started**   
 
 - [[Startseite]]  
-- [[Two-Step Authentication|Two-Step-Authentication]]   
+- [[Login und Authentifizierung|Login-und-Authentifizierung]]   
 - [[Tipps für erfolgreiche Nutzung|Tipps-für-erfolgreiche-Nutzung]]  
  
  
